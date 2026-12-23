@@ -1,0 +1,8 @@
+\begin{tikzpicture}
+\begin{axis}[book,width=10.4cm,height=6.8cm,xmin=-10,xmax=6,ymin=0,ymax=1,xtick={-10,...,6},ytick={0,.1,...,1.01},grid=major,
+  yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=1,/pgf/number format/fixed zerofill},
+  xlabel={$\eps-\mu$, in units of $\tau$},ylabel={$f(\eps)$},ylabel style={rotate=-90}]
+\addplot[curve,domain=-10:6,samples=120] {1/(exp(x)+1)};
+\node[fill=white,inner sep=2pt] at (axis cs:-4.9,.55) {$f(\eps)=\dfrac{1}{e^{(\eps-\mu)/\tau}+1}$};
+\end{axis}
+\end{tikzpicture}

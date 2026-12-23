@@ -1,0 +1,4 @@
+\begin{tikzpicture}[font=\small]
+\foreach \s in {0,...,4} \draw[profile] (0,\s)--(2.9,\s) node[right,black] {$s=\s$};
+\foreach \s/\l in {1/\eps,2/2\eps,3/3\eps,4/4\eps} \draw[load arrow,thick] (.35*\s,0)--(.35*\s,\s) node[pos=1,below=3mm,black,fill=white,inner sep=1pt] {$\l$};
+\end{tikzpicture}

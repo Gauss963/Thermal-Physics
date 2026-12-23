@@ -1,0 +1,10 @@
+\begin{tikzpicture}[font=\small]
+\foreach \x/\i/\l in {0/1/a,4.75/2/b}{
+  \begin{scope}[xshift=\x cm]
+  \draw[box body] (0,0) rectangle (3.8,3.8);
+  \node at (1.9,3.45) {$\res$}; \node at (1.9,2.9) {Energy $U_0-\eps_\i$}; \node at (1.9,2.3) {$g_\res(U_0-\eps_\i)$ states};
+  \draw[second,fill=ForceRed!8] (2.1,0) rectangle (3.8,1.5);
+  \node[align=center] at (2.95,.75) {$\sys$\\ State \i\\ Energy $\eps_\i$};
+  \node at (1.9,-.4) {(\l)};
+  \end{scope}}
+\end{tikzpicture}

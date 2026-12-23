@@ -1,0 +1,32 @@
+\begin{tikzpicture}[font=\small,x=.0165cm,y=-.0165cm]
+% (a)
+\fill[BodyBlue!12] (833,167)--(944,167) decorate[decoration={random steps,segment length=5pt,amplitude=1.6pt}] {--(940,450)}--(833,450)--cycle;
+\draw[profile] (385,167)--(385,450) (833,167)--(833,450);
+\node[above] at (315,160) {$(-)$ electrode}; \node[above] at (920,160) {$(+)$ electrode};
+\node at (312,254) {Pb}; \node at (885,254) {$\mathrm{PbO_2}$}; \node at (980,254) {Pb};
+\node[draw,thin,fill=white] (S) at (487,274) {$\mathrm{SO_4^{--}}$}; \node[draw,thin,fill=white] (H) at (690,274) {$\mathrm{2H^++H_2SO_4}$}; \node[draw,thin,fill=white] (W) at (725,395) {$\mathrm{2H_2O}$};
+\draw[load arrow,thick] (S.west)--(387,331); \draw[load arrow,thick] (H.east)--(831,327); \draw[load arrow,thick] (831,352)--(W.east);
+\node (C) at (609,341) {Convert to $\mathrm{PbSO_4}$}; \draw[->] (C.west)--(387,341); \draw[->] (C.east)--(831,341);
+\draw[construction] (340,318) rectangle (385,361) (833,318) rectangle (879,361);
+\node[draw,thin,circle,inner sep=1pt] (A) at (280,341) {$\mathrm{2e^-}$}; \node[draw,thin,circle,inner sep=1pt,fill=white] (B) at (940,341) {$\mathrm{2e^-}$};
+\draw[load arrow,thick] (340,341)--(A.east); \draw[load arrow,thick] (B.west)--(879,341);
+\node at (609,460) {(a)};
+% (b)
+\draw[construction] (383,450)--(383,515) (833,450)--(833,515) (383,740)--(383,1022) (833,740)--(833,855);
+\draw[->] (383,740)--(383,512) node[below left] {$\mu(\mathrm{SO_4^{--}})$}; \draw[->] (270,740)--(550,740) node[below] {$x$};
+\draw[profile] (292,694)--(383,694) to[out=0,in=180,looseness=.35] (400,626)--(523,626);
+\draw[construction] (325,626)--(400,626) (383,694)--(468,694);
+\draw[<->] (328,628)--(328,692) node[midway,fill=white,inner sep=1pt] {$-2e\Delta V_-$}; \draw[<->] (464,628)--(464,692) node[midway,fill=white,inner sep=1pt] {$\Delta\mu(\mathrm{SO_4^{--}})$};
+\draw[->] (833,740)--(833,512) node[below left] {$\mu(\mathrm{H^+})$}; \draw[->] (664,740)--(944,740) node[below] {$x$};
+\draw[profile] (698,592)--(805,592) to[out=0,in=180,looseness=.35] (833,719)--(912,719);
+\draw[construction] (805,592)--(895,592) (728,719)--(833,719);
+\draw[<->] (734,594)--(734,717) node[midway,fill=white,inner sep=1pt] {$\Delta\mu(\mathrm{H^+})$}; \draw[<->] (885,594)--(885,717) node[midway,fill=white,inner sep=1pt] {$+e\Delta V_+$};
+\node at (607,780) {(b)};
+% (c)
+\draw[->] (326,1082)--(326,815) node[below left] {$\varphi(x)$}; \draw[->] (268,1082)--(944,1082) node[below] {$x$};
+\draw[profile] (271,1022)--(378,1022) to[out=0,in=180,looseness=.3] (390,989)--(810,989) to[out=0,in=180,looseness=.3] (833,855)--(936,855);
+\draw[construction] (285,989)--(390,989) (378,1022)--(907,1022) (748,855)--(833,855);
+\draw[->] (298,955)--(298,987); \draw[->] (298,1056)--(298,1024); \node[left] at (290,1005) {$-\Delta V_-$};
+\draw[<->] (753,857)--(753,987) node[midway,fill=white,inner sep=1pt] {$+\Delta V_+$}; \draw[<->] (885,857)--(885,1020) node[midway,fill=white,inner sep=1pt] {$\Delta V$};
+\node at (607,1125) {(c)};
+\end{tikzpicture}

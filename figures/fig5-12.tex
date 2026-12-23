@@ -1,0 +1,8 @@
+\begin{tikzpicture}
+\begin{axis}[book,width=6.6cm,height=6.6cm,xmin=0,xmax=100,ymin=0,ymax=100,xtick={0,20,...,100},ytick={0,20,...,100},grid=major,
+  xlabel={Pressure of $\mathrm{O_2}$, in mm Hg},ylabel={Percent saturation\\ (\% $\mathrm{MbO_2}$ or $\mathrm{HbO_2}$)},ylabel style={align=center}]
+\addplot[curve,domain=0:100,samples=120] {100*x/(3+x)};
+\addplot[curve2,smooth,tension=.5] coordinates {(0,0)(5,4)(10,10)(17.7,22)(23,40)(30,57)(39,74)(50,85)(60,91)(80,96)(100,98)};
+\node[fill=white,inner sep=1.5pt] at (axis cs:14,65) {Mb}; \node[fill=white,inner sep=1.5pt] at (axis cs:34,46) {Hb};
+\end{axis}
+\end{tikzpicture}

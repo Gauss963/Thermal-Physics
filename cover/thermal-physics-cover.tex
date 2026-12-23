@@ -1,0 +1,52 @@
+% Thermal Physics (Kittel & Kroemer, 2nd ed.) cover, recreated in TikZ.
+% Compile with XeLaTeX (run twice for the page-anchored overlay).  Page size: A4.
+\documentclass{article}
+\usepackage[a4paper,margin=0pt]{geometry}
+\usepackage{fontspec}
+\usepackage{tikz}
+\usepackage{graphicx}
+% set #2 at its natural height, stretched/condensed horizontally to width #1
+\newcommand*\fitwidth[2]{\resizebox{#1}{\height}{#2}}
+\pagestyle{empty}
+
+% TeX Gyre Heros (Helvetica clone), loaded by file name so it works
+% even without a system font cache.  Compile with XeLaTeX (twice).
+% Title face: Helvetica-Medium look (regular outlines, slightly emboldened)
+\newfontfamily\titlefont{texgyreheros-regular.otf}[FakeBold=2.6]
+% small caps lines: a touch heavier than the plain regular weight
+\newfontfamily\labelfont{texgyreheros-regular.otf}[FakeBold=0.8]
+
+\definecolor{cream}{RGB}{243,239,219}
+\definecolor{coverblue}{RGB}{44,53,104}
+\definecolor{ink}{RGB}{38,36,34}
+
+% all positions in mm, measured from the top-left corner of the page
+\newcommand*\xc{106.1}            % horizontal centre of the type
+\newcommand*\ruleA{12.4}          % upper rule
+\newcommand*\ruleB{54.8}          % lower rule
+\newcommand*\blueTop{73.8}        % top of the blue cloth
+
+\begin{document}
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm,
+    shift={(current page.north west)}]
+  % paper and cloth
+  \fill[cream]      (0,0) rectangle (210,\blueTop);
+  \fill[coverblue]  (0,\blueTop) rectangle (210,297);
+
+  % rules
+  \draw[ink,line width=0.55mm] (0,\ruleA) -- (210,\ruleA);
+  \draw[ink,line width=0.55mm] (0,\ruleB) -- (210,\ruleB);
+
+  % edition
+  \node[anchor=base,inner sep=0pt,text=ink] at (\xc,6.45)
+    {\fitwidth{45.7mm}{\fontsize{15.4pt}{15.4pt}\labelfont SECOND EDITION}};
+
+  % title
+  \node[anchor=base,inner sep=0pt,text=ink] at (\xc,43.25)
+    {\fitwidth{200.5mm}{\fontsize{87.6pt}{87.6pt}\titlefont Thermal Physics}};
+
+  % authors
+  \node[anchor=base,inner sep=0pt,text=ink] at (\xc,67.2)
+    {\fitwidth{116.8mm}{\fontsize{19.7pt}{19.7pt}\labelfont CHARLES KITTEL\,/\,HERBERT KROEMER}};
+\end{tikzpicture}
+\end{document}

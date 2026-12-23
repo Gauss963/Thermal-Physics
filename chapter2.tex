@@ -1,0 +1,561 @@
+% Source PDF 45
+\chapter{Entropy and Temperature}
+\origpage{27}%
+\chaptertoc
+
+{\small\noindent\textit{Note on problems.}\quad The method of this chapter can be used to solve some problems, as illustrated by Problems 1, 2, and 3. Because much simpler methods are developed in Chapter~3 and later, we do not emphasize problem solving at this stage.\par}
+
+% Source PDF 46
+\origpage{28}%
+\begin{epigraphs}
+One should not imagine that two gases in a 0.1 liter container, initially unmixed, will mix, then again after a few days separate, then mix again, and so forth. On the contrary, one finds \ldots\ that not until a time enormously long compared to $10^{10^{10}}$ years will there be any noticeable unmixing of the gases. One may recognize that this is practically equivalent to never. \ldots
+\epiby{L. Boltzmann}
+If we wish to find in rational mechanics an a priori foundation for the principles of thermodynamics, we must seek mechanical definitions of temperature and entropy.
+\epiby{J.~W. Gibbs}
+The general connection between energy and temperature may only be established by probability considerations. [Two systems] are in statistical equilibrium when a transfer of energy does not increase the probability.
+\epiby{M. Planck}
+\end{epigraphs}
+
+% Source PDF 47
+\origpage{29}%
+\chapterstart
+We start this chapter with a definition of probability that enables us to define the average value of a physical property of a system. We then consider systems in thermal equilibrium, the definition of entropy, and the definition of temperature. The second law of thermodynamics will appear as the law of increase of entropy. This chapter is perhaps the most abstract in the book. The chapters that follow will apply the concepts to physical problems.
+
+\section{Fundamental Assumption}
+
+The \textbf{fundamental assumption} of thermal physics is that a closed system is equally likely to be in any of the quantum states accessible to it. All accessible quantum states are assumed to be equally probable---there is no reason to prefer some accessible states over other accessible states.
+
+A \textbf{closed system} will have constant energy, a constant number of particles, constant volume, and constant values of all external parameters that may influence the system, including gravitational, electric, and magnetic fields.
+
+A quantum state is \textbf{accessible} if its properties are compatible with the physical specification of the system: the energy of the state must be in the range within which the energy of the system is specified, and the number of particles must be in the range within which the number of particles is specified. With large systems we can never know either of these exactly, but it will suffice to have $\delta U/U\ll1$ and $\delta N/N\ll1$.
+
+Unusual properties of a system may sometimes make it impossible for certain states to be accessible during the time the system is under observation. For example, the states of the crystalline form of SiO$_2$ are inaccessible at low temperatures in any observation that starts with the glassy or amorphous form: fused silica will not convert to quartz in our lifetime in a low-temperature experiment. You will recognize many exclusions of this type by common sense. We treat all quantum states as accessible unless they are excluded by the specification of the system (Figure~2.1) and the time scale of the measurement process. States that are not accessible are said to have zero probability.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-01}
+  \caption{A purely symbolic diagram: each solid spot represents an accessible quantum state of a closed system. The fundamental assumption of statistical physics is that a closed system is equally likely to be in any of the quantum states accessible to it. The empty circles represent some of the states that are not accessible because their properties do not satisfy the specification of the system.}\label{fig:2.1}
+\end{figure}
+
+Of course, it is possible to specify the configuration of a closed system to a point that its statistical properties as such are of no interest. If we specify that the
+% Source PDF 48
+\origpage{30}%
+system is exactly in a stationary quantum state $s$, no statistical aspect is left in the problem.
+
+\section{Probability}
+
+Suppose we have a closed system that we know is equally likely to be in any of the $g$ accessible quantum states. Let $s$ be a general state label (and not one-half the spin excess). The probability $P(s)$ of finding the system in this state is
+\[
+P(s)=1/g
+\tag{1}\]
+if the state $s$ is accessible and $P(s)=0$ otherwise, consistent with the fundamental assumption. We shall be concerned later with systems that are not closed, for which the energy $U$ and particle number $N$ may vary. For these systems $P(s)$ will not be a constant as in (1), but will have a functional dependence on $U$ and on $N$.
+
+% Source PDF 49
+\origpage{31}%
+The sum $\sum P(s)$ of the probability over all states is always equal to unity, because the total probability that the system is in some state is unity:
+\[
+\sum_sP(s)=1.
+\tag{2}\]
+
+The probabilities defined by (1) lead to the definition of the average value of any physical property. Suppose that the physical property $X$ has the value $X(s)$ when the system is in the state $s$. Here $X$ might denote magnetic moment, energy, square of the energy, charge density near a point $\vect r$, or any property that can be observed when the system is in a quantum state. Then the average of the observations of the quantity $X$ taken over a system described by the probabilities $P(s)$ is
+\[
+\boxed{\av X=\sum_sX(s)P(s).}
+\tag{3}\]
+This equation defines the average value of $X$. Here $P(s)$ is the probability that the system is in the state $s$. The angular brackets $\av{\cdots}$ are used to denote average value.
+
+For a closed system, the average value of $X$ is
+\[
+\av X=\sum_sX(s)(1/g),
+\tag{4}\]
+because now all $g$ accessible states are equally likely, with $P(s)=1/g$. The average in (4) is an elementary example of what may be called an \textbf{ensemble average}: we imagine $g$ similar systems, one in each accessible quantum state. Such a group of systems constructed alike is called an ensemble of systems. The average of any property over the group is called the ensemble average of that property.
+
+\textbf{An ensemble of systems is composed of many systems, all constructed alike.} Each system in the ensemble is a replica of the actual system in one of the quantum states accessible to the system. If there are $g$ accessible states, then there will be $g$ systems in the ensemble, one system for each state. Each system in the ensemble is equivalent for all practical purposes to the actual system. Each system satisfies all external requirements placed on the original system and in this sense is ``just as good'' as the actual system. Every quantum state
+% Source PDF 50
+\origpage{32}%
+accessible to the actual system is represented in the ensemble by one system in a stationary quantum state, as in Figure~2.2. We assume that the ensemble represents the real system---this is implied in the fundamental assumption.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-02}
+  \caption{This ensemble $a$ through $j$ represents a system of 10 spins with energy $-8mB$ and spin excess $2s=8$. The multiplicity $g(N,s)$ is $g(10,4)=10$, so that the representative ensemble must contain 10 systems. The order in which the various systems in the ensemble are listed has no significance.}\label{fig:2.2}
+\end{figure}
+
+\begin{example}[Construction of an Ensemble]{Construction of an ensemble}
+We construct in Figure~2.3 an ensemble to represent a closed system of five spins, each system with spin excess $2s=1$. The energy of each in a magnetic field is $-mB$. (Do not confuse the use of $s$ in spin excess with our frequent use of $s$ as a state index or label.) Each system represents one of the multiples of
+% Source PDF 51
+\origpage{33}%
+quantum states at this energy. The number of such states is given by the multiplicity function (1.15):
+\[
+g(5,\half)=\frac{5!}{3!\,2!}=10.
+\]
+The 10 systems shown in Figure~2.3 make up the ensemble.
+
+If the energy in the magnetic field were such that $2s=5$, then a single system comprises the ensemble, as in Figure~2.4. In zero magnetic field, all energies of all $2^N=2^5=32$ states are equal, and the new ensemble must represent 32 systems, of which 1 system has $2s=5$; 5 systems have $2s=3$; 10 systems have $2s=1$; 10 systems have $2s=-1$; 5 systems have $2s=-3$; and 1 system has $2s=-5$.
+\end{example}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-03}
+  \caption{The ensemble represents a system with $N=5$ spins and spin excess $2s=1$.}\label{fig:2.3}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-04}
+  \caption{With $N=5$ and $2s=5$, a single system may represent the ensemble. This is not a typical situation.}\label{fig:2.4}
+\end{figure}
+
+\subsection{Most Probable Configuration}
+
+Let two systems $\sys_1$ and $\sys_2$ be brought into contact so that energy can be transferred freely from one to the other. This is called \textbf{thermal contact} (Figure~2.5). The two systems in contact form a larger closed system $\sys=\sys_1+\sys_2$ with constant energy $U=U_1+U_2$. What determines whether there will be a net flow of energy from one system to another? The answer leads to the concept of temperature. The direction of energy flow is not simply a matter of whether the energy of one system is greater than the energy of the other, because the
+% Source PDF 52
+\origpage{34}%
+systems can be different in size and constitution. A constant total energy can be shared in many ways between two systems.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-05}
+  \caption{Establishment of thermal contact between two systems $\sys_1$ and $\sys_2$.}\label{fig:2.5}
+\end{figure}
+
+The most probable division of the total energy is that for which the combined system has the maximum number of accessible states. We shall enumerate the accessible states of two model systems and then study what characterizes the systems when in thermal contact. We first solve in detail the problem of thermal contact between two spin systems, 1 and 2, in a magnetic field which is introduced in order to define the energy. The numbers of spins $N_1$, $N_2$ may be different, and the values of the spin excess $2s_1$, $2s_2$ may be different for the two systems. All spins have magnetic moment $m$. The actual exchange of energy might take place via some weak (residual) coupling between the spins near the interface between the two systems. We assume that the quantum states of the total system $\sys$ can be represented accurately by a combination of any state of $\sys_1$ with any state of $\sys_2$. We keep $N_1$, $N_2$ constant, but the values of the spin excess are allowed to change. The spin excess of a state of the combined system will be denoted by $2s$, where $s=s_1+s_2$. The energy of the combined system is directly proportional to the total spin excess:
+\[
+U(s)=U_1(s_1)+U_2(s_2)=-2mB(s_1+s_2)=-2mBs.
+\tag{5}\]
+The total number of particles is $N=N_1+N_2$.
+
+% Source PDF 53
+\origpage{35}%
+We assume that the energy splittings between adjacent energy levels are equal to $2mB$ in both systems, so that the magnetic energy given up by system 1 when one spin is reversed can be taken up by the reversal of one spin of system 2 in the opposite sense. Any large physical system will have enough diverse modes of energy storage so that energy exchange with another system is always possible. The value of $s=s_1+s_2$ is constant because the total energy is constant, but when the two systems are brought into thermal contact a redistribution is permitted in the separate values of $s_1$, $s_2$ and thus in the energies $U_1$, $U_2$.
+
+The multiplicity function $g(N,s)$ of the combined system $\sys$ is related to the product of the multiplicity functions of the individual systems $\sys_1$ and $\sys_2$ by the relation:
+\[
+g(N,s)=\sum_{s_1}g_1(N_1,s_1)g_2(N_2,s-s_1),
+\tag{6}\]
+where the multiplicity functions $g_1$, $g_2$ are given by expressions of the form of (1.15). The range of $s_1$ in the summation is from $-\half N_1$ to $\half N_1$, if $N_1<N_2$. To see how (6) comes about, consider first that configuration of the combined system for which the first system has spin excess $2s_1$ and the second system has spin excess $2s_2$. A \textbf{configuration} is defined as the set of all states with specified values of $s_1$ and $s_2$. The first system has $g_1(N_1,s_1)$ accessible states, each of which may occur together with any of the $g_2(N_2,s_2)$ accessible states of the second system. The total number of states in one configuration of the combined system is given by the product $g_1(N_1,s_1)g_2(N_2,s_2)$ of the multiplicity functions of $\sys_1$ and $\sys_2$. Because $s_2=s-s_1$, the product of the $g$'s may be written as
+\[
+g_1(N_1,s_1)g_2(N_2,s-s_1).
+\tag{7}\]
+This product forms one term of the sum (6).
+
+Different configurations of the combined system are characterized by different values of $s_1$. We sum over all possible values of $s_1$ to obtain the total number of states of all the configurations with fixed $s$ or fixed energy. We thus obtain (6), where $g(N,s)$ is the number of accessible states of the combined system. In the sum we hold $s$, $N_1$, and $N_2$ constant, as part of the specification of thermal contact.
+
+The result (6) is a sum of products of the form (7). Such a product will be a maximum for some value of $s_1$, say $\hat s_1$, to be read as ``$s_1$ hat'' or ``$s_1$ caret''. The configuration for which $g_1g_2$ is a maximum is called the \textbf{most probable configuration}; the number of states in it is
+\[
+g_1(N_1,\hat s_1)g_2(N_2,s-\hat s_1).
+\tag{8}\]
+% Source PDF 54
+\origpage{36}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-06}
+  \caption{Schematic representation of the dependence of the configuration multiplicity on the division of the total energy between two systems, $\sys_1$ and $\sys_2$.}\label{fig:2.6}
+\end{figure}%
+If the systems are large, the maximum with respect to changes in $s_1$ will be extremely sharp, as in Figure~2.6. A relatively small number of configurations will dominate the statistical properties of the combined system. The most probable configuration alone will describe many of these properties.
+
+Such a sharp maximum is a property of every realistic type of large system for which exact solutions are available; we postulate that it is a general property of all large systems. From the sharpness property it follows that fluctuations about the most probable configuration are small, in a sense that we will define.
+
+The important result follows that the values of the average physical properties of a large system in thermal contact with another large system are accurately described by the properties of the most probable configuration, the configuration for which the number of accessible states is a maximum. Such average values (used in either of these two senses) are called \textbf{thermal equilibrium values}.
+
+Because of the sharp maximum, we may replace the average of a physical quantity over all accessible configurations (6) by an average over only the most probable configuration (8). In the example below we estimate the error involved in such a replacement and find the error to be negligible.
+
+% Source PDF 55
+\origpage{37}%
+\begin{example}[Two Spin Systems in Thermal Contact]{Two spin systems in thermal contact}
+We investigate for the model spin system the sharpness of the product (7) near the maximum (8) as follows. We form the product of the multiplicity functions for $g_1(N_1,s_1)$ and $g_2(N_2,s_2)$, both of the form of (1.35):
+\[
+g_1(N_1,s_1)g_2(N_2,s_2)=g_1(0)g_2(0)\exp\left(-\frac{2s_1{}^2}{N_1}-\frac{2s_2{}^2}{N_2}\right),
+\tag{9}\]
+where $g_1(0)$ denotes $g_1(N_1,0)$ and $g_2(0)$ denotes $g_2(N_2,0)$. We replace $s_2$ by $s-s_1$:
+\[
+g_1(N_1,s_1)g_2(N_2,s-s_1)=g_1(0)g_2(0)\exp\left(-\frac{2s_1{}^2}{N_1}-\frac{2(s-s_1)^2}{N_2}\right).
+\tag{10}\]
+This product\fn{The product function of two Gaussian functions is always a Gaussian.} gives the number of states accessible to the combined system when the spin excess of the combined system is $2s$, and the spin excess of the first system is $2s_1$.
+
+We find the maximum value of (10) as a function of $s_1$ when the total spin excess $2s$ is held constant; that is, when the energy of the combined systems is constant. It is convenient to use the property that the maximum of $\log y(x)$ occurs at the same value of $x$ as the maximum of $y(x)$. The calculation can be done either way. From (10),
+\[
+\log g_1(N_1,s_1)g_2(N_2,s-s_1)=\log g_1(0)g_2(0)-\frac{2s_1{}^2}{N_1}-\frac{2(s-s_1)^2}{N_2}.
+\tag{11}\]
+This quantity is an extremum when the first derivative with respect to $s_1$ is zero. An extremum may be a maximum, a minimum, or a point of inflection. The extremum is a maximum if the second derivative of the function is negative, so that the curve bends downward.
+
+At the extremum the first derivative is
+\[
+\frac{\partial}{\partial s_1}\{\log g_1(N_1,s_1)g_2(N_2,s-s_1)\}=-\frac{4s_1}{N_1}+\frac{4(s-s_1)}{N_2}=0,
+\tag{12}\]
+where $N_1$, $N_2$, and $s$ are held constant as $s_1$ is varied. The second derivative $\partial^2/\partial s_1{}^2$ of Equation (11) is
+\[
+-4\left(\frac{1}{N_1}+\frac{1}{N_2}\right)
+\]
+% Source PDF 56
+\origpage{38}%
+and is negative, so that the extremum is a maximum. Thus the most probable configuration of the combined system is that for which (12) is satisfied:
+\[
+\frac{s_1}{N_1}=\frac{s-s_1}{N_2}=\frac{s_2}{N_2}.
+\tag{13}\]
+The two systems are in equilibrium with respect to interchange of energy when the fractional spin excess of system 1 is equal to the fractional spin excess of system 2.
+
+We prove that nearly all the accessible states of the combined systems satisfy or very nearly satisfy (13). If $\hat s_1$ and $\hat s_2$ denote the values of $s_1$ and $s_2$ at the maximum, then (13) is written as
+\[
+\frac{\hat s_1}{N_1}=\frac{\hat s_2}{N_2}=\frac sN.
+\tag{14}\]
+To find the number of states in the most probable configuration, we insert (14) in (9) to obtain
+\[
+(g_1g_2)_{\max}\equiv g_1(\hat s_1)g_2(s-\hat s_1)=g_1(0)g_2(0)\exp(-2s^2/N).
+\tag{15}\]
+
+To investigate the sharpness of the maximum of $g_1g_2$ at a given value of $s$, introduce $\delta$ such that
+\[
+s_1=\hat s_1+\delta;\qquad s_2=\hat s_2-\delta.
+\tag{16}\]
+Here $\delta$ measures the deviation of $s_1$, $s_2$ from their values $\hat s_1$, $\hat s_2$ at the maximum of $g_1g_2$. Square $s_1$, $s_2$ to form
+\[
+s_1{}^2=\hat s_1{}^2+2\hat s_1\delta+\delta^2;\qquad s_2{}^2=\hat s_2{}^2-2\hat s_2\delta+\delta^2,
+\]
+which we substitute in (9) and (15) to obtain the number of states
+\[
+g_1(N_1,s_1)g_2(N_2,s_2)=(g_1g_2)_{\max}\exp\left(-\frac{4\hat s_1\delta}{N_1}-\frac{2\delta^2}{N_1}+\frac{4\hat s_2\delta}{N_2}-\frac{2\delta^2}{N_2}\right).
+\]
+We know from (14) that $\hat s_1/N_1=\hat s_2/N_2$, so that the number of states in a configuration of deviation $\delta$ from equilibrium is
+\[
+g_1(N_1,\hat s_1+\delta)g_2(N_2,\hat s_2-\delta)=(g_1g_2)_{\max}\exp\left(-\frac{2\delta^2}{N_1}-\frac{2\delta^2}{N_2}\right).
+\tag{17}\]
+
+As a numerical example in which the fractional deviation from equilibrium is very small, let $N_1=N_2=10^{22}$ and $\delta=10^{12}$; that is, $\delta/N_1=10^{-10}$. Then $2\delta^2/N_1=200$, and the
+% Source PDF 57
+\origpage{39}%
+product $g_1g_2$ is reduced to $e^{-400}\approx10^{-174}$ of its maximum value. This is an extremely large reduction, so that $g_1g_2$ is truly a very sharply peaked function of $s_1$. The probability that the fractional deviation will be $10^{-10}$ \emph{or larger} is found by integrating (17) from $\delta=10^{12}$ out to a value of the order of $s$ or of $N$, thereby including the area under the wings of the probability distribution. This is the subject of Problem~6. An upper limit to the integrated probability is given by $N\times10^{-174}=10^{-152}$, still very small. When two systems are in thermal contact, the values of $s_1$, $s_2$ that occur most often will be very close to the values of $\hat s_1$, $\hat s_2$ for which the product $g_1g_2$ is a maximum. It is extremely rare to find systems with values of $s_1$, $s_2$ perceptibly different from $\hat s_1$, $\hat s_2$.
+
+What does it mean to say that the probability of finding the system with a fractional deviation larger than $\delta/N_1=10^{-10}$ is only $10^{-152}$ of the probability of finding the system in equilibrium? We mean that the system will never be found with a deviation as much as 1 part in $10^{10}$, small as this deviation seems. We would have to sample $10^{152}$ similar systems to have a reasonable chance of success in such an experiment. If we sample one system every $10^{-12}$~s, which is pretty fast work, we would have to sample for $10^{140}$~s. The age of the universe is only $10^{18}$~s. Therefore we say with great surety that the deviation described will never be observed. The estimate is rough, but the message is correct. The quotation from Boltzmann given at the beginning of this chapter is relevant here.
+
+We may expect to observe substantial fractional deviations only in the properties of a \emph{small} system in thermal contact with a large system or reservoir. The energy of a small system, say a system of 10 spins, in thermal contact with a large reservoir may undergo fluctuations that are large in a fractional sense, as have been observed in experiments on the Brownian motion of small particles in suspension in liquids. The average energy of a small system in contact with a large system can always be determined accurately by observations at one time on a large number of identical small systems or by observations on one small system over a long period of time.
+\end{example}
+
+\section{Thermal Equilibrium}
+
+The result for the number of accessible states of two model spin systems in thermal contact may be generalized to any two systems in thermal contact, with constant total energy $U=U_1+U_2$. By direct extension of the earlier argument, the multiplicity $g(N,U)$ of the combined system is:
+\[
+g(N,U)=\sum_{U_1}g_1(N_1,U_1)g_2(N_2,U-U_1),
+\tag{18}\]
+summed over all values of $U_1\le U$. Here $g_1(N_1,U_1)$ is the number of accessible states of system 1 at energy $U_1$. A configuration of the combined system is specified by the value of $U_1$, together with the constants $U$, $N_1$, $N_2$. The number of accessible states in a configuration is the product $g_1(N_1,U_1)g_2(N_2,U-U_1)$. The sum over all configurations gives $g(N,U)$.
+
+% Source PDF 58
+\origpage{40}%
+The largest term in the sum in (18) governs the properties of the total system in thermal equilibrium. For an extremum it is necessary that the differential\fn{The notation
+\[\pdc{g_1}{U_1}{N_1}\]
+means that $N_1$ is held constant in the differentiation of $g_1(N_1,U_1)$ with respect to $U_1$. That is, the partial derivative with respect to $U_1$ is defined as
+\[\pdc{g_1}{U_1}{N_1}=\lim_{\Delta U_1\to0}\frac{g_1(N_1,U_1+\Delta U_1)-g_1(N_1,U_1)}{\Delta U_1}.\]
+For example, if $g(x,y)=3x^4y$, then $(\partial g/\partial x)_y=12x^3y$ and $(\partial g/\partial y)_x=3x^4$.} of $g(N,U)$ be zero for an infinitesimal exchange of energy:
+\[
+dg=\pdc{g_1}{U_1}{N_1}g_2dU_1+g_1\pdc{g_2}{U_2}{N_2}dU_2=0;\qquad dU_1+dU_2=0.
+\tag{19}\]
+We divide by $g_1g_2$ and use the result $dU_2=-dU_1$ to obtain the thermal equilibrium condition:
+\[
+\frac{1}{g_1}\pdc{g_1}{U_1}{N_1}=\frac{1}{g_2}\pdc{g_2}{U_2}{N_2},
+\tag{20a}\]
+which we may write as
+\[
+\pdc{\log g_1}{U_1}{N_1}=\pdc{\log g_2}{U_2}{N_2}.
+\tag{20b}\]
+
+We define the quantity $\sigma$, called the \textbf{entropy}, by
+\[
+\boxed{\sigma(N,U)\equiv\log g(N,U),}
+\tag{21}\]
+where $\sigma$ is the Greek letter sigma. We now write (20) in the final form
+\[
+\boxed{\pdc{\sigma_1}{U_1}{N_1}=\pdc{\sigma_2}{U_2}{N_2}.}
+\tag{22}\]
+% Source PDF 59
+\origpage{41}%
+This is the condition for thermal equilibrium for two systems in thermal contact. Here $N_1$ and $N_2$ may symbolize not only the numbers of particles, but all constraints on the systems.
+
+\section{Temperature}
+
+The last equality (22) leads us immediately to the concept of temperature. We know the everyday rule: in thermal equilibrium the temperatures of the two systems are equal:
+\[
+T_1=T_2.
+\tag{23}\]
+This rule must be equivalent to (22), so that $T$ must be a function of $(\partial\sigma/\partial U)_N$. If $T$ denotes the absolute temperature in kelvin, this function is simply the inverse relationship
+\[
+\frac1T=\kB\pdc\sigma UN.
+\tag{24}\]
+The proportionality constant $\kB$ is a universal constant called the \textbf{Boltzmann constant}. As determined experimentally,
+\[
+\begin{aligned}
+\kB&=1.381\times10^{-23}\text{ joules/kelvin}\\
+&=1.381\times10^{-16}\text{ ergs/kelvin}.
+\end{aligned}
+\tag{25}\]
+We defer the discussion to Appendix~B because we prefer to use a more natural temperature scale: we define the \textbf{fundamental temperature} $\tau$ by
+\[
+\boxed{\frac1\tau=\pdc\sigma UN.}
+\tag{26}\]
+This temperature differs from the Kelvin temperature by the scale factor, $\kB$:
+\[
+\boxed{\tau=\kB T.}
+\tag{27}\]
+
+Because $\sigma$ is a pure number, the fundamental temperature $\tau$ has the dimensions of energy. We can use as a temperature scale the energy scale, in whatever unit
+% Source PDF 60
+\origpage{42}%
+may be employed for the latter---joule or erg. This procedure is much simpler than the introduction of the Kelvin scale in which the unit of temperature is arbitrarily selected so that the triple point of water is exactly 273.16~K. The triple point of water is the unique temperature at which water, ice, and water vapor coexist.
+
+Historically, the conventional scale dates from an age in which it was possible to build accurate thermometers even though the relation of temperature to quantum states was as yet not understood. Even at present, it is still possible to measure temperatures with thermometers calibrated in kelvin to a higher precision than the accuracy with which the conversion factor $\kB$ itself is known---about 32 parts per million. Questions of practical thermometry are discussed in Appendix~B.
+
+\begin{comment}
+In (26) we defined the reciprocal of $\tau$ as the partial derivative $(\partial\sigma/\partial U)_N$. It is permissible to take the reciprocal of both sides to write
+\[
+\tau=(\partial U/\partial\sigma)_N.
+\tag{28}\]
+The two expressions (26) and (28) have a slightly different meaning. In (26), the entropy $\sigma$ was given as a function of the independent variables $U$ and $N$ as $\sigma=\sigma(U,N)$. Hence $\tau$ determined from (26) has the same independent variables, $\tau=\tau(U,N)$. In (28), however, differentiation of $U$ with respect to $\sigma$ with $N$ constant implies $U=U(\sigma,N)$, so that $\tau=\tau(\sigma,N)$. The definition of temperature is the same in both cases, but it is expressed as a function of different independent variables. The question ``What are the independent variables?''\ arises frequently in thermal physics because in some experiments we control some variables, and in other experiments we control other variables.
+\end{comment}
+
+\section{Entropy}
+
+The quantity $\sigma\equiv\log g$ was introduced in (21) as the entropy of the system: \textbf{the entropy is defined as the logarithm of the number of states accessible to the system}. As defined, the entropy is a pure number. In classical thermodynamics the entropy $S$ is defined by
+\[
+\frac1T=\pdc SUN.
+\tag{29}\]
+% Source PDF 61
+\origpage{43}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-07}
+  \caption{If the temperature $\tau_1$ is higher than $\tau_2$, the transfer of a positive amount of energy $\delta U$ from system 1 to system 2 will increase the total entropy $\sigma_1+\sigma_2$ of the combined systems over the initial value $\sigma_1(\text{initial})+\sigma_2(\text{initial})$. In other words, the final system will be in a more probable condition if energy flows from the warmer body to the cooler body when thermal contact is established. This is an example of the law of increasing entropy.}\label{fig:2.7}
+\end{figure}%
+As a consequence of (24), we see that $S$ and $\sigma$ are connected by a scale factor:
+\[
+\boxed{S=\kB\sigma.}
+\tag{30}\]
+We will call $S$ the conventional entropy.
+
+The more states that are accessible, the greater the entropy. In the definition of $\sigma(N,U)$ we have indicated a functional dependence of the entropy on the number of particles in the system and on the energy of the system. The entropy may depend on additional independent variables: the entropy of a gas (Chapter~3) depends on the volume.
+
+In the early history of thermal physics the physical significance of the entropy was not known. Thus the author of the article on thermodynamics in the \emph{Encyclopaedia Britannica}, 11th ed.\ (1905), wrote: ``The utility of the conception of entropy \ldots\ is limited by the fact that it does not correspond directly to any directly measurable physical property, but is merely a mathematical function of the definition of absolute temperature.'' We now know what absolute physical property the entropy measures. An example of the comparison of the experimental determination and theoretical calculation of the entropy is discussed in Chapter~6.
+
+Consider the total entropy change $\Delta\sigma$ when we remove a positive amount of energy $\Delta U$ from 1 and add the same amount of energy to 2, as in Figure~2.7.
+% Source PDF 62
+\origpage{44}%
+The total entropy change is
+\[
+\Delta\sigma=\pdc{\sigma_1}{U_1}{N_1}(-\Delta U)+\pdc{\sigma_2}{U_2}{N_2}(\Delta U)=\left(-\frac{1}{\tau_1}+\frac{1}{\tau_2}\right)\Delta U.
+\tag{31}\]
+When $\tau_1>\tau_2$ the quantity in parentheses on the right-hand side is positive, so that the total change of entropy is positive when the direction of energy flow is from the system with the higher temperature to the system with the lower temperature.
+
+\begin{example}[Entropy Increase on Heat Flow]{Entropy increase on heat flow}
+This example makes use of the reader's previous familiarity with heat and specific heat.
+
+(a) Let a 10-g specimen of copper at a temperature of 350~K be placed in thermal contact with an identical specimen at a temperature of 290~K. Let us find the quantity of energy transferred when the two specimens are placed in contact and come to equilibrium at the final temperature $T_f$. The specific heat of metallic copper over the temperature range $15^\circ$C to $100^\circ$C is approximately $0.389\unit{J\,g^{-1}\,K^{-1}}$, according to a standard handbook.
+
+The energy increase of the second specimen is equal to the energy loss of the first; thus the energy increase of the second specimen is, in joules,
+\[
+\Delta U=(3.89\unit{J\,K^{-1}})(T_f-290\unit K)=(3.89\unit{J\,K^{-1}})(350\unit K-T_f),
+\]
+where the temperatures are in kelvin. The final temperature after contact is
+\[
+T_f=\half(350+290)\mathrm K=320\unit K.
+\]
+Thus
+\[
+\Delta U_1=(3.89\unit{J\,K^{-1}})(-30\unit K)=-11.7\unit J,
+\]
+and
+\[
+\Delta U_2=-\Delta U_1=11.7\unit J.
+\]
+
+(b) What is the change of entropy of the two specimens when a transfer of 0.1~J has taken place, almost immediately after initial contact? Notice that this transfer is a small fraction of the final energy transfer as calculated above. Because the energy transfer considered is small, we may suppose the specimens are approximately at their initial temperatures of 350 and 290~K. The entropy of the first body is decreased by
+\[
+\Delta S_1=\frac{-0.1\unit J}{350\unit K}=-2.86\times10^{-4}\unit{J\,K^{-1}}.
+\]
+% Source PDF 63
+\origpage{45}%
+The entropy of the second body is increased by
+\[
+\Delta S_2=\frac{0.1\unit J}{290\unit K}=3.45\times10^{-4}\unit{J\,K^{-1}}.
+\]
+The total entropy increases by
+\[
+\Delta S_1+\Delta S_2=(-2.86+3.45)\times10^{-4}\unit{J\,K^{-1}}=0.59\times10^{-4}\unit{J\,K^{-1}}.
+\]
+In fundamental units the increase of entropy is
+\[
+\Delta\sigma=\frac{0.59\times10^{-4}}{\kB}=\frac{0.59\times10^{-4}\unit{J\,K^{-1}}}{1.38\times10^{-23}\unit{J\,K^{-1}}}=0.43\times10^{19},
+\tag{32}\]
+where $\kB$ is the Boltzmann constant. This result means that the number of accessible states of the two systems increases by the factor $\exp(\Delta\sigma)=\exp(0.43\times10^{19})$.
+\end{example}
+
+\subsection{Law of Increase of Entropy}
+
+We can show that the total entropy always increases when two systems are brought into thermal contact. We have just demonstrated this in a special case. If the total energy $U=U_1+U_2$ is constant, the total multiplicity after the systems are in thermal contact is
+\[
+g(U)=\sum_{U_1}g_1(U_1)g_2(U-U_1),
+\tag{33}\]
+by (18). This expression contains the term $g_1(U_{10})g_2(U-U_{10})$ for the initial multiplicity before contact and many other terms besides. Here $U_{10}$ is the initial energy of system 1 and $U-U_{10}$ is the initial energy of system 2. Because all terms in (33) are positive numbers, the multiplicity is always increased by establishment of thermal contact between two systems. This is a proof of the law of increase of entropy for a well-defined operation.
+
+The significant effect of contact, the effect that stands out even after taking the logarithm of the multiplicity, is not just that the number of terms in the summation is large, but that the largest single term in the summation may be very, very much larger than the initial multiplicity. That is,
+\[
+(g_1g_2)_{\max}\equiv g_1(\hat U_1)g_2(U-\hat U_1)
+\tag{34}\]
+% Source PDF 64
+\origpage{46}%
+may be very, very much larger than the initial term
+\[
+g_1(U_{10})g_2(U-U_{10}).
+\tag{35}\]
+Here $\hat U_1$ denotes the value of $U_1$ for which the product $g_1g_2$ is a maximum. The essential effect is that the systems after contact evolve from their initial configurations to their final configurations. The fundamental assumption implies that evolution in this operation will always take place, with all accessible final states equally probable.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-08}
+  \caption{A system with two parts, 1 and 2, is prepared at zero time with $U_2=0$ and $U_1=U$. Exchange of energy takes place between two parts and presently the system will be found in or close to the most probable configuration. The entropy increases as the system attains configurations of increasing multiplicity or probability. The entropy eventually reaches the entropy $\sigma(U)$ of the most probable configuration.}\label{fig:2.8}
+\end{figure}
+
+The statement
+\[
+\sigma_{\text{final}}\simeq\log(g_1g_2)_{\max}\ge\sigma_{\text{initial}}=\log(g_1g_2)_0
+\tag{36}\]
+is a statement of the \textbf{law of increase of entropy}: the entropy of a closed system tends to remain constant or to increase when a constraint internal to the system is removed. The operation of establishing thermal contact is equivalent to the removal of the constraint that $U_1$, $U_2$ each be constant; after contact only $U_1+U_2$ need be constant.
+
+The evolution of the combined system towards the final thermal equilibrium configuration takes a certain time. If we separate the two systems before they
+% Source PDF 65
+\origpage{47}%
+reach this configuration, we will obtain an intermediate configuration with intermediate energies and an intermediate entropy. It is therefore meaningful to view the entropy as a function of the time that has elapsed since removal of the constraint, called the time of evolution in Figure~2.8.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-09}
+  \caption{Operations that tend to increase the entropy of a system.}\label{fig:2.9}
+\end{figure}
+
+Processes that tend to increase the entropy of a system are shown in Figure~2.9; the arguments in support of each process will be developed in the chapters that follow.
+
+% Source PDF 66
+\origpage{48}%
+For a large system\fn{A large or macroscopic system may be taken to be one with more than $10^{10}$ or $10^{15}$ atoms.} (in thermal contact with another large system) there will never occur spontaneously significant differences between the actual value of the entropy and the value of the entropy of the most probable configuration of the system. We showed this for the model spin system in the argument following (17); we used ``never'' in the sense of not once in the entire age of the universe, $10^{18}$~s. We can only find a significant difference between the actual entropy and the entropy of the most probable configuration of the macroscopic system very shortly after we have changed the nature of the contact between two systems, which implies that we had prepared the system initially in some special way. Special preparation could consist of lining up all the spins in one system parallel to one another or collecting all the molecules in the air of the room into the system formed by a small volume in one corner of the room. Such extreme situations never arise naturally in systems left undisturbed, but arise from artificial operations performed on the system.
+
+Consider the gas in a room: the gas in one half of the room might be prepared initially with a low value of the average energy per molecule, while the gas in the other half of the room might be prepared initially with a higher value of the average energy per molecule. If the gas in the two halves is now allowed to interact by removal of a partition, the gas molecules will come very quickly\fn{The calculation of the time required for the process is largely a problem in hydrodynamics.} to a most probable configuration in which the molecules in both halves of the room have the same average energy. Nothing else will ever be observed to happen. We will never observe the system to leave the most probable configuration and reappear later in the initial specially prepared configuration. This is true even though the equations of motion of physics are reversible in time and do not distinguish past and future.
+
+\section{Laws of Thermodynamics}
+
+When thermodynamics is studied as a nonstatistical subject, four postulates are introduced. These postulates are called the laws of thermodynamics. In essence, these laws are contained within our statistical formulation of thermal physics, but it is useful to exhibit them as separate statements.
+
+\textbf{Zeroth law.}\quad If two systems are in thermal equilibrium with a third system, they must be in thermal equilibrium with each other. This law is a consequence
+% Source PDF 67
+\origpage{49}%
+of the condition (20b) for equilibrium in thermal contact:
+\[
+\pdc{\log g_1}{U_1}{N_1}=\pdc{\log g_3}{U_3}{N_3};\qquad\pdc{\log g_2}{U_2}{N_2}=\pdc{\log g_3}{U_3}{N_3}.
+\]
+In other words, $\tau_1=\tau_3$ and $\tau_2=\tau_3$ imply $\tau_1=\tau_2$.
+
+\textbf{First law.}\quad Heat is a form of energy. This law is no more than a statement of the principle of conservation of energy. Chapter~8 discusses what form of energy heat is.
+
+\textbf{Second law.}\quad There are many equivalent statements of the second law. We shall use the statistical statement, which we have called the law of increase of entropy, applicable when a constraint internal to a closed system is removed. The commonly used statement of the law of increase of entropy is: ``If a closed system is in a configuration that is not the equilibrium configuration, the most probable consequence will be that the entropy of the system will increase monotonically in successive instants of time.'' This is a looser statement than the one we gave with Eq.~(36) above.
+
+The traditional thermodynamic statement is the Kelvin-Planck formulation of second law of thermodynamics: ``It is impossible for any cyclic process to occur whose sole effect is the extraction of heat from a reservoir and the performance of an equivalent amount of work.'' An engine that violates the second law by extracting the energy of one heat reservoir is said to be performing perpetual motion of the second kind. We will see in Chapter~8 that the Kelvin-Planck formulation is a consequence of the statistical statement.
+
+\textbf{Third law.}\quad The entropy of a system approaches a constant value as the temperature approaches zero. The earliest statement of this law, due to Nernst, is that at the absolute zero the entropy difference disappears between all those configurations of a system which are in internal thermal equilibrium. The third law follows from the statistical definition of the entropy, provided that the ground state of the system has a well-defined multiplicity. If the ground state multiplicity is $g(0)$, the corresponding entropy is $\sigma(0)=\log g(0)$ as $\tau\to0$. From a quantum point of view, the law does not appear to say much that is not implicit in the definition of entropy, provided, however, that the system is in its lowest set of quantum states at absolute zero. Except for glasses, there would not be any objection to affirming that $g(0)$ is a small number and $\sigma(0)$ is essentially zero. Glasses have a frozen-in disorder, and for them $\sigma(0)$ can be substantial, of the order of the number of atoms $N$. What the third law tells us in real life is that curves of many reasonable physical quantities plotted against $\tau$ must come in flat as $\tau$ approaches 0.
+
+% Source PDF 68
+\subsection{Entropy as a Logarithm}
+\origpage{50}%
+
+Several useful properties follow from the definition of the entropy as the logarithm of the number of accessible states, instead of as the number of accessible states itself. First, the entropy of two independent systems is the sum of the separate entropies.
+
+Second, the entropy is entirely insensitive---for all practical purposes---to the precision $\delta U$ with which the energy of a closed system is defined. We have never meant to imply that the system energy is known exactly, a circumstance that for a discrete spectrum of energy eigenvalues would make the number of accessible states depend erratically on the energy. We have simply not paid much attention to the precision, whether it be determined by the uncertainty principle $\delta U\,\delta(\text{time})\sim\hbar$, or determined otherwise. Define $\dos(U)$ as the number of accessible states per unit energy range; $\dos(U)$ can be a suitable smoothed average centered at $U$. Then $g(U)=\dos(U)\delta U$ is the number of accessible states in the range $\delta U$ at $U$. The entropy is
+\[
+\sigma(U)=\log\dos(U)\delta U=\log\dos(U)+\log\delta U.
+\tag{37}\]
+Typically, as for the system of $N$ spins, the total number of states will be of the order of $2^N$. If the total energy is of the order of $N$ times some average one-particle energy $\Delta$, then $\dos(U)\sim2^N/N\Delta$. Thus
+\[
+\sigma(U)=N\log2-\log N\Delta+\log\delta U.
+\tag{38}\]
+Let $N=10^{20}$; $\Delta=10^{-14}$ erg; and $\delta U=10^{-1}$ erg.
+\[
+\sigma(U)=0.69\times10^{20}-13.82-2.3.
+\tag{39}\]
+We see from this example that the value of the entropy is dominated overwhelmingly by the value of $N$; the precision $\delta U$ is without perceptible effect on the result. In the problem of $N$ free particles in a box, the number of states is proportional to something like $U^N\delta U$, whence $\sigma\sim N\log U+\log\delta U$. Again the term in $N$ is dominant, a conclusion independent of even the system of units used for the energy.
+
+\begin{example}[Perpetual Motion of the Second Kind]{Perpetual motion of the second kind}
+Early in our study of physics we came to understand the impossibility of a perpetual motion machine, a machine that will give forth more energy than it absorbs.
+
+% Source PDF 69
+\origpage{51}%
+Equally impossible is a perpetual motion machine of the second kind, as it is called, in which heat is extracted from part of the environment and delivered to another part of the environment, the difference in temperature thus established being used to power a heat engine that delivers mechanical work available for any purpose at no cost to us. In brief, we cannot propel a ship by cooling the surrounding ocean to extract the energy necessary to propel the ship. The spontaneous transfer of energy from the low temperature ocean to a higher temperature boiler on the ship would decrease the total entropy of the combined systems and would thus be in violation of the law of increase of entropy.
+\end{example}
+
+\section{Summary}
+\begin{summary}
+\item The fundamental assumption is that a closed system is equally likely to be in any of the quantum states accessible to it.
+\item If $P(s)$ is the probability that a system is in the state $s$, the average value of a quantity $X$ is
+\[
+\av X=\sum_sX(s)P(s).
+\]
+\item An ensemble of systems is composed of very many systems, all constructed alike.
+\item The number of accessible states of the combined systems 1 and 2 is
+\[
+g(s)=\sum_sg_1(s_1)g_2(s-s_1),
+\]
+where $s_1+s_2=s$.
+\item The entropy $\sigma(N,U)\equiv\log g(N,U)$. The relation $S=\kB\sigma$ connects the conventional entropy $S$ with the fundamental entropy $\sigma$.
+\item The fundamental temperature $\tau$ is defined by
+\[
+1/\tau\equiv(\partial\sigma/\partial U)_{N,V}.
+\]
+The relation $\tau=\kB T$ connects the fundamental temperature and the conventional temperature.
+\item The law of increase of entropy states that the entropy of a closed system tends to remain constant or to increase when a constraint internal to the system is removed.
+% Source PDF 70
+\origpage{52}%
+\item The thermal equilibrium values of the physical properties of a system are defined as averages over all states accessible when the system is in contact with a large system or reservoir. If the first system also is large, the thermal equilibrium properties are given accurately by consideration of the states in the most probable configuration alone.
+\end{summary}
+
+\section{Problems}
+
+\problem[Entropy and Temperature]{Entropy and temperature}
+Suppose $g(U)=CU^{3N/2}$, where $C$ is a constant and $N$ is the number of particles. (a) Show that $U=\tfrac32N\tau$. (b) Show that $(\partial^2\sigma/\partial U^2)_N$ is negative. This form of $g(U)$ actually applies to an ideal gas.
+
+\problem{Paramagnetism}
+Find the equilibrium value at temperature $\tau$ of the fractional magnetization
+\[
+M/Nm=2\av s/N
+\]
+of the system of $N$ spins each of magnetic moment $m$ in a magnetic field $B$. The spin excess is $2s$. Take the entropy as the logarithm of the multiplicity $g(N,s)$ as given in (1.35):
+\[
+\sigma(s)\simeq\log g(N,0)-2s^2/N,
+\tag{40}\]
+for $|s|\ll N$. \emph{Hint}: Show that in this approximation
+\[
+\sigma(U)=\sigma_0-U^2/2m^2B^2N,
+\tag{41}\]
+with $\sigma_0=\log g(N,0)$. Further, show that $1/\tau=-U/m^2B^2N$, where $U$ denotes $\av U$, the thermal average energy.
+
+\problem[Quantum Harmonic Oscillator]{Quantum harmonic oscillator}
+(a) Find the entropy of a set of $N$ oscillators of frequency $\omega$ as a function of the total quantum number $n$. Use the multiplicity function (1.55) and make the Stirling approximation $\log N!\simeq N\log N-N$. Replace $N-1$ by $N$. (b) Let $U$ denote the total energy $n\hbar\omega$ of the oscillators. Express the entropy as $\sigma(U,N)$. Show that the total energy at temperature $\tau$ is
+\[
+U=\frac{N\hbar\omega}{\exp(\hbar\omega/\tau)-1}.
+\tag{42}\]
+This is the Planck result; it is derived again in Chapter~4 by a powerful method that does not require us to find the multiplicity function.
+
+% Source PDF 71
+\origpage{53}%
+\problem[The Meaning of ``Never'']{The meaning of ``never''}
+It has been said\fn{J. Jeans, \emph{Mysterious universe}, Cambridge University Press, 1930, p.~4. The statement is attributed to Huxley.} that ``six monkeys, set to strum unintelligently on typewriters for millions of years, would be bound in time to write all the books in the British Museum.'' This statement is nonsense, for it gives a misleading conclusion about very, very large numbers. Could all the monkeys in the world have typed out a single specified book in the age of the universe?\fn{For a related mathematico-literary study, see ``The Library of Babel,'' by the fascinating Argentine writer Jorge Luis Borges, in \emph{Ficciones}, Grove Press, Evergreen paperback, 1962, pp.~79--88.}
+
+Suppose that $10^{10}$ monkeys have been seated at typewriters throughout the age of the universe, $10^{18}$~s. This number of monkeys is about three times greater than the present human population\fn{For every person now alive, some thirty persons have once lived. This figure is quoted by A.~C. Clarke in \emph{2001}. We are grateful to the Population Reference Bureau and to Dr.~Roger Revelle for explanations of the evidence. The cumulative number of man-seconds is $2\times10^{20}$, if we take the average lifetime as $2\times10^9$~s and the number of lives as $1\times10^{11}$. The cumulative number of man-seconds is much less than the number of monkey-seconds ($10^{28}$) taken in the problem.} of the earth. We suppose that a monkey can hit 10 typewriter keys per second. A typewriter may have 44 keys; we accept lowercase letters in place of capital letters. Assuming that Shakespeare's \emph{Hamlet} has $10^5$ characters, will the monkeys hit upon \emph{Hamlet}?
+
+(a) Show that the probability that any given sequence of $10^5$ characters typed at random will come out in the correct sequence (the sequence of \emph{Hamlet}) is of the order of
+\[
+(\tfrac{1}{44})^{100\,000}=10^{-164\,345},
+\]
+where we have used $\log_{10}44=1.64345$.
+
+(b) Show that the probability that a \emph{monkey-Hamlet} will be typed in the age of the universe is approximately $10^{-164\,316}$. The probability of \emph{Hamlet} is therefore zero in any operational sense of an event, so that the original statement at the beginning of this problem is nonsense: one book, much less a library, will never occur in the total literary production of the monkeys.
+
+\problem[Additivity of the Entropy for Two Spin Systems]{Additivity of entropy for two spin systems}
+Given two systems of $N_1\simeq N_2=10^{22}$ spins with multiplicity functions $g_1(N_1,s_1)$ and $g_2(N_2,s-s_1)$, the product $g_1g_2$ as a function of $s_1$ is relatively sharply peaked at $s_1=\hat s_1$. For $s_1=\hat s_1+10^{12}$, the product $g_1g_2$ is reduced by $10^{-174}$ from its peak value. Use the Gaussian approximation to the multiplicity function; the form (17) may be useful.
+
+(a) Compute $g_1g_2/(g_1g_2)_{\max}$ for $s_1=\hat s_1+10^{11}$ and $s=0$.
+
+(b) For $s=10^{20}$, by what factor must you multiply $(g_1g_2)_{\max}$ to make it equal to $\sum_{s_1}g_1(N_1,s_1)g_2(N_2,s-s_1)$; give the factor to the nearest order of magnitude.
+
+% Source PDF 72
+\origpage{54}%
+(c) How large is the fractional error in the entropy when you ignore this factor?
+
+\problem[Integrated Deviation]{Integrated deviation}
+For the example that gave the result (17), calculate approximately the probability that the fractional deviation from equilibrium $\delta/N_1$ is $10^{-10}$ or larger. Take $N_1=N_2=10^{22}$. You will find it convenient to use an asymptotic expansion for the complementary error function. When $x\gg1$,
+\[
+2x\exp(x^2)\int_x^\infty\exp(-t^2)\,dt\approx1+\text{small terms}.
+\]

@@ -1,0 +1,7 @@
+\begin{tikzpicture}[font=\small,y=.42cm]
+\node at (0,6.2) {$s$}; \node at (3.7,6.2) {$U(s)/mB$}; \node at (5.3,6.2) {$g(s)$}; \node at (6.8,6.2) {$\log g(s)$};
+\foreach \s/\u/\g/\l in {-5/+10/1/0,-4/+8/10/2.30,-3/+6/45/3.81,-2/+4/120/4.79,-1/+2/210/5.35,0/0/252/5.53,
+  +1/-2/210/5.35,+2/-4/120/4.79,+3/-6/45/3.81,+4/-8/10/2.30,+5/-10/1/0}{
+  \draw[BodyBlue,line width=.95pt] (.6,-\s)--(2.4,-\s);
+  \node at (0,-\s) {$\s$}; \node at (3.7,-\s) {$\u$}; \node at (5.3,-\s) {\g}; \node at (6.8,-\s) {\l};}
+\end{tikzpicture}

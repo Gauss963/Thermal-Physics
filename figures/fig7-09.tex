@@ -1,0 +1,9 @@
+\begin{tikzpicture}[>={Latex[length=2mm,width=1.5mm]}]
+\begin{axis}[book,width=11.4cm,height=5.6cm,xmin=0,xmax=.3,ymin=2,ymax=3,xtick={0,.1,.2,.3},xticklabels={0,0.1,0.2,0.3},ytick={2,2.5,3},yticklabels={2.0,2.5,3.0},minor y tick num=4,grid=major,
+  xlabel={$T^2$, in $\mathrm{K^2}$},ylabel={$C/T$, in $\mathrm{mJ\,mol^{-1}\,K^{-2}}$}]
+\addplot[curve] coordinates {(0,2.08)(.3,2.882)};
+\addplot[points] coordinates {(0.06276,2.244)(0.06784,2.253)(0.07291,2.267)(0.07753,2.284)(0.0826,2.307)(0.08399,2.284)(0.08768,2.307)(0.09368,2.32)(0.1071,2.356)(0.1135,2.364)(0.1218,2.413)(0.1334,2.44)(0.1394,2.467)(0.1555,2.489)(0.1606,2.52)(0.18,2.547)(0.1883,2.591)(0.2049,2.627)(0.2109,2.658)(0.2321,2.707)(0.2344,2.707)(0.2473,2.742)(0.2773,2.813)(0.2967,2.88)};
+\node at (axis cs:.05,2.62) {Potassium};
+\draw[->] (axis cs:.19,2.79)--(axis cs:.218,2.655); \node[fill=white,inner sep=1.5pt] at (axis cs:.148,2.79) {$C/T=2.08+2.57T^2$};
+\end{axis}
+\end{tikzpicture}

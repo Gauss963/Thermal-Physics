@@ -1,0 +1,10 @@
+\begin{tikzpicture}[font=\footnotesize,x=.5cm,y=.17cm]
+\foreach \y in {10,20} \draw[Guide!60] (-2.5,\y)--(12.5,\y);
+\foreach \n/\g in {0/0,1/1,2/2,3/11,4/23,5/26,6/18,7/11,8/4,9/3,10/1}{
+  \draw[BodyBlue,line width=.8pt,fill=BodyBlue!7] (\n-.5,0) rectangle (\n+.5,\g);
+  \node[below] at (\n,0) {\n};}
+\draw (-2.5,0) rectangle (12.5,30);
+\foreach \y in {0,10,20,30} \node[left] at (-2.5,\y) {\y};
+\node at (5,-4) {Number of heads};
+\node[rotate=90,align=center] at (-5,15) {Number of times in 100 throws\\ a given number of heads occurred};
+\end{tikzpicture}

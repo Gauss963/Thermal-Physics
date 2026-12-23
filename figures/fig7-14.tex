@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>={Latex[length=2mm,width=1.5mm]}]
+\begin{axis}[book,width=6.8cm,height=8.6cm,xmin=0,xmax=4,ymin=0,ymax=150,xtick={0,...,4},ytick={0,25,...,150},grid=major,
+  xlabel={Temperature, in K},ylabel={Pressure, in atm}]
+\begin{scope}[every node/.style={fill=white,inner sep=1.5pt}]
+\node at (axis cs:1.1,62.5) {Solid helium}; \node at (axis cs:3.15,37.5) {Liquid He I}; \node at (axis cs:.95,12) {Liquid He II};
+\node (m) at (axis cs:2.55,115) {Melting curve}; \draw[->] (axis cs:3.35,114)--(axis cs:3.78,110);
+\node[align=center] at (axis cs:3.1,12) {Transition\\ curve}; \draw[->] (axis cs:2.5,12)--(axis cs:2.13,8.5);
+\end{scope}
+\addplot[curve,densely dashed] coordinates {(0,25.3)(1.1,25.3)};
+\addplot[curve,smooth,tension=.5] coordinates {(1.1,25.3)(1.4,26)(1.65,27.8)(1.8,30)(2,36.5)(2.4,50)(3,75)(3.5,98)(4,121)};
+\addplot[curve2] coordinates {(1.79,29.7)(2,15.5)(2.24,0)};
+\end{axis}
+\end{tikzpicture}

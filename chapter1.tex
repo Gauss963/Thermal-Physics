@@ -1,0 +1,476 @@
+% Source PDF 23
+\chapter{States of a Model System}
+\origpage{5}%
+\chaptertoc
+
+% Source PDF 24
+\origpage{6}%
+\begin{epigraphs}
+But although, as a matter of history, statistical mechanics owes its origin to investigations in thermodynamics, it seems eminently worthy of an independent development, both on account of the elegance and simplicity of its principles, and because it yields new results and places old truths in a new light in departments quite outside of thermodynamics.
+\epiby{J.~W. Gibbs}
+A theory is the more impressive the greater the simplicity of its premises, the more different kinds of things it relates, and the more extended its area of applicability. Therefore the deep impression that classical thermodynamics made upon me. It is the only physical theory of universal content which I am convinced will never be overthrown, within the framework of applicability of its basic concepts.
+\epiby{A. Einstein}
+\end{epigraphs}
+
+% Source PDF 25
+\origpage{7}%
+\chapterstart
+Thermal physics is the fruit of the union of statistical and mechanical principles. Mechanics tells us the meaning of work; thermal physics tells us the meaning of heat. There are three new quantities in thermal physics that do not appear in ordinary mechanics: entropy, temperature, and free energy. We shall motivate their definitions in the first three chapters and deduce their consequences thereafter.
+
+Our point of departure for the development of thermal physics is the concept of the stationary quantum states of a system of particles. When we can count the quantum states accessible to a system, we know the entropy of the system, for the entropy is defined as the logarithm of the number of states (Chapter~2). The dependence of the entropy on the energy of the system defines the temperature. From the entropy, the temperature, and the free energy we find the pressure, the chemical potential, and all other thermodynamic properties of the system.
+
+For a system in a stationary quantum state, all observable physical properties such as the energy and the number of particles are independent of the time. For brevity we usually omit the word stationary; the quantum states that we treat are stationary except when we discuss transport processes in Chapters 14--15. The systems we discuss may be composed of a single particle or, more often, of many particles. The theory is developed to handle general systems of interacting particles, but powerful simplifications can be made in special problems for which the interactions may be neglected.
+
+Each quantum state has a definite energy. States with identical energies are said to belong to the same energy level. The \textbf{multiplicity} or degeneracy of an energy level is the number of quantum states with very nearly the same energy. It is the number of quantum states that is important in thermal physics, not the number of energy levels. We shall frequently deal with sums over all quantum states. Two states at the same energy must always be counted as two states, not as one level.
+
+Let us look at the quantum states and energy levels of several atomic systems. The simplest is hydrogen, with one electron and one proton. The low-lying energy levels of hydrogen are shown in Figure~1.1. The zero of energy in the figure is taken at the state of lowest energy. The number of quantum states belonging to the same energy level is in parentheses. In the figure we overlook that the proton has a spin of $\half\hbar$ and has two independent orientations, parallel
+% Source PDF 26
+\origpage{8}%
+or antiparallel to the direction of an arbitrary external axis, such as the direction of a magnetic field. To take account of the two orientations we should double the values of the multiplicities shown for atomic hydrogen.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-01}
+  \caption{Low-lying energy levels of atomic hydrogen, lithium, and boron. The energies are given in electron volts, with $1\unit{eV}=1.602\times10^{-12}\unit{erg}$. The numbers in parentheses give the number of quantum states having the same energy, with no account taken of the spin of the nucleus. The zero of energy in the figure is taken for convenience at the lowest energy state of each atom.}\label{fig:1.1}
+\end{figure}
+
+An atom of lithium has three electrons which move about the nucleus. Each electron interacts with the nucleus, and each electron also interacts with all the
+% Source PDF 27
+\origpage{9}%
+other electrons. The energies of the levels of lithium shown in the figure are the collective energies of the entire system. The energy levels shown for boron, which has five electrons, are also the energies of the entire system.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-02}
+  \caption{Energy levels, multiplicities, and quantum numbers $n_x$, $n_y$, $n_z$ of a particle confined to a cube.}\label{fig:1.2}
+\end{figure}
+
+The energy of a system is the total energy of all particles, kinetic plus potential, with account taken of interactions between particles. A quantum state of the system is a state of all particles. Quantum states of a one-particle system are called \textbf{orbitals}. The low-lying energy levels of a single particle of mass $M$ confined to a cube of side $L$ are shown in Figure~1.2. We shall find in Chapter~3
+% Source PDF 28
+\origpage{10}%
+that an orbital of a free particle can be characterized by three positive integral quantum numbers $n_x$, $n_y$, $n_z$. The energy is
+\[
+\eps=\frac{\hbar^2}{2M}\left(\frac\pi L\right)^2(n_x{}^2+n_y{}^2+n_z{}^2).
+\tag{1}\]
+The multiplicities of the levels are indicated in the figure. The three orbitals with $(n_x,n_y,n_z)$ equal to (4,1,1), (1,4,1), and (1,1,4) all have $n_x{}^2+n_y{}^2+n_z{}^2=18$; the corresponding energy level has the multiplicity 3.
+
+To describe the statistical properties of a system of $N$ particles, it is essential to know the set of values of the energy $\eps_s(N)$, where $\eps$ is the energy of the quantum state $s$ of the $N$ particle system. Indices such as $s$ may be assigned to the quantum states in any convenient arbitrary way, but two different states should not be assigned the same index.
+
+It is a good idea to start our program by studying the properties of simple model systems for which the energies $\eps_s(N)$ can be calculated exactly. We choose as a model a simple binary system because the general statistical properties found for the model system are believed to apply equally well to any realistic physical system. This assumption leads to predictions that always agree with experiment. What general statistical properties are of concern will become clear as we go along.
+
+\section{Binary Model Systems}
+
+The binary model system is illustrated in Figure~1.3. We assume there are $N$ separate and distinct sites fixed in space, shown for convenience on a line. Attached to each site is an elementary magnet that can point only up or down, corresponding to magnetic moments $\pm m$. To understand the system means to count the states. This requires no knowledge of magnetism: an element of the system can be any site capable of two states, labeled as yes or no, red or blue, occupied or unoccupied, zero or one, plus one or minus one. The sites are numbered, and sites with different numbers are supposed not to overlap in physical space. You might even think of the sites as numbered parking spaces in a car parking lot, as in Figure~1.4. Each parking space has two states, vacant or occupied by one car.
+
+Whatever the nature of our objects, we may designate the two states by arrows that can only point straight up or straight down. If the magnet points up, we say that the magnetic moment is $+m$. If the magnet points down, the magnetic moment is $-m$.
+
+% Source PDF 29
+\origpage{11}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-03}
+  \caption{Model system composed of 10 elementary magnets at fixed sites on a line, each having magnetic moment $\pm m$. The numbers shown are attached to the sites; each site has its own magnet. We assume there are no interactions among the magnets and there is no external magnetic field. Each magnetic moment may be oriented in two ways, up or down, so that there are $2^{10}$ distinct arrangements of the 10 magnetic moments shown in the figure. If the arrangements are selected in a random process, the probability of finding the particular arrangement shown is $1/2^{10}$.}\label{fig:1.3}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-04}
+  \caption{State of a parking lot with 10 numbered parking spaces. The \occupied's denote spaces occupied by a car; the \vacant's denote vacant spaces. This particular state is equivalent to that shown in Figure~1.3.}\label{fig:1.4}
+\end{figure}
+
+Now consider $N$ different sites, each of which bears a moment that may assume the values $\pm m$. Each moment may be oriented in two ways with a probability independent of the orientation of all other moments. The total number of arrangements of the $N$ moments is $2\times2\times2\times\cdots2=2^N$. A state of the system is specified by giving the orientation of the moment on each site; there are $2^N$ states. We may use the following simple notation for a single state of the system of $N$ sites:
+\[
+\up\up\dn\dn\dn\up\dn\up\up\up\cdots.
+\tag{2}\]
+% Source PDF 30
+\origpage{12}%
+The sites themselves are assumed to be arranged in a definite order. We may number them in sequence from left to right, as we did in Figure~1.3. According to this convention the state (2) also can be written as
+\[
+\up_1\up_2\dn_3\dn_4\dn_5\up_6\dn_7\up_8\up_9\up_{10}\cdots.
+\tag{3}\]
+Both sets of symbols (2) and (3) denote the same state of the system, the state in which the magnetic moment on site 1 is $+m$; on site 2, the moment is $+m$; on site 3, the moment is $-m$; and so forth.
+
+It is not hard to convince yourself that every distinct state of the system is contained in a symbolic product of $N$ factors:
+\[
+(\up_1+\dn_1)(\up_2+\dn_2)(\up_3+\dn_3)\cdots(\up_N+\dn_N).
+\tag{4}\]
+The multiplication rule is defined by
+\[
+(\up_1+\dn_1)(\up_2+\dn_2)=\up_1\up_2+\up_1\dn_2+\dn_1\up_2+\dn_1\dn_2.
+\tag{5}\]
+The function (4) on multiplication generates a sum of $2^N$ terms, one for each of the $2^N$ possible states. Each term is a product of $N$ individual magnetic moment symbols, with one symbol for each elementary magnet on the line. Each term denotes an independent state of the system and is a simple product of the form $\up_1\up_2\dn_3\cdots\up_N$, for example.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-05}
+  \caption{The four different states of a system of two elements numbered 1 and 2, where each element can have two conditions. The element is a magnet which can be in condition $\up$ or condition $\dn$.}\label{fig:1.5}
+\end{figure}
+
+For a system of two elementary magnets, we multiply $(\up_1+\dn_1)$ by $(\up_2+\dn_2)$ to obtain the four possible states of Figure~1.5:
+\[
+(\up_1+\dn_1)(\up_2+\dn_2)=\up_1\up_2+\up_1\dn_2+\dn_1\up_2+\dn_1\dn_2.
+\tag{6}\]
+The sum is not a state but is a way of listing the four possible states of the system. The product on the left-hand side of the equation is called a generating function: it generates the states of the system.
+
+% Source PDF 31
+\origpage{13}%
+The generating function for the states of a system of three magnets is
+\[
+(\up_1+\dn_1)(\up_2+\dn_2)(\up_3+\dn_3).
+\]
+This expression on multiplication generates $2^3=8$ different states:
+\[
+\renewcommand{\arraystretch}{1.3}
+\begin{array}{r@{\qquad}c@{\quad}c@{\quad}c}
+\text{Three magnets up:} & & \up_1\up_2\up_3 &\\
+\text{Two magnets up:} & \up_1\up_2\dn_3 & \up_1\dn_2\up_3 & \dn_1\up_2\up_3\\
+\text{One magnet up:} & \up_1\dn_2\dn_3 & \dn_1\up_2\dn_3 & \dn_1\dn_2\up_3\\
+\text{None up:} & & \dn_1\dn_2\dn_3. &
+\end{array}
+\]
+
+The total magnetic moment of our model system of $N$ magnets each of magnetic moment $m$ will be denoted by $M$, which we will relate to the energy in a magnetic field. The value of $M$ varies from $Nm$ to $-Nm$. The set of possible values is given by
+\[
+M=Nm,\quad(N-2)m,\quad(N-4)m,\quad(N-6)m,\quad\cdots,\quad-Nm.
+\tag{7}\]
+The set of possible values of $M$ is obtained if we start with the state for which all magnets are up ($M=Nm$) and reverse one at a time. We may reverse $N$ magnets to obtain the ultimate state for which all magnets are down ($M=-Nm$).
+
+There are $N+1$ possible values of the total moment, whereas there are $2^N$ states. When $N\gg1$, we have $2^N\gg N+1$. There are many more states than values of the total moment. If $N=10$, there are $2^{10}=1024$ states distributed among 11 different values of the total magnetic moment. For large $N$ many different states of the system may have the same value of the total moment $M$. We will calculate in the next section how many states have a given value of $M$.
+
+Only one state of a system has the moment $M=Nm$; that state is
+\[
+\up\up\up\up\cdots\up\up\up\up.
+\tag{8}\]
+There are $N$ ways to form a state with one magnet down:
+\[
+\dn\up\up\up\cdots\up\up\up\up
+\tag{9}\]
+is one such state; another is
+\[
+\up\dn\up\up\cdots\up\up\up\up,
+\tag{10}\]
+% Source PDF 32
+\origpage{14}%
+and the other states with one magnet down are formed from (8) by reversing any single magnet. The states (9) and (10) have total moment $M=Nm-2m$.
+
+\subsection{Enumeration of States and the Multiplicity Function}
+
+We use the word spin as a shorthand for elementary magnet. It is convenient to assume that $N$ is an even number. We need a mathematical expression for the number of states with $N_\up=\half N+s$ magnets up and $N_\dn=\half N-s$ magnets down, where $s$ is an integer. When we turn one magnet from the up to the down orientation, $\half N+s$ goes to $\half N+s-1$ and $\half N-s$ goes to $\half N-s+1$. The difference (number up $-$ number down) changes from $2s$ to $2s-2$. The difference
+\[
+N_\up-N_\dn=2s
+\tag{11}\]
+is called the \textbf{spin excess}. The spin excess of the 4 states in Figure~1.5 is $2,0,0,-2$, from left to right. The factor of 2 in (11) appears to be a nuisance at this stage, but it will prove to be convenient.
+
+The product in (4) may be written symbolically as
+\[
+(\up+\dn)^N.
+\]
+We may drop the site labels (the subscripts) from (4) when we are interested only in how many of the magnets in a state are up or down, and not in which particular sites have magnets up or down. If we drop the labels and neglect the order in which the arrows appear in a given product, then (5) becomes
+\[
+(\up+\dn)^2=\up\up+2\up\dn+\dn\dn;
+\]
+further,
+\[
+(\up+\dn)^3=\up\up\up+3\up\up\dn+3\up\dn\dn+\dn\dn\dn.
+\]
+
+We find $(\up+\dn)^N$ for arbitrary $N$ by the binomial expansion
+\[
+\begin{aligned}
+(x+y)^N&=x^N+Nx^{N-1}y+\half N(N-1)x^{N-2}y^2+\cdots+y^N\\
+&=\sum_{t=0}^{N}\frac{N!}{(N-t)!\,t!}x^{N-t}y^t.
+\end{aligned}
+\tag{12}\]
+% Source PDF 33
+\origpage{15}%
+We may write the exponents of $x$ and $y$ in a slightly different, but equivalent, form by replacing $t$ with $\half N-s$:
+\[
+(x+y)^N=\sum_{s=-\frac12N}^{\frac12N}\frac{N!}{(\half N+s)!\,(\half N-s)!}x^{\frac12N+s}y^{\frac12N-s}.
+\tag{13}\]
+With this result the symbolic expression $(\up+\dn)^N$ becomes
+\[
+(\up+\dn)^N\equiv\sum_s\frac{N!}{(\half N+s)!\,(\half N-s)!}\up^{\frac12N+s}\dn^{\frac12N-s}.
+\tag{14}\]
+The coefficient of the term in $\up^{\frac12N+s}\dn^{\frac12N-s}$ is the number of states having $N_\up=\half N+s$ magnets up and $N_\dn=\half N-s$ magnets down. This class of states has spin excess $N_\up-N_\dn=2s$ and net magnetic moment $2sm$. Let us denote the number of states in this class by $g(N,s)$, for a system of $N$ magnets:
+\[
+\boxed{g(N,s)=\frac{N!}{(\half N+s)!\,(\half N-s)!}=\frac{N!}{N_\up!\,N_\dn!}.}
+\tag{15}\]
+Thus (14) is written as
+\[
+(\up+\dn)^N=\sum_{s=-\frac12N}^{\frac12N}g(N,s)\up^{\frac12N+s}\dn^{\frac12N-s}.
+\tag{16}\]
+
+We shall call $g(N,s)$ the \textbf{multiplicity function}; it is the number of states having the same value of $s$. The reason for our definition emerges when a magnetic field is applied to the spin system: in a magnetic field, states of different values of $s$ have different values of the energy, so that our $g$ is equal to the multiplicity of an energy level in a magnetic field. Until we introduce a magnetic field, all states of the model system have the same energy, which may be taken as zero. Note from (16) that the total number of states is given by
+\[
+\sum_{s=-\frac12N}^{s=\frac12N}g(N,s)=(1+1)^N=2^N.
+\tag{17}\]
+Examples related to $g(N,s)$ for $N=10$ are given in Figures 1.6 and 1.7. For a coin, ``heads'' could stand for ``magnet up'' and ``tails'' could stand for ``magnet down.''
+
+% Source PDF 34
+\origpage{16}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-06}
+  \caption[]{Number of distinct arrangements of $5+s$ spins up and $5-s$ spins down. Values of $g(N,s)$ are for $N=10$, where $2s$ is the spin excess $N\up-N\dn$. The total number of states is $\displaystyle 2^{10}=\sum_{s=-5}^{5}g(10,s)$. The values of the $g$'s are taken from a table of the binomial coefficients.}\label{fig:1.6}
+\end{figure}
+
+\subsection{Binary Alloy System}
+
+To illustrate that the exact nature of the two states on each site is irrelevant to the result, we consider an alternate system---an alloy crystal with $N$ distinct sites, numbered from 1 through 12 in Figure~1.8. Each site is occupied by either an atom of chemical species A or an atom of chemical species B, with no provision for vacant sites. In brass, A could be copper and B zinc. In analogy to (3), a single state of the alloy system can be written as
+\[
+\mathrm{A_1B_2B_3A_4B_5A_6B_7B_8B_9A_{10}A_{11}A_{12}}\cdots.
+\tag{18}\]
+
+% Source PDF 35
+\origpage{17}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-07}
+  \caption{An experiment was done in which 10 pennies were thrown 100 times. The number of heads in each throw was recorded.}\label{fig:1.7}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-08}
+  \caption{A binary alloy system of two chemical components A and B, whose atoms occupy distinct numbered sites.}\label{fig:1.8}
+\end{figure}
+
+% Source PDF 36
+\origpage{18}%
+\noindent
+Every distinct state of a binary alloy system on $N$ sites is contained in the symbolic product of $N$ factors:
+\[
+(\mathrm A_1+\mathrm B_1)(\mathrm A_2+\mathrm B_2)(\mathrm A_3+\mathrm B_3)\cdots(\mathrm A_N+\mathrm B_N),
+\tag{19}\]
+in analogy to (4). The average composition of a binary alloy is specified conventionally by the chemical formula $\mathrm A_{1-x}\mathrm B_x$, which means that out of a total of $N$ atoms, the number of A atoms is $N_{\mathrm A}=(1-x)N$ and the number of B atoms is $N_{\mathrm B}=xN$. Here $x$ lies between 0 and 1.
+
+The symbolic expression
+\[
+(\mathrm A+\mathrm B)^N=\sum_{t=0}^{N}\frac{N!}{(N-t)!\,t!}\mathrm A^{N-t}\,\mathrm B^t
+\tag{20}\]
+is analogous to the result (12). The coefficient of the term in $\mathrm A^{N-t}\,\mathrm B^t$ gives the number $g(N,t)$ of possible arrangements or states of $N-t$ atoms A and $t$ atoms B on $N$ sites:
+\[
+g(N,t)=\frac{N!}{(N-t)!\,t!}=\frac{N!}{N_{\mathrm A}!\,N_{\mathrm B}!},
+\tag{21}\]
+which is identical to the result (15) for the spin model system, except for notation.
+
+\subsection{Sharpness of the Multiplicity Function}
+
+We know from common experience that systems held at constant temperature usually have well-defined properties; this stability of physical properties is a major prediction of thermal physics. The stability follows as a consequence of the exceedingly sharp peak in the multiplicity function and of the steep variation of that function away from the peak. We can show explicitly that for a very large system, the function $g(N,s)$ defined by (15) is peaked very sharply about the value $s=0$. We look for an approximation that allows us to examine the form of $g(N,s)$ versus $s$ when $N\gg1$ and $|s|\ll N$. We cannot look up these values in tables: common tables of factorials do not go above $N=100$, and we may be interested in $N\approx10^{20}$, of the order of the number of atoms in a solid specimen big enough to be seen and felt. An approximation is clearly needed, and a good one is available.
+
+It is convenient to work with $\log g$. Except where otherwise specified, all logarithms are understood to be log base $e$, written here as log. The international standard usage is ln for log base $e$, but it is clearer to write log when there is no ambiguity whatever. When you confront a very, very large number such as
+% Source PDF 37
+\origpage{19}%
+$2^N$, where $N=10^{20}$, it is a simplification to look at the logarithm of the number. We take the logarithm of both sides of (15) to obtain
+\[
+\log g(N,s)=\log N!-\log(\half N+s)!-\log(\half N-s)!,
+\tag{22}\]
+by virtue of the characteristic property of the logarithm of a product:
+\[
+\log xy=\log x+\log y;\qquad\log(x/y)=\log x-\log y.
+\tag{23}\]
+With the notation
+\[
+N_\up=\half N+s;\qquad N_\dn=\half N-s
+\tag{24}\]
+for the number of magnets up and down, (22) appears as
+\[
+\log g(N,s)=\log N!-\log N_\up!-\log N_\dn!.
+\tag{25}\]
+
+We evaluate the logarithm of $N!$ in (25) by use of the \textbf{Stirling approximation}, according to which
+\[
+N!\simeq(2\pi N)^{1/2}N^N\exp[-N+1/(12N)+\cdots],
+\tag{26}\]
+for $N\gg1$. This result is derived in Appendix~A. For sufficiently large $N$, the terms $1/(12N)+\cdots$ in the argument may be neglected in comparison with $N$. We take the logarithm of both sides of (26) to obtain
+\[
+\log N!\cong\half\log2\pi+(N+\half)\log N-N.
+\tag{27}\]
+Similarly
+\[
+\log N_\up!\cong\half\log2\pi+(N_\up+\half)\log N_\up-N_\up;
+\tag{28}\]
+\[
+\log N_\dn!\cong\half\log2\pi+(N_\dn+\half)\log N_\dn-N_\dn.
+\tag{29}\]
+After rearrangement of (27),
+\[
+\log N!\cong\half\log(2\pi/N)+(N_\up+\half+N_\dn+\half)\log N-(N_\up+N_\dn),
+\tag{30}\]
+where we have used $N=N_\up+N_\dn$. We subtract (28) and (29) from (30) to obtain for (25):
+\[
+\log g\cong\half\log(1/2\pi N)-(N_\up+\half)\log(N_\up/N)-(N_\dn+\half)\log(N_\dn/N).
+\tag{31}\]
+% Source PDF 38
+\origpage{20}%
+This may be simplified because
+\[
+\begin{aligned}
+\log(N_\up/N)=\log\half(1+2s/N)&=-\log2+\log(1+2s/N)\\
+&\cong-\log2+(2s/N)-(2s^2/N^2)
+\end{aligned}
+\tag{32}\]
+by virtue of the expansion $\log(1+x)=x-\half x^2+\cdots$, valid for $x\ll1$. Similarly,
+\[
+\log(N_\dn/N)=\log\half(1-2s/N)\simeq-\log2-(2s/N)-(2s^2/N^2).
+\tag{33}\]
+On substitution in (31) we obtain
+\[
+\log g\cong\half\log(2/\pi N)+N\log2-2s^2/N.
+\tag{34}\]
+We write this result as
+\[
+\boxed{g(N,s)\cong g(N,0)\exp(-2s^2/N),}
+\tag{35}\]
+where
+\[
+g(N,0)\simeq(2/\pi N)^{1/2}2^N.
+\tag{36}\]
+Such a distribution of values of $s$ is called a \textbf{Gaussian distribution}. The integral\fn{The replacement of a sum by an integral, such as $\sum_s(\ldots)$ by $\int(\ldots)ds$, usually does not introduce significant errors. For example, the ratio of
+\[\sum_{s=0}^{N}s=\half(N^2+N)\qquad\text{to}\qquad\int_0^Ns\,ds=\half N^2\]
+is equal to $1+(1/N)$, which approaches 1 as $N$ approaches $\infty$.} of (35) over the range $-\infty$ to $+\infty$ for $s$ gives the correct value $2^N$ for the total number of states. Several useful integrals are treated in Appendix~A.
+
+The exact value of $g(N,0)$ is given by (15) with $s=0$:
+\[
+g(N,0)=\frac{N!}{(\half N)!\,(\half N)!}.
+\tag{37}\]
+% Source PDF 39
+\origpage{21}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-09}
+  \caption{The Gaussian approximation to the binomial coefficients $g(100,s)$ plotted on a linear scale. On this scale it is not possible to distinguish on the drawing the approximation from the exact values over the range of $s$ plotted. The entire range of $s$ is from $-50$ to $+50$. The dashed lines are drawn from the points at $1/e$ of the maximum value of $g$.}\label{fig:1.9}
+\end{figure}%
+For $N=50$, the value of $g(50,0)$ is $1.264\times10^{14}$, from (37). The approximate value from (36) is $1.270\times10^{14}$. The distribution plotted in Figure~1.9 is centered in a maximum at $s=0$. When $s^2=\half N$, the value of $g$ is reduced to $e^{-1}$ of the maximum value. That is, when
+\[
+s/N=(1/2N)^{1/2},
+\tag{38}\]
+the value of $g$ is $e^{-1}$ of $g(N,0)$. The quantity $(1/2N)^{1/2}$ is thus a reasonable measure of the fractional width of the distribution. For $N\approx10^{22}$, the fractional width is of the order of $10^{-11}$. When $N$ is very large, the distribution is exceedingly sharply defined, in a relative sense. It is this sharp peak and the continued sharp variation of the multiplicity function far from the peak that will lead to a prediction that the physical properties of systems in thermal equilibrium are well defined. We now consider one such property, the mean value of $s^2$.
+
+% Source PDF 40
+\section{Average Values}
+\origpage{22}%
+
+The average value, or mean value, of a function $f(s)$ taken over a probability distribution function $P(s)$ is defined as
+\[
+\av f=\sum_sf(s)\,P(s),
+\tag{39}\]
+provided that the distribution function is normalized to unity:
+\[
+\sum_sP(s)=1.
+\tag{40}\]
+The binomial distribution (15) has the property (17) that
+\[
+\sum_sg(N,s)=2^N,
+\tag{41}\]
+and is not normalized to unity. If all states are equally probable, then $P(s)=g(N,s)/2^N$, and we have $\sum P(s)=1$. The average of $f(s)$ over this distribution will be
+\[
+\av f=\sum_sf(s)\,P(N,s).
+\tag{42}\]
+
+Consider the function $f(s)=s^2$. In the approximation that led to (35) and (36), we replace in (42) the sum $\sum$ over $s$ by an integral $\int\cdots ds$ between $-\infty$ and $+\infty$. Then
+\begin{align*}
+\av{s^2}&=\frac{(2/\pi N)^{1/2}\,2^N\int ds\,s^2\exp(-2s^2/N)}{2^N},\\
+&=(2/\pi N)^{1/2}\,(N/2)^{3/2}\int_{-\infty}^{\infty}dx\,x^2e^{-x^2}\\
+&=(2/\pi N)^{1/2}\,(N/2)^{3/2}\,(\pi/4)^{1/2},
+\end{align*}
+whence
+\[
+\av{s^2}=\tfrac14N;\qquad\av{(2s)^2}=N.
+\tag{43}\]
+The quantity $\av{(2s)^2}$ is the mean square spin excess. The root mean square spin excess is
+\[
+\av{(2s)^2}^{1/2}=\sqrt N,
+\tag{44}\]
+% Source PDF 41
+\origpage{23}%
+and the fractional fluctuation in $2s$ is defined as
+\[
+\mathscr F\equiv\frac{\av{(2s)^2}^{1/2}}{N}=\frac{1}{\sqrt N}.
+\tag{45}\]
+The larger $N$ is, the smaller is the fractional fluctuation. This means that the central peak of the distribution function becomes relatively more sharply defined as the size of the system increases, the size being measured by the number of sites $N$. For $10^{20}$ particles, $\mathscr F=10^{-10}$, which is very small.
+
+\subsection{Energy of the Binary Magnetic System}
+
+The thermal properties of the model system become physically relevant when the elementary magnets are placed in a magnetic field, for then the energies of the different states are no longer all equal. If the energy of the system is specified, then only the states having this energy may occur. The energy of interaction of a single magnetic moment $\vect m$ with a fixed external magnetic field $\vect B$ is
+\[
+U=-\vect m\cdot\vect B.
+\tag{46}\]
+This is the potential energy of the magnet $\vect m$ in the field $\vect B$.
+
+For the model system of $N$ elementary magnets, each with two allowed orientations in a uniform magnetic field $\vect B$, the total potential energy $U$ is
+\[
+U=\sum_{i=1}^{N}U_i=-\vect B\cdot\sum_{i=1}^{N}\vect m_i=-2smB=-MB,
+\tag{47}\]
+using the expression $M$ for the total magnetic moment $2sm$. In this example the spectrum of values of the energy $U$ is discrete. We shall see later that a continuous or quasi-continuous spectrum will create no difficulty. Furthermore, the spacing between adjacent energy levels of this model is constant, as in Figure~1.10. Constant spacing is a special feature of the particular model, but this feature will not restrict the generality of the argument that is developed in the following sections.
+
+The value of the energy for moments that interact only with the external magnetic field is completely determined by the value of $s$. This functional dependence is indicated by writing $U(s)$. Reversing a single moment lowers $2s$ by $-2$, lowers the total magnetic moment by $-2m$, and raises the energy by $2mB$. The energy difference between adjacent levels is denoted by $\Delta\eps$, where
+\[
+\Delta\eps=U(s)-U(s+1)=2mB.
+\tag{48}\]
+% Source PDF 42
+\origpage{24}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-10}
+  \caption{Energy levels of the model system of 10 magnetic moments $m$ in a magnetic field $B$. The levels are labeled by their $s$ values, where $2s$ is the spin excess and $\half N+s=5+s$ is the number of up spins. The energies $U(s)$ and multiplicities $g(s)$ are shown. For this problem the energy levels are spaced equally, with separation $\Delta\eps=2mB$ between adjacent levels.}\label{fig:1.10}
+\end{figure}
+
+\begin{example}[Multiplicity Function for Harmonic Oscillators]{Multiplicity function for harmonic oscillators}
+The problem of the binary model system is the simplest problem for which an exact solution for the multiplicity function is known. Another exactly solvable problem is the harmonic oscillator, for which the solution was originally given by Max Planck. The original derivation is often felt to be not entirely simple. The beginning student need not worry about this derivation. The modern way to do the problem is given in Chapter~4 and is simple.
+
+The quantum states of a harmonic oscillator have the energy eigenvalues
+\[
+\eps_s=s\hbar\omega,
+\tag{49}\]
+where the quantum number $s$ is a positive integer or zero, and $\omega$ is the angular frequency of the oscillator. The number of states is infinite, and the multiplicity of each is one. Now consider a system of $N$ such oscillators, all of the same frequency. We want to find the number of ways in which a given total excitation energy
+\[
+\eps=\sum_{i=1}^{N}s_i\hbar\omega=n\hbar\omega
+\tag{50}\]
+% Source PDF 43
+\origpage{25}%
+can be distributed among the oscillators. That is, we want the multiplicity function $g(N,n)$ for the $N$ oscillators. The oscillator multiplicity function is not the same as the spin multiplicity function found earlier.
+
+We begin the analysis by going back to the multiplicity function for a single oscillator, for which $g(1,n)=1$ for all values of the quantum number $s$, here identical to $n$. To solve the problem of (53) below, we need a function to represent or generate the series
+\[
+\sum_{n=0}^{\infty}g(1,n)t^n=\sum_{n=0}^{\infty}t^n.
+\tag{51}\]
+All $\sum$ run from 0 to $\infty$. Here $t$ is just a temporary tool that will help us find the result (53), but $t$ does not appear in the final result. The answer is
+\[
+\frac{1}{1-t}=\sum_{n=0}^{\infty}t^n,
+\tag{52}\]
+provided we assume $|t|<1$. For the problem of $N$ oscillators, the generating function is
+\[
+\left(\frac{1}{1-t}\right)^N=\left(\sum_{s=0}^{\infty}t^s\right)^N=\sum_{n=0}^{\infty}g(N,n)t^n,
+\tag{53}\]
+because the number of ways a term $t^n$ can appear in the $N$-fold product is precisely the number of ordered ways in which the integer $n$ can be formed as the sum of $N$ non-negative integers.
+
+We observe that
+\[
+\begin{aligned}
+g(N,n)&=\lim_{t\to0}\frac{1}{n!}\left(\frac{d}{dt}\right)^n\sum_{s=0}^{\infty}g(N,s)t^s\\[1ex]
+&=\lim_{t\to0}\frac{1}{n!}\left(\frac{d}{dt}\right)^n(1-t)^{-N}\\[1ex]
+&=\frac{1}{n!}N(N+1)(N+2)\cdots(N+n-1).
+\end{aligned}
+\tag{54}\]
+Thus for the system of oscillators,
+\[
+g(N,n)=\frac{(N+n-1)!}{n!\,(N-1)!}.
+\tag{55}\]
+This result will be needed in solving a problem in the next chapter.
+\end{example}
+
+% Source PDF 44
+\section{Summary}
+\origpage{26}%
+\begin{summary}
+\item The multiplicity function for a system of $N$ magnets with spin excess $2s=N_\up-N_\dn$ is
+\[
+g(N,s)=\frac{N!}{(\half N+s)!\,(\half N-s)!}=\frac{N!}{N_\up!\,N_\dn!}.
+\]
+In the limit $s/N\ll1$, with $N\gg1$, we have the Gaussian approximation
+\[
+g(N,s)\simeq(2/\pi N)^{1/2}2^N\exp(-2s^2/N).
+\]
+\item If all states of the model spin system are equally likely, the average value of $s^2$ is
+\[
+\av{s^2}=\int_{-\infty}^{\infty}ds\,s^2g(N,s)\bigg/\int_{-\infty}^{\infty}ds\,g(N,s)=\tfrac14N,
+\]
+in the Gaussian approximation.
+\item The fractional fluctuation of $s^2$ is defined as $\av{s^2}^{1/2}/N$ and is equal to $1/2N^{1/2}$.
+\item The energy of the model spin system in a state of spin excess $2s$ is
+\[
+U(s)=-2smB,
+\]
+where $m$ is the magnetic moment of one spin and $B$ is the magnetic field.
+\end{summary}

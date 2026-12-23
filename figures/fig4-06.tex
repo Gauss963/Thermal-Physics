@@ -1,0 +1,14 @@
+\begin{tikzpicture}
+\begin{axis}[book,width=7.4cm,height=7.4cm,xmin=0,xmax=.5,ymin=0,ymax=5,xtick={0,.1,.2,.3,.4,.5},xticklabels={0,0.1,0.2,0.3,0.4,0.5},
+  ytick={0,...,5},yticklabels={0,1,2,3,4,$5\times10^{-12}$},grid=major,
+  xlabel={Resistance component, in $\mathrm{M}\Omega$},ylabel={$\av{V^2}$, in $\text{volts}^2$},
+  legend style={at={(.98,.04)},anchor=south east,font=\footnotesize,draw=none,cells={anchor=west}}]
+\addplot[curve,forget plot] coordinates {(0,0)(.5,4.85)};
+\addplot[only marks,ForceRed,mark options={solid},mark=*] coordinates {(0.102,1.02)(0.197,1.95)(0.355,3.5)(0.425,4.1)(0.457,4.42)}; \addlegendentry{Carbon filament}
+\addplot[only marks,ForceRed,mark options={solid},mark=+,mark size=2.2pt] coordinates {(0.155,1.63)(0.272,2.72)(0.37,3.57)(0.374,3.4)}; \addlegendentry{Advance wire}
+\addplot[only marks,ForceRed,mark options={solid},mark=x,mark size=2.2pt] coordinates {(0.108,1.2)(0.473,4.35)}; \addlegendentry{$\mathrm{CuSO_4}$ in $\mathrm{H_2O}$}
+\addplot[only marks,ForceRed,mark options={solid},mark=triangle,mark options={rotate=180},mark size=2.1pt] coordinates {(0.118,1.22)(0.473,4.6)}; \addlegendentry{NaCl in $\mathrm{H_2O}$}
+\addplot[only marks,ForceRed,mark options={solid},mark=otimes,mark size=2pt] coordinates {(0.126,1.12)(0.454,4.32)}; \addlegendentry{$\mathrm{K_2CrO_4}$ in $\mathrm{H_2O}$}
+\addplot[only marks,ForceRed,mark options={solid},mark=o,mark size=1.8pt] coordinates {(0.107,1.1)}; \addlegendentry{$\mathrm{Ca(NO_3)_2}$ in $\mathrm{H_2O}$}
+\end{axis}
+\end{tikzpicture}

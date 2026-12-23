@@ -1,0 +1,9 @@
+\begin{tikzpicture}[font=\footnotesize,body/.style={circle,line width=.95pt,minimum size=2.1cm,inner sep=0pt,align=center}]
+\node[body,draw=ForceRed,fill=ForceRed!30] at (0,0) {$U_1$\\ $\tau_1$ hot\\ $\sigma_1$(initial)};
+\node[body,draw=BodyBlue,fill=BodyBlue!7] at (2.9,0) {$U_2$\\ $\tau_2$ cold\\ $\sigma_2$(initial)};
+\node[body,draw=ForceRed,fill=ForceRed!15] (a) at (6.6,0) {$U_1-\delta U$\\ $\sigma_1$(final)};
+\node[body,draw=BodyBlue,fill=BodyBlue!14] (b) at (8.78,0) {$U_2+\delta U$\\ $\sigma_2$(final)};
+\draw[direction,line width=1.6pt] (6.9,-1.2) to[bend right=35] node[below,black] {$\delta U$} (8.5,-1.2);
+\node at (7.7,-2.15) {Energy transfer};
+\node at (4.4,-2.7) {$\sigma_1(\text{final})+\sigma_2(\text{final})>\sigma_1(\text{initial})+\sigma_2(\text{initial})$};
+\end{tikzpicture}

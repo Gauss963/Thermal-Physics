@@ -1,0 +1,9 @@
+\begin{tikzpicture}[font=\small]
+\draw[box body] (0,0) rectangle (3.6,3.6); \node at (1.8,1.8) {Reservoir};
+\draw[second,fill=ForceRed!8] (4.25,1.8) circle (.65); \node[align=center,font=\footnotesize] at (4.25,1.8) {$\eps_{\vect1},\eps_{\vect2},$\\[-.4ex] $\eps_{\vect3},\cdots$};
+\node[above] at (4.25,2.5) {$\eps_{\mathrm{tot}}$}; \node[below] at (4.6,1.15) {System}; \node at (2.1,-.65) {(a)};
+\draw[box body] (7.8,0)--(11.4,0)--(11.4,1.2)--(10.2,1.2)--(10.2,2.4)--(11.4,2.4)--(11.4,3.6)--(7.8,3.6)--cycle;
+\draw[profile] (8.4,3) circle (.6);\draw[profile] (8.4,1.8) circle (.6);\draw[profile] (8.4,0.6) circle (.6);\draw[profile] (9.6,3) circle (.6);\draw[profile] (9.6,1.8) circle (.6);\draw[profile] (9.6,0.6) circle (.6);\draw[profile] (10.8,3) circle (.6);\draw[profile] (10.8,0.6) circle (.6);\node at (8.4,3) {$\eps_{\vect 1}$};\node at (9.6,3) {$\eps_{\vect 2}$};\node at (10.8,3) {$\eps_{\vect 3}$};\node at (8.4,1.8) {$\eps_{\vect 4}$};\node at (9.6,1.8) {$\cdots$};\node at (10.8,1.8) {$\eps_{\vect n}$};\node at (8.4,0.6) {$\cdots$};\node at (9.6,0.6) {$\cdots$};\node at (10.8,0.6) {$\cdots$};
+\draw[second,fill=ForceRed!8] (10.8,1.8) circle (.58); \node at (10.8,1.8) {$\eps_{\vect n}$};
+\draw[->] (11.9,1.35) node[right] {System}--(11.32,1.58); \draw[->] (9.95,-.35) node[right] {Reservoir}--(9.45,.03); \node at (9.3,-.75) {(b)};
+\end{tikzpicture}

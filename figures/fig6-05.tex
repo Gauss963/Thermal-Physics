@@ -1,0 +1,5 @@
+\begin{tikzpicture}[font=\small]
+\draw[construction] (1,0)--(6.6,0);
+\foreach \n/\l in {0/,1/\eps,2/2\eps,3/3\eps,4/4\eps} \draw[profile] (1.2*\n,.95*\n)--(1.2*\n+1,.95*\n) node[midway,above,black] {$N=\n$};
+\foreach \n/\l in {1/\eps,2/2\eps,3/3\eps,4/4\eps} \draw[load arrow,thick] (1.2*\n+.5,0)--(1.2*\n+.5,.95*\n) node[midway,black,fill=white,inner sep=1.5pt] {$\l$};
+\end{tikzpicture}

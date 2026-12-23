@@ -1,0 +1,256 @@
+% Kittel & Kroemer, THERMAL PHYSICS (Second edition)
+% LaTeX transcription, Chapters 1--7. Compile with: latexmk -xelatex main.tex  (or: tectonic main.tex)
+\documentclass[11pt,a4paper,twoside,openany]{book}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[no-math]{fontspec} % TeX Gyre Heros on the cover only
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,bm,mathrsfs}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,decorations.pathmorphing,decorations.markings,decorations.pathreplacing,patterns,shapes,positioning,backgrounds,fit}
+% Same palette as the figures of the Theory of Elasticity transcription.
+\definecolor{BodyBlue}{HTML}{145580}
+\definecolor{ForceRed}{HTML}{B33C18}
+\definecolor{FieldTeal}{HTML}{00736D}
+\definecolor{Guide}{HTML}{586778}
+\definecolor{AngleInk}{HTML}{713B82}
+\tikzset{
+  profile/.style={color=BodyBlue,line width=.95pt},
+  second/.style={color=ForceRed,line width=.95pt},
+  load arrow/.style={color=ForceRed,line width=.95pt,->},
+  direction/.style={color=FieldTeal,line width=.95pt,->},
+  construction/.style={color=Guide,thin,dashed},
+  box body/.style={draw=BodyBlue,line width=.95pt,fill=BodyBlue!7},
+  insulation/.style={pattern=north east lines,pattern color=Guide,draw=Guide,thin},
+  >={Latex[length=2mm,width=1.5mm]},
+}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18,
+  book/.style={scale only axis,font=\small,
+    axis line style={thin},tick style={thin,black},
+    grid style={Guide!45,thin},
+    ticklabel style={font=\footnotesize},label style={font=\small}},
+  curve/.style={BodyBlue,line width=1.05pt,no marks},
+  curve2/.style={ForceRed,line width=1.05pt,no marks},
+  curve3/.style={FieldTeal,line width=1.05pt,no marks},
+  points/.style={only marks,mark=*,mark size=1.3pt,ForceRed},
+}
+\usepackage{caption}
+\usepackage{array,booktabs,multirow}
+\usepackage{enumitem}
+\usepackage{needspace,multicol}
+\usepackage[perpage,symbol]{footmisc}
+\usepackage{titlesec,titletoc}
+\usepackage[hidelinks]{hyperref}
+
+% ---------- Layout ----------
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{1.5em}
+\setlength{\emergencystretch}{2em}
+\let\cleardoublepage\clearpage
+\raggedbottom
+\setlength{\headheight}{14pt}
+\allowdisplaybreaks[1]
+\captionsetup{font=small,labelfont=bf,labelsep=quad}
+\renewcommand{\topfraction}{.9}
+\renewcommand{\bottomfraction}{.8}
+\renewcommand{\textfraction}{.08}
+\renewcommand{\floatpagefraction}{.75}
+
+% Running heads as in the book: chapter on the left, section on the right.
+\renewcommand{\chaptermark}[1]{\markboth{Chapter \thechapter: #1}{Chapter \thechapter: #1}}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+\renewcommand{\subsectionmark}[1]{\markright{#1}}
+
+% Chapter heading in the style of the book: "Chapter 1", then the title and a rule
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries}
+  {\Large Chapter \thechapter}
+  {3ex}
+  {\LARGE}
+  [\vspace{.6ex}{\titlerule[1.2pt]}]
+\titlespacing*{\chapter}{0pt}{10pt}{22pt}
+
+% Sections are unnumbered: capitals for the principal ones, bold for the others
+\setcounter{secnumdepth}{0}
+\titleformat{\section}{\normalfont\large\bfseries}{}{0pt}{\MakeUppercase}
+\titlespacing*{\section}{0pt}{4ex plus 1ex minus .2ex}{1.5ex plus .2ex}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{3ex plus 1ex minus .2ex}{1ex plus .2ex}
+
+% ---------- Contents ----------
+\setcounter{tocdepth}{1}
+\makeatletter\renewcommand{\@pnumwidth}{1.9em}\makeatother
+\titlecontents{chapter}[0pt]{\addvspace{1.2ex}\bfseries}
+  {\makebox[2em][l]{\thecontentslabel}}{}
+  {\hfill\contentspage}
+\titlecontents{section}[2em]{}{}{}{\titlerule*[.7pc]{.}\contentspage}
+% Contents list at the head of each chapter (sections, subsections, examples, problems)
+\newcommand{\chaptertoc}{%
+  \startcontents[chapters]%
+  \begingroup\small
+  \titlecontents{psection}[0pt]{\addvspace{1.3ex}\bfseries}{}{\MakeUppercase}{\hfill\contentspage}
+  \titlecontents{psubsection}[0pt]{}{}{}{\hfill\contentspage}
+  \titlecontents{psubsubsection}[0pt]{}{}{}{\hfill\contentspage}
+  \printcontents[chapters]{p}{1}[3]{}%
+  \endgroup
+  \par\bigskip}
+
+% ---------- Numbering ----------
+% Equations carry the numbers of the book, (1), (2), ... in each chapter.
+% They are set explicitly with \tag, so that they cannot drift from the original.
+\renewcommand{\figurename}{Figure}
+\renewcommand{\tablename}{Table}
+
+% ---------- Epigraphs, examples, summaries and problems ----------
+\newenvironment{epigraphs}{\begin{quote}\itshape\small}{\end{quote}\medskip}
+\newcommand{\epiby}[1]{\par\nobreak\hfill{\bfseries #1}\hspace*{4em}\par\medskip}
+\newcommand{\chapterstart}{\par\bigskip\noindent\ignorespaces}
+
+% Passages set between rules: worked examples, definitions and comments.
+\newcommand{\asidestart}{\par\addvspace{2.5ex}\Needspace{5\baselineskip}%
+  {\noindent\color{Guide}\rule{\linewidth}{.8pt}\par}\nobreak\smallskip}
+\newcommand{\asideend}{\par\nobreak\smallskip{\noindent\color{Guide}\rule{\linewidth}{.8pt}\par}\addvspace{2.5ex}}
+% \begin{example}[Title for the contents]{Title in the text} ... \end{example}
+\NewDocumentEnvironment{example}{O{#2}m}{\asidestart
+  \phantomsection\addcontentsline{toc}{subsection}{Example: #1}%
+  \small\noindent\textbf{\textit{Example: #2.}}\quad\ignorespaces}{\asideend}
+\NewDocumentEnvironment{definition}{O{#2}m}{\asidestart
+  \phantomsection\addcontentsline{toc}{subsection}{Definition: #1}%
+  \small\noindent\textbf{\textit{Definition: #2.}}\quad\ignorespaces}{\asideend}
+% \begin{aside}[Title for the contents]{Title in the text}: the same, without a leading word
+\NewDocumentEnvironment{aside}{O{#2}m}{\asidestart
+  \phantomsection\addcontentsline{toc}{subsection}{#1}%
+  \small\noindent\textbf{\textit{#2.}}\quad\ignorespaces}{\asideend}
+% \runin[Title for the contents]{Title in the text}: heading run into the paragraph
+\NewDocumentCommand{\runin}{O{#2}m}{\par\addvspace{1.5ex}\phantomsection
+  \addcontentsline{toc}{subsection}{#1}\noindent\textbf{\textit{#2.}}\quad\ignorespaces}
+\newenvironment{comment}[1][.]{\asidestart\small\noindent\textbf{\textit{Comment#1}}\quad\ignorespaces}{\asideend}
+
+% Question in italics on a line of its own, followed by its answer
+\newcommand{\question}[1]{\par\addvspace{1.5ex}\noindent\textit{#1}\par\nobreak}
+
+\newenvironment{summary}{\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=.6ex]}{\end{enumerate}}
+
+\newcounter{problem}[chapter]
+% \problem[Title for the contents]{Title in the text}
+\NewDocumentCommand{\problem}{O{#2}m}{%
+  \par\addvspace{1.6ex}\Needspace{3\baselineskip}\refstepcounter{problem}%
+  \addcontentsline{toc}{subsubsection}{\theproblem.\enspace #1}%
+  \noindent\textbf{\theproblem.}\enspace\textbf{\textit{#2.}}\enspace\ignorespaces}
+\renewcommand{\theproblem}{\arabic{problem}}
+
+% ---------- Notation macros ----------
+\newcommand{\vect}[1]{\mathbf{#1}}
+\newcommand{\pd}[2]{\frac{\partial #1}{\partial #2}}
+\newcommand{\pdd}[2]{\frac{\partial^2 #1}{\partial #2^2}}
+\newcommand{\pdc}[3]{\left(\frac{\partial #1}{\partial #2}\right)_{#3}} % derivative at constant #3
+\newcommand{\eps}{\varepsilon}
+\newcommand{\kB}{k_B}
+\newcommand{\nQ}{n_Q}
+\newcommand{\half}{\tfrac12}
+\newcommand{\up}{{\uparrow}}
+\newcommand{\dn}{{\downarrow}}
+\newcommand{\av}[1]{\langle #1\rangle}
+\newcommand{\gsum}{\mathfrak{z}}                % Gibbs sum
+\newcommand{\dbar}{{\mkern3mu\mathchar'26\mkern-12mu d}} % inexact differential
+\newcommand{\res}{\mathcal{R}}                  % reservoir
+\newcommand{\sys}{\mathcal{S}}                  % system
+\newcommand{\dos}{\mathcal{D}}                 % density of states, density of orbitals
+\newcommand{\unit}[1]{\,\mathrm{#1}}
+\newcommand{\degC}{\,^\circ\mathrm{C}}
+\newcommand{\He}[1]{\texorpdfstring{${}^{#1}$He}{#1He}}
+\DeclareRobustCommand{\occupied}{\tikz[baseline=-.6ex]\fill (0,0) circle (.75ex);}
+\DeclareRobustCommand{\vacant}{\tikz[baseline=-.6ex]\draw (0,0) circle (.75ex);}
+\newcommand{\fn}[1]{\footnote{#1}}
+\newcommand{\origpage}[1]{\hypertarget{original.#1}{}}
+% Page numbers of the original edition; click to open the corresponding text.
+\newcommand{\iref}[2]{\hyperlink{original.#1}{#2}}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\sech}{sech}
+
+\begin{document}
+
+% ================= Front matter =================
+\frontmatter
+% The cover and its verso have no folios or PDF page anchors.
+\hypersetup{pageanchor=false}
+\include{cover}
+\thispagestyle{empty}\null\clearpage
+\hypersetup{pageanchor=true}
+\begin{titlepage}
+  \raggedright
+  {\Large SECOND EDITION\par}
+  \vspace{2.5cm}
+  {\fontsize{40}{46}\selectfont\bfseries Thermal\\ Physics\par}
+  \vspace{5cm}
+  {\Large Charles Kittel\\ Herbert Kroemer\par}
+  \vspace{.5cm}
+  {\normalsize University of California\par}
+  \vfill
+  {\large W.~H. Freeman and Company\\ New York\par}
+  \vspace{1cm}
+  {\small Copyright \copyright\ 1980 by W.~H. Freeman and Company. ISBN 0-7167-1088-9.\\
+   This \LaTeX{} transcription was prepared for private study; the text follows the second edition.\par}
+\end{titlepage}
+
+\setcounter{page}{5}
+\chapter*{About the Authors}
+\markboth{About the Authors}{About the Authors}
+\input{biography}
+
+\input{preface}
+
+\cleardoublepage
+\phantomsection
+\pdfbookmark[0]{Contents}{contents}
+\tableofcontents
+
+\chapter*{Guide to Fundamental Definitions}
+\origpage{xiii}
+\markboth{Guide to Fundamental Definitions}{Guide to Fundamental Definitions}
+\addcontentsline{toc}{chapter}{Guide to Fundamental Definitions}
+\input{notation}
+
+\chapter*{General References}
+\origpage{xv}
+\markboth{General References}{General References}
+\addcontentsline{toc}{chapter}{General References}
+\input{bibliography}
+
+% ================= Main matter =================
+\mainmatter
+\chapter*{Introduction}
+\markboth{Introduction}{Introduction}
+\addcontentsline{toc}{chapter}{Introduction}
+\input{introduction}
+
+\input{chapter1}
+\input{chapter2}
+\input{chapter3}
+\input{chapter4}
+\input{chapter5}
+\input{chapter6}
+\input{chapter7}
+% Not yet transcribed:
+%\input{chapter8}
+%\input{chapter9}
+%\input{chapter10}
+%\input{chapter11}
+%\input{chapter12}
+%\input{chapter13}
+%\input{chapter14}
+%\input{chapter15}
+%\appendix
+%\input{appendixA}
+%\input{appendixB}
+%\input{appendixC}
+%\input{appendixD}
+%\input{appendixE}
+%\backmatter
+%\input{index}
+
+\end{document}

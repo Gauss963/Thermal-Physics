@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>={Latex[length=2mm,width=1.5mm]}]
+\begin{axis}[book,width=6.9cm,height=6.2cm,xmode=log,ymode=log,xmin=.5,xmax=10,ymin=1,ymax=10,minor tick style={draw=none},grid=major,
+  xtick={.5,1,2,5,10},xticklabels={5,$10^{22}$,2,5,$10^{23}$},ytick={1,2,5,10},yticklabels={$10^{-12}$,2,5,$10^{-11}$},
+  xlabel={Electron concentration, in $\mathrm{cm^{-3}}$},ylabel={$\eps_F$, in ergs}]
+\node[fill=white,inner sep=.8pt,font=\footnotesize] at (axis cs:4.55,6.2) {Li};
+\node[fill=white,inner sep=.8pt,font=\footnotesize] at (axis cs:2.85,4.1) {Na};
+\node[fill=white,inner sep=.8pt,font=\footnotesize] at (axis cs:1.62,2.95) {K};
+\node[fill=white,inner sep=.8pt,font=\footnotesize] at (axis cs:1.24,2.35) {Rb};
+\node[fill=white,inner sep=.8pt,font=\footnotesize] at (axis cs:0.92,2.03) {Cs};
+\node[fill=white,inner sep=.8pt,font=\footnotesize] at (axis cs:6.75,7.0) {Ag};
+\node[fill=white,inner sep=.8pt,font=\footnotesize] at (axis cs:7.6,8.4) {Au};
+\addplot[curve] coordinates {(.5,1.7062)(7.12,10.0237)};
+\addplot[points] coordinates {(4.6,7.491)(2.5,4.989)(1.34,3.292)(1.08,2.851)(0.86,2.449)(5.76,8.703)(5.9,8.843)};
+\end{axis}
+\end{tikzpicture}

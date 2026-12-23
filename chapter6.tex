@@ -1,0 +1,783 @@
+% Source PDF 169
+\chapter{Ideal Gas}
+\origpage{151}%
+\chaptertoc
+
+% Source PDF 170
+\origpage{152}%
+\chapterstart
+The ideal gas is a gas of noninteracting atoms in the limit of low concentration. The limit is defined below in terms of the thermal average value of the number of particles that occupy an orbital. The thermal average occupancy is called the distribution function, usually designated as $f(\eps,\tau,\mu)$, where $\eps$ is the energy of the orbital.
+
+An \textbf{orbital} is a state of the Schr\"odinger equation for only one particle. This term is widely used particularly by chemists. If the interactions between particles are weak, the orbital model allows us to approximate an exact quantum state of the Schr\"odinger equation of a system of $N$ particles in terms of an approximate quantum state that we construct by assigning the $N$ particles to orbitals, with each orbital a solution of a one-particle Schr\"odinger equation. There are usually an infinite number of orbitals available for occupancy. The term ``orbital'' is used even when there is no analogy to a classical orbit or to a Bohr orbit. The orbital model gives an exact solution of the $N$-particle problem only if there are no interactions between the particles.
+
+It is a fundamental result of quantum mechanics (the derivation of which would lead us astray here) that all species of particles fall into two distinct classes, fermions and bosons. Any particle with half-integral spin is a \textbf{fermion}, and any particle with zero or integral spin is a \textbf{boson}. There are no intermediate classes. Composite particles follow the same rule: an atom of \He3 is composed of an odd number of particles---2 electrons, 2 protons, 1 neutron---each of spin $\half$, so that \He3 must have half-integral spin and must be a fermion. An atom of \He4 has one more neutron, so there are an even number of particles of spin $\half$, and \He4 must be a boson.
+
+The fermion or boson nature of the particle species that make up a many-body system has a profound and important effect on the states of the system. The results of quantum theory as applied to the orbital model of noninteracting particles appear as occupancy rules:
+\begin{enumerate}
+\item An orbital can be occupied by any integral number of bosons of the same species, including zero.
+\item An orbital can be occupied by 0 or 1 fermion of the same species.
+\end{enumerate}
+The second rule is a statement of the \textbf{Pauli exclusion principle}. Thermal averages of occupancies need not be integral or half-integral, but the orbital occupancies of any individual system must conform to one or the other rule.
+
+% Source PDF 171
+\origpage{153}%
+The two different occupancy rules give rise to two different Gibbs sums for each orbital: there is a boson sum over all integral values of the orbital occupancy $N$, and there is a fermion sum in which $N=0$ or $N=1$ only. Different Gibbs sums lead to different quantum distribution functions $f(\eps,\tau,\mu)$ for the thermal average occupancy. If conditions are such that $f\ll1$, it will not matter whether the occupancies $N=2,3,\ldots$ are excluded or are allowed. Thus when $f\ll1$ the fermion and boson distribution functions must be similar. This limit in which the orbital occupancy is small in comparison with unity is called the \textbf{classical regime}.
+
+We now treat the Fermi-Dirac distribution function for the thermal average occupancy of an orbital by fermions and the Bose-Einstein distribution function for the thermal average occupancy of an orbital by bosons. We show the equivalence of the two functions in the limit of low occupancy, and we go on to treat the properties of a gas in this limit. In Chapter~7 we treat the properties of fermion and boson gases in the opposite limit, where the nature of the particles is absolutely crucial for the properties of the gas.
+
+\section{Fermi-Dirac Distribution Function}
+
+We consider a system composed of a single orbital that may be occupied by a fermion. The system is placed in thermal and diffusive contact with a reservoir, as in Figures~6.1 and~6.2. A real system may consist of a large number $N_0$ of fermions, but it is very helpful to focus on one orbital and call it the system. All other orbitals of the real system are thought of as the reservoir. Our problem is to find the thermal average occupancy of the orbital thus singled out. An orbital can be occupied by zero or by one fermion. No other occupancy is allowed by the Pauli exclusion principle. The energy of the system will be taken to be zero if the orbital is unoccupied. The energy is $\eps$ if the orbital is occupied by one fermion.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig6-01}
+  \caption{We consider as the system a single orbital that may be occupied at most by one fermion. The system is in thermal and diffusive contact with the reservoir at temperature $\tau$. The energy $\eps$ of the occupied orbital might be the kinetic energy of a free electron of definite spin orientation and confined to a fixed volume. Other allowed quantum states may be considered as forming the reservoir. The reservoir will contain $N_0$ fermions if the system is unoccupied and $N_0-1$ fermions if the system is occupied by one fermion.}\label{fig:6.1}
+\end{figure}
+
+The Gibbs sum now is simple: from the definition in Chapter~5 we have
+\[
+\gsum=1+\lambda\exp(-\eps/\tau).
+\tag{1}\]
+The term 1 comes from the configuration with occupancy $N=0$ and energy $\eps=0$. The term $\lambda\exp(-\eps/\tau)$ comes when the orbital is occupied by one fermion, so that $N=1$ and the energy is $\eps$. The thermal average value of the occupancy of the orbital is the ratio of the term in the Gibbs sum with $N=1$ to the entire Gibbs sum:
+\[
+\av{N(\eps)}=\frac{\lambda\exp(-\eps/\tau)}{1+\lambda\exp(-\eps/\tau)}=\frac{1}{\lambda^{-1}\exp(\eps/\tau)+1}.
+\tag{2}\]
+% Source PDF 172
+\origpage{154}%
+We introduce for the average occupancy the conventional symbol $f(\eps)$ that denotes the thermal average number of particles in an orbital of energy $\eps$:
+\[
+f(\eps)\equiv\av{N(\eps)}.
+\tag{3}\]
+Recall from Chapter~5 that $\lambda\equiv\exp(\mu/\tau)$, where $\mu$ is the chemical potential. We may write (2) in the standard form
+\[
+\boxed{f(\eps)=\frac{1}{\exp[(\eps-\mu)/\tau]+1}.}
+\tag{4}\]
+This result is known as the Fermi-Dirac distribution function.\fn{This distribution function was discovered independently by E.~Fermi, Zeitschrift f\"ur Physik \textbf{36}, 902 (1926), and P.~A.~M. Dirac, Proceedings of the Royal Society of London \textbf{A112}, 661 (1926). Both workers drew on Pauli's paper of the preceding year in which the exclusion principle was discovered. The paper by Dirac is concerned with the new quantum mechanics and contains a general statement of the form assumed by the Pauli principle on this theory.} Equation (4) gives the average number of fermions in a single orbital of energy $\eps$. The value
+% Source PDF 173
+\origpage{155}%
+of $f$ always lies between zero and one. The Fermi-Dirac distribution function is plotted in Figure~6.3.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig6-02}
+  \caption{(a) The obvious method of viewing a system of noninteracting particles is shown here. The energy levels each refer to an orbital that is a solution of a single-particle Schr\"odinger equation. The total energy of the system is $\eps_{\mathrm{tot}}=\sum N_{\vect n}\eps_{\vect n}$, where $N_{\vect n}$ is the number of particles in the orbital $\vect n$ of energy $\eps_{\vect n}$. For fermions $N_{\vect n}=0$ or 1. (b) It is much simpler than (a), and equally valid, to treat a single orbital as the system. The system in this scheme may be the orbital $\vect n$ of energy $\eps_{\vect n}$. All other orbitals are viewed as the reservoir. The total energy of this one-orbital system is $N_{\vect n}\eps_{\vect n}$, where $N_{\vect n}$ is the number of particles in the orbital. This device of using one orbital as the system works because the particles are supposed to interact only weakly with each other. If we think of the fermion system associated with the orbital $\vect n$, there are two possibilities: either the system has 0 particles and energy 0, or the system has 1 particle and energy $\eps_{\vect n}$. Thus, the Gibbs sum consists of only two terms: $\gsum=1+\lambda\exp(-\eps_{\vect n}/\tau)$. The first term arises from the orbital occupancy $N_{\vect n}=0$, and the second term arises from $N_{\vect n}=1$.}\label{fig:6.2}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig6-03}
+  \caption{Plot of the Fermi-Dirac distribution function $f(\eps)$ versus $\eps-\mu$ in units of the temperature $\tau$. The value of $f(\eps)$ gives the fraction of orbitals at a given energy which are occupied when the system is in thermal equilibrium. When the system is heated from absolute zero, fermions are transferred from the shaded region at $\eps/\mu<1$ to the shaded region at $\eps/\mu>1$. For conduction electrons in a metal, $\mu$ might correspond to 50\,000\,K.}\label{fig:6.3}
+\end{figure}
+
+In the field of solid state physics the chemical potential $\mu$ is often called the \textbf{Fermi level}. The chemical potential usually depends on the temperature. The value of $\mu$ at zero temperature is often written as $\eps_F$; that is,
+\[
+\mu(\tau=0)\equiv\mu(0)=\eps_F.
+\tag{5}\]
+We call $\eps_F$ the \textbf{Fermi energy}, not to be confused\fn{In the semiconductor literature the symbol $\eps_F$ is often used for $\mu$ at any temperature, and $\eps_F$ is then called the Fermi level.} with the Fermi level which
+% Source PDF 174
+\origpage{156}%
+is the temperature dependent $\mu(\tau)$. Consider a system of many independent orbitals, as in Figure~6.4. At the temperature $\tau=0$, all orbitals of energy below the Fermi energy are occupied by exactly one fermion each, and all orbitals of higher energy are unoccupied. At nonzero temperatures the value of the chemical potential $\mu$ departs from the Fermi energy, as we will see in Chapter~7.
+
+If there is an orbital of energy equal to the chemical potential ($\eps=\mu$), the orbital is exactly half-filled, in the sense of a thermal average:
+\[
+f(\eps=\mu)=\frac{1}{1+1}.
+\tag{6}\]
+Orbitals of lower energy are more than half-filled, and orbitals of higher energy are less than half-filled.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig6-04}
+  \caption{A convenient pictorial way to think of a system composed of independent orbitals that do not interact with each other, but interact with a common reservoir.}\label{fig:6.4}
+\end{figure}
+
+We shall discuss the physical consequences of the Fermi-Dirac distribution in Chapter~7. Right now we go on to discuss the distribution function of
+% Source PDF 175
+\origpage{157}%
+noninteracting bosons, and then we establish the ideal gas law for both fermions and bosons in the appropriate limit.
+
+\section{Bose-Einstein Distribution Function}
+
+A boson is a particle with an integral value of the spin. The occupancy rule for bosons is that an orbital can be occupied by any number of bosons, so that bosons have an essentially different quality than fermions. Systems of bosons can have rather different physical properties than systems of fermions. Atoms of \He4 are bosons; atoms of \He3 are fermions. The remarkable superfluid properties of the low temperature ($T<2.17$\,K) phase of liquid helium can be attributed to the properties of a boson gas. There is a sudden increase in the fluidity and in the heat conductivity of liquid \He4 below this temperature. In experiments by Kapitza the flow viscosity of \He4 below 2.17\,K was found to be less than $10^{-7}$ of the viscosity of the liquid above 2.17\,K.
+
+Photons (the quanta of the electromagnetic field) and phonons (the quanta of elastic waves in solids) can be considered to be bosons whose number is not conserved, but it is simpler to think of photons and phonons as excitations of an oscillator, as we did in Chapter~4.
+
+We consider the distribution function for a system of noninteracting bosons in thermal and diffusive contact with a reservoir. We assume the bosons are all of the same species. Let $\eps$ denote the energy of a single orbital when occupied by one particle; when there are $N$ particles in the orbital, the energy is $N\eps$, as in Figure~6.5. We treat one orbital as the system and view all other orbitals
+% Source PDF 176
+\origpage{158}%
+as part of the reservoir. Any arbitrary number of particles may be in the orbital. The Gibbs sum taken for the orbital is
+\[
+\gsum=\sum_{N=0}^{\infty}\lambda^N\exp(-N\eps/\tau)=\sum_{N=0}^{\infty}[\lambda\exp(-\eps/\tau)]^N.
+\tag{7}\]
+The upper limit on $N$ should be the total number of particles in the combined system and reservoir. However, the reservoir may be arbitrarily large, so that $N$ may run from zero to infinity. The series (7) may be summed in closed form. Let $x\equiv\lambda\exp(-\eps/\tau)$; then
+\[
+\gsum=\sum_{N=0}^{\infty}x^N=\frac{1}{1-x}=\frac{1}{1-\lambda\exp(-\eps/\tau)},
+\tag{8}\]
+provided that $\lambda\exp(-\eps/\tau)<1$. In all applications, $\lambda\exp(-\eps/\tau)$ will satisfy this inequality; otherwise the number of bosons in the system would not be bounded.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig6-05}
+  \caption{Energy-level scheme for non-interacting bosons. Here $\eps$ is the energy of an orbital when occupied by one particle; $N\eps$ is the energy of the same orbital when occupied by $N$ particles. Any number of bosons can occupy the same orbital. The lowest level of this orbital contributes a term 1 to the grand sum; the next highest level contributes $\lambda\exp(-\eps/\tau)$; and the subsequent contributions are $\lambda^2\exp(-2\eps/\tau)$; $\lambda^3\exp(-3\eps/\tau)$; $\lambda^4\exp(-4\eps/\tau)$; and so on. The Gibbs sum is $\gsum=1+\lambda\exp(-\eps/\tau)+\lambda^2\exp(-2\eps/\tau)+\cdots$.}\label{fig:6.5}
+\end{figure}
+
+The thermal average of the number of particles in the orbital is found from the Gibbs sum by use of (5.62):
+\[
+f(\eps)=\lambda\pd{}\lambda\log\gsum=-x\frac{d}{dx}\log(1-x)=\frac{x}{1-x}=\frac{1}{\lambda^{-1}\exp(\eps/\tau)-1}
+\tag{9}\]
+or
+\[
+\boxed{f(\eps)=\frac{1}{\exp[(\eps-\mu)/\tau]-1}.}
+\tag{10}\]
+% Source PDF 177
+\origpage{159}%
+This defines the \textbf{Bose-Einstein distribution function}. It differs mathematically from the Fermi-Dirac distribution function only by having $-1$ instead of $+1$ in the denominator. The change can have very significant physical consequences, as we shall see in Chapter~7. The two distribution functions are compared in Figure~6.6. The ideal gas represents the limit $\eps-\mu\gg\tau$ in which the two distribution functions are approximately equal, as discussed below. The choice of the zero of the energy $\eps$ is always arbitrary. The particular choice made in any problem will affect the value of the chemical potential $\mu$, but the value of the difference $\eps-\mu$ has to be independent of the choice of the zero of $\eps$. This point is discussed further in (20) below.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig6-06}
+  \caption{Comparison of Bose-Einstein and Fermi-Dirac distribution functions. The classical regime is attained for $(\eps-\mu)\gg\tau$, where the two distributions become nearly identical. We shall see in Chapter~7 that in the degenerate regime at low temperature the chemical potential $\mu$ for a FD distribution is positive, and changes to negative at high temperature.}\label{fig:6.6}
+\end{figure}
+
+A gas is in the \textbf{classical regime} when the average number of atoms in each orbital is much less than one. The average orbital occupancy for a gas at room temperature and atmospheric pressure is of the order of only $10^{-6}$, safely in the classical regime. Differences between fermions (half-integral spin) and bosons
+% Source PDF 178
+\origpage{160}%
+arise only for occupancies of the order of one or more, so that in the classical regime their equilibrium properties are identical. The quantum regime is the opposite of the classical regime. These characteristic features are summarized in Table~6.1.
+
+\begin{table}[htbp]
+  \caption{Comparison of the orbital occupancies in the classical and the quantum regimes}\label{tab:6.1}
+  \centering\small
+  \begin{tabular}{l@{\hspace{2em}}l@{\hspace{2em}}l}
+  \toprule
+  Regime & \begin{tabular}{@{}c@{}}Class of\\ particle\end{tabular} & \multicolumn{1}{c}{\begin{tabular}{@{}c@{}}Thermal average occupancy\\ of any orbital\end{tabular}}\\
+  \midrule
+  Classical & Fermion & Always much less than one.\\
+  & Boson & Always much less than one.\\[.6ex]
+  Quantum & Fermion & Close to but less than one.\\
+  & Boson & Orbital of lowest energy has\\
+  & & an occupancy much greater than one.\\
+  \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Classical Limit}
+
+\textbf{An ideal gas is defined as a system of free noninteracting particles in the classical regime.} ``Free'' means confined in a box with no restrictions or external forces acting within the box. We develop the properties of an ideal gas with the use of the powerful method of the Gibbs sum. In Chapter~3 we treated the ideal gas by use of the partition function, but the identical particle problem encountered there was resolved by a method whose validity was not perfectly clear.
+
+The Fermi-Dirac and Bose-Einstein distribution functions in the classical limit lead to the identical result for the average number of atoms in an orbital. Write $f(\eps)$ for the average occupancy of an orbital at energy $\eps$. Here $\eps$ is the energy of an orbital occupied by one particle; it is not the energy of a system of $N$ particles. The Fermi-Dirac (FD) and Bose-Einstein (BE) distribution functions are
+\[
+f(\eps)=\frac{1}{\exp[(\eps-\mu)/\tau]\pm1},
+\tag{11}\]
+where the plus sign is for the FD distribution and the minus sign for the BE distribution. In order that $f(\eps)$ be much smaller than unity for all orbitals, we must have in this classical regime
+\[
+\exp[(\eps-\mu)/\tau]\gg1,
+\tag{12}\]
+% Source PDF 179
+\origpage{161}%
+for all $\eps$. When this inequality is satisfied we may neglect the term $\pm1$ in the denominator of (11). Then for either fermions or bosons, the average occupancy of an orbital of energy $\eps$ is
+\[
+\boxed{f(\eps)\simeq\exp[(\mu-\eps)/\tau]=\lambda\exp(-\eps/\tau),}
+\tag{13}\]
+with $\lambda\equiv\exp(\mu/\tau)$. The limiting result (13) is called the \textbf{classical distribution function}. It is the limit of the Fermi-Dirac and Bose-Einstein distribution functions when the average occupancy $f(\eps)$ is very small in comparison with unity. Equation (13), although called classical, is still a result for particles described by quantum mechanics: we shall find that the expression for $\lambda$ or $\mu$ always involves the quantum constant $\hbar$. Any theory which contains $\hbar$ cannot be a classical theory.
+
+We use the classical distribution function $f(\eps)=\lambda\exp(-\eps/\tau)$ to study the thermal properties of the ideal gas. There are many topics of importance: the entropy, chemical potential, heat capacity, the pressure-volume-temperature relation, and the distribution of atomic velocities. To obtain results from the classical distribution function, we need first to find the chemical potential in terms of the concentration of atoms.
+
+\subsection{Chemical Potential}
+
+The chemical potential is found from the condition that the thermal average of the total number of atoms equals the number of atoms known to be present. This number must be the sum over all orbitals of the distribution function $f(\eps_s)$:
+\[
+N=\av N=\sum_sf(\eps_s),
+\tag{14}\]
+where $s$ is the index of an orbital of energy $\eps_s$. We start with a monatomic gas of $N$ identical atoms of zero spin, and later we include spin and molecular modes of motion. The total number of atoms is the sum of the average number of atoms in each orbital. We use (13) in (14) to obtain
+\[
+N=\lambda\sum_s\exp(-\eps_s/\tau).
+\tag{15}\]
+To evaluate this sum, observe that the summation over free particle orbitals is just the partition function $Z_1$ for a single free atom in volume $V$, whence $N=\lambda Z_1$.
+
+% Source PDF 180
+\origpage{162}%
+In Chapter~3 it was shown that $Z_1=\nQ V$, where $\nQ\equiv(M\tau/2\pi\hbar^2)^{3/2}$ is the quantum concentration. Thus
+\[
+N=\lambda Z_1=\lambda\nQ V;\qquad\lambda=N/\nQ V=n/\nQ,
+\tag{16}\]
+in terms of the number density $n=N/V$. Finally,
+\[
+\boxed{\lambda=\exp(\mu/\tau)=n/\nQ,}
+\tag{17}\]
+which is equal to the number of atoms in the quantum volume $1/\nQ$. In the classical regime $n/\nQ$ is $\ll1$. The chemical potential of the ideal monatomic gas is
+\[
+\boxed{\mu=\tau\log(n/\nQ),}
+\tag{18}\]
+in agreement with (5.12a) obtained in another way. The result may be written out to give
+\[
+\mu=\tau[\log N-\log V-\tfrac32\log\tau+\tfrac32\log(2\pi\hbar^2/M)].
+\tag{19}\]
+We see that the chemical potential increases as the concentration increases and decreases as the temperature increases.
+
+\begin{comment}[:]
+The simple expression (18) for the chemical potential can be subject to several modifications. We mention four examples.
+\begin{enumerate}[label=(\alph*),leftmargin=*]
+\item If the zero of the energy scale is shifted by an energy $\Delta$ so that the zero of the kinetic energy of an orbital falls at $\eps_0=\Delta$ instead of at $\eps_0=0$, then
+\[
+\mu=\Delta+\tau\log(n/\nQ).
+\tag{20}\]
+\item If the atoms have spin $S$, the number of orbitals in the sum in (15) is multiplied by the spin multiplicity $2S+1$. For spin $\half$ it is doubled; the value of the partition function $Z_1$ is doubled; $\nQ$ will be replaced everywhere by $2\nQ$, and the right-hand side of (18) will have an added term $-\tau\log2$. The effect of the spin on the entropy is treated below.
+\item If the gas is not monatomic, the internal energy states associated with rotational and vibrational motion will enter the partition function, and the chemical potential will
+% Source PDF 181
+\origpage{163}%
+have an added term $-\tau\log Z_{\mathrm{int}}$, per (48) below, where $Z_{\mathrm{int}}$ is the partition function of the internal degrees of freedom of one molecule.
+\item If the gas is nonideal, the result for $\mu$ may be considerably more complicated; see Chapter~10 for the relatively simple van der Waals approximation to a gas of interacting atoms.
+\end{enumerate}
+\end{comment}
+
+\subsection{Free Energy}
+
+The chemical potential is related to the free energy by
+\[
+(\partial F/\partial N)_{\tau,V}=\mu,
+\tag{21}\]
+according to Chapter~5. From this,
+\[
+F(N,\tau,V)=\int_0^NdN\,\mu(N,\tau,V)=\tau\int_0^NdN\,[\log N+\cdots],
+\tag{22}\]
+where the integrand is found in brackets in (19). Now $\int dx\log x=x\log x-x$, so that
+\[
+F=N\tau[\log N-1-\log V-\tfrac32\log\tau+\tfrac32\log(2\pi\hbar^2/M)],
+\tag{23}\]
+or
+\[
+\boxed{F=N\tau[\log(n/\nQ)-1].}
+\tag{24}\]
+The free energy increases with concentration and decreases with temperature.
+
+\begin{comment}[:]
+The integral in (22) should strictly be a sum, because $N$ is a discrete variable. Thus, from (5.6),
+\[
+F(N,\tau,V)=\sum_{N=1}^N\mu(N),
+\tag{25}\]
+which differs from the integral only in the term in $\log N$ in (19), for
+\[
+\sum_{N=1}^N\log N=\log(1\times2\times3\times\cdots\times N)=\log N!,
+\tag{26}\]
+% Source PDF 182
+\origpage{164}%
+where the integral gave $N\log N-N$ in (23). But for large $N$ the Stirling approximation
+\[
+\log N!\simeq N\log N-N,
+\tag{27}\]
+may be used, and now (25) is the same as (23).
+\end{comment}
+
+\subsection{Pressure}
+
+The pressure is related to the free energy by (3.49):
+\[
+p=-(\partial F/\partial V)_{\tau,N}.
+\tag{28}\]
+With (23) for $F$ we have
+\[
+\boxed{p=N\tau/V;\qquad pV=N\tau,}
+\tag{29}\]
+which is the ideal gas law, as derived in Chapter~3.
+
+\subsection{Energy}
+
+The thermal energy $U$ is found from $F\equiv U-\tau\sigma$, or
+\[
+U=F+\tau\sigma=F-\tau(\partial F/\partial\tau)_{V,N}=-\tau^2\left(\pd{}\tau\frac F\tau\right)_{V,N}.
+\tag{30}\]
+With (23) for $F$ we have
+\[
+\left(\pd{}\tau\frac F\tau\right)_{V,N}=-\frac{3N}{2\tau},
+\tag{31}\]
+so that for an ideal gas
+\[
+\boxed{U=\tfrac32N\tau.}
+\tag{32}\]
+The factor $\tfrac32$ arises from the exponent of $\tau$ in $\nQ$ because the gas is in three dimensions; if $\nQ$ were in one or two dimensions, the factor would be $\half$ or 1, respectively. The average kinetic energy of translational motion in the classical limit is equal to $\half\tau$ or $\half\kB T$ per translational degree of freedom of an atom. The principle of equipartition of energy among degrees of freedom was discussed in Chapter~3.
+
+% Source PDF 183
+\origpage{165}%
+A polyatomic molecule has rotational degrees of freedom, and the average energy of each rotational degree of freedom is $\half\tau$ when the temperature is high in comparison with the energy differences between the rotational energy levels of the molecule. The rotational energy is kinetic. A linear molecule has two degrees of rotational freedom which can be excited; a nonlinear molecule has three degrees of rotational freedom.
+
+\subsection{Entropy}
+
+The entropy is related to the free energy by
+\[
+\sigma=-(\partial F/\partial\tau)_{V,N}.
+\tag{33}\]
+From (23) for $F$ we have the entropy of an ideal gas:
+\[
+\boxed{\sigma=N[\log(\nQ/n)+\tfrac52].}
+\tag{34}\]
+This is identical with our earlier result (3.76). In the classical regime $n/\nQ$ is $\ll1$, so that $\log(\nQ/n)$ is positive. The result (34) is known as the \textbf{Sackur-Tetrode equation} for the absolute entropy of a monatomic ideal gas. It is important historically and is essential in the thermodynamics of chemical reactions. Even though the equation contains $\hbar$, the result was inferred from experiments on vapor pressure and on equilibrium in chemical reactions long before the quantum-mechanical basis was fully understood. It was a great challenge to theoretical physicists to explain the Sackur-Tetrode equation, and many unsuccessful attempts to do so were made in the early years of this century. We shall encounter applications of the result in later chapters.
+
+The entropy of the ideal gas is directly proportional to the number of particles $N$ if their concentration $n$ is constant, as we see from (34). When two identical gases at identical conditions are placed side by side, each system having entropy $\sigma_1$, the total entropy is $2\sigma_1$ because $N$ is doubled. If a valve that connects the systems is opened, the entropy is unchanged. We see that the entropy scales as the size of the system: the entropy is linear in the number of particles, at constant concentration. If the gases are not identical, the entropy increases when the valve is opened (Problem~6).
+
+\subsection{Heat Capacity}
+
+The heat capacity at constant volume is defined in Chapter~3 as
+\[
+C_V\equiv\tau(\partial\sigma/\partial\tau)_V.
+\tag{35}\]
+% Source PDF 184
+\origpage{166}%
+We can calculate the derivative directly from the entropy (34) of an ideal gas when the expression for $\nQ$ is written out:
+\[
+\pdc\sigma\tau{V,N}=\pd{}\tau\left(\frac32N\log\tau+\cdots\right)=\frac{3N}{2\tau}.
+\]
+From this, for an ideal gas
+\[
+\boxed{C_V=\tfrac32N,}
+\tag{36}\]
+or $C_V=\tfrac32N\kB$ in conventional units.
+
+The heat capacity at constant pressure is larger than $C_V$ because additional heat must be added to perform the work needed to expand the volume of the gas against the constant pressure $p$, as discussed in detail in Chapter~8. We use the thermodynamic identity $\tau d\sigma=dU+pdV$ to obtain
+\[
+C_p=\tau\pdc\sigma\tau p=\pdc U\tau p+p\pdc V\tau p.
+\tag{37}\]
+The energy of an ideal gas depends only on the temperature, so that $(\partial U/\partial\tau)_p$ will have the same value as $(\partial U/\partial\tau)_V$, which is just $C_V$ by the argument of (3.17b). By the ideal gas law $V=N\tau/p$, so that the term $p(\partial V/\partial\tau)_p=N$. Thus (37) becomes
+\[
+C_p=C_V+N
+\tag{38a}\]
+in fundamental units, or
+\[
+C_p=C_V+N\kB
+\tag{38b}\]
+in conventional units. We notice again the different dimensions that heat capacities have in the two systems of units. For one mole, $N\kB$ is usually written as $R$, called the \textbf{gas constant}.
+
+The results (38a,b) are written for an ideal gas without spin or other internal degrees of freedom of a molecule. For an atom $C_V=\tfrac32N$, so that
+\[
+C_p=\tfrac32N+N=\tfrac52N
+\tag{38c}\]
+% Source PDF 185
+\origpage{167}%
+in fundamental units, or
+\[
+C_p=\tfrac52N\kB
+\tag{38d}\]
+in conventional units. The ratio $C_p/C_V$ is written as $\gamma$, the Greek letter gamma.
+
+\begin{example}[Experimental Tests of the Sackur-Tetrode Equation]{Experimental tests of the Sackur-Tetrode equation}
+Experimental values of the entropy are often found from experimental values of $C_p$ by numerical integration of (37) to give at constant pressure
+\[
+\sigma(\tau)-\sigma(0)=\int_0^\tau(C_p/\tau)d\tau.
+\tag{39}\]
+Here $\sigma(0)$ denotes the entropy at the lowest temperature attained in the measurements of $C_p$. The third law of thermodynamics suggests that $\sigma(0)$ may be set equal to zero unless there are multiplicities not removed at the lowest temperature attained.
+
+We can calculate the entropy of a monatomic ideal gas by use of the Sackur-Tetrode equation (34). The value thus calculated at a selected temperature and pressure may be compared with the experimental value of the entropy of the gas. The experimental value is found by summing the following contributions:
+\begin{enumerate}
+\item Entropy increase on heating solid from absolute zero to the melting point.
+\item Entropy increase in the solid-to-liquid transformation (discussed in Chapter~10).
+\item Entropy increase on heating liquid from melting point to the boiling point.
+\item Entropy increase in the liquid-to-gas transformation.
+\item Entropy change on heating gas from the boiling point to the selected temperature and pressure.
+\end{enumerate}
+There may further be a slight correction to (34) for the nonideality of the gas. Comparisons of experimental and theoretical values have now been carried out for many gases, and very satisfactory agreement is found between the two sets of values.\fn{A classic study is ``The heat capacity of oxygen from 12\,K to its boiling point and its heat of vaporization. The entropy from spectroscopic data,'' W.~F. Giauque and H.~L. Johnston, Journal of the American Chemical Society \textbf{51}, 2300 (1929).}
+
+We give details of the comparison for neon, after the measurements of Clusius. The entropy is given in terms of the conventional entropy $S=\kB\sigma$.
+\begin{enumerate}
+\item The heat capacity of the solid was measured from 12.3\,K to the melting point 24.55\,K under one atmosphere of pressure. The heat capacity of the solid below 12.3\,K was estimated by a Debye law (Chapter~4) extrapolation to absolute zero of the measurements above 12.3\,K. The entropy of the solid at the melting point is found by numerical integration of $\int dT(C_p/T)$ to be
+\[
+S_{\mathrm{solid}}=14.29\unit{J\,mol^{-1}\,K^{-1}}.
+\]
+% Source PDF 186
+\origpage{168}%
+\item The heat input required to melt the solid at 24.55\,K is observed to be $335\unit{J\,mol^{-1}}$. The associated entropy of melting is
+\[
+\Delta S_{\mathrm{melting}}=\frac{335\unit{J\,mol^{-1}}}{24.55\unit K}=13.64\unit{J\,mol^{-1}\,K^{-1}}.
+\]
+\item The heat capacity of the liquid was measured from the melting point to the boiling point of 27.2\,K under one atmosphere of pressure. The entropy increase was found to be
+\[
+\Delta S_{\mathrm{liquid}}=3.85\unit{J\,mol^{-1}\,K^{-1}}.
+\]
+\item The heat input required to vaporize the liquid at 27.2\,K was observed to be $1761\unit{J\,mol^{-1}}$. The associated entropy of vaporization is
+\[
+\Delta S_{\mathrm{vaporization}}=\frac{1761\unit{J\,mol^{-1}}}{27.2\unit K}=64.62\unit{J\,mol^{-1}\,K^{-1}}.
+\]
+\end{enumerate}
+
+The experimental value of the entropy of neon gas at 27.2\,K at a pressure of one atmosphere adds up to
+\[
+S_{\mathrm{gas}}=S_{\mathrm{solid}}+\Delta S_{\mathrm{melting}}+\Delta S_{\mathrm{liquid}}+\Delta S_{\mathrm{vaporization}}=96.40\unit{J\,mol^{-1}\,K^{-1}}.
+\]
+The calculated value of the entropy of neon under the same conditions is
+\[
+S_{\mathrm{gas}}=96.45\unit{J\,mol^{-1}\,K^{-1}},
+\]
+from the Sackur-Tetrode equation. The excellent agreement with the experimental value gives us confidence in the basis of the entire theoretical apparatus that led to the Sackur-Tetrode equation. The result (34) could hardly have been guessed; to find it verified by observation is a real experience. Results for argon and krypton are given in Table~6.2.
+\end{example}
+
+\begin{table}[htbp]
+  \caption{Comparison of experimental and calculated values of the entropy at the boiling point under one atmosphere}\label{tab:6.2}
+  \centering\small
+  \begin{tabular}{l@{\hspace{2em}}r@{\hspace{2.5em}}r@{\hspace{2em}}r}
+  \toprule
+  & & \multicolumn{2}{c}{Entropy in $\mathrm{J\,mol^{-1}\,K^{-1}}$}\\
+  \cmidrule{3-4}
+  Gas & $T_{\mathrm{b.p.}}$, in K & Experimental & Calculated\\
+  \midrule
+  Ne & 27.2\phantom{0} & 96.40 & 96.45\\
+  Ar & 87.29 & 129.75 & 129.24\\
+  Kr & 119.93 & 144.56 & 145.06\\
+  \bottomrule
+  \end{tabular}
+
+  \medskip
+  {\footnotesize\textsc{source:} From \emph{Landolt B\"ornstein} tables, 6th ed., Vol.~2, Part~4, pp.~394--399.\par}
+\end{table}
+
+% Source PDF 187
+\origpage{169}%
+\subsection{Chemical Potential of Ideal Gas with Internal Degrees of Freedom}
+
+We consider now an ideal gas of identical polyatomic molecules. Each molecule has rotational and vibrational degrees of freedom in addition to the translational degrees of freedom. The total energy $\eps$ of the molecule is the sum of two independent parts,
+\[
+\eps=\eps_{\vect n}+\eps_{\mathrm{int}},
+\tag{40}\]
+where $\eps_{\mathrm{int}}$ refers to the rotational and vibrational degrees of freedom and $\eps_{\vect n}$ to the translational motion of the center of mass of the molecule. The vibrational energy problem is the harmonic oscillator problem treated earlier. The rotational energy was the subject of Problem~3.6.
+
+In the classical regime the Gibbs sum for the orbital $\vect n$ is
+\[
+\gsum=1+\lambda\exp(-\eps_{\vect n}/\tau),
+\tag{41}\]
+where terms in higher powers of $\lambda$ are omitted because the average occupancy of the orbital $\vect n$ is assumed to be $\ll1$. That is, we neglect the terms in $\gsum$ which correspond to occupancies greater than unity. In the presence of internal energy states the Gibbs sum associated with the orbital $\vect n$ becomes
+\[
+\gsum=1+\lambda\sum_{\mathrm{int}}\exp[-(\eps_{\vect n}+\eps_{\mathrm{int}})/\tau],
+\tag{42}\]
+or
+\[
+\gsum=1+\lambda\exp(-\eps_{\vect n}/\tau)\sum_{\mathrm{int}}\exp(-\eps_{\mathrm{int}}/\tau).
+\tag{43}\]
+The summation is just the partition function of the internal states:
+\[
+Z_{\mathrm{int}}=\sum_{\mathrm{int}}\exp(-\eps_{\mathrm{int}}/\tau),
+\tag{44}\]
+which is related to the internal free energy of the one molecule by $F_{\mathrm{int}}=-\tau\log Z_{\mathrm{int}}$. From (43) the Gibbs sum is
+\[
+\boxed{\gsum=1+\lambda Z_{\mathrm{int}}\exp(-\eps_{\vect n}/\tau).}
+\tag{45}\]
+
+% Source PDF 188
+\origpage{170}%
+The probability that the translational orbital $\vect n$ is occupied, irrespective of the state of internal motion of the molecule, is given by the ratio of the term in $\lambda$ to the Gibbs sum $\gsum$:
+\[
+f(\eps_{\vect n})=\frac{\lambda Z_{\mathrm{int}}\exp(-\eps_{\vect n}/\tau)}{1+\lambda Z_{\mathrm{int}}\exp(-\eps_{\vect n}/\tau)}\simeq\lambda Z_{\mathrm{int}}\exp(-\eps_{\vect n}/\tau).
+\tag{46}\]
+The classical regime was defined earlier as $f(\eps_{\vect n})\ll1$. The result (46) is entirely analogous to (13) for the monatomic case, but $\lambda Z_{\mathrm{int}}$ now plays the role of $\lambda$.
+
+Several of the results derived for the monatomic ideal gas are different for the polyatomic ideal gas:
+\begin{enumerate}[label=(\alph*),leftmargin=*]
+\item Equation (17) for $\lambda$ is replaced by
+\[
+\boxed{\lambda=n/(\nQ Z_{\mathrm{int}}),}
+\tag{47}\]
+with $\nQ$ defined exactly as before. (We shall always use $\nQ$ as defined for the monatomic ideal gas of atoms with zero spin.) Because $\lambda\equiv\exp(\mu/\tau)$ we have
+\[
+\boxed{\mu=\tau[\log(n/\nQ)-\log Z_{\mathrm{int}}].}
+\tag{48}\]
+\item The free energy is increased by, for $N$ molecules,
+\[
+\boxed{F_{\mathrm{int}}=-N\tau\log Z_{\mathrm{int}}.}
+\tag{49}\]
+\item The entropy is increased by
+\[
+\boxed{\sigma_{\mathrm{int}}=-(\partial F_{\mathrm{int}}/\partial\tau)_V.}
+\tag{50}\]
+\end{enumerate}
+The former result $U=\tfrac32N\tau$ applies to the translational energy alone.
+
+\begin{example}[Spin Entropy in Zero Magnetic Field]{Spin entropy in zero magnetic field}
+Consider an atom of spin $I$, where $I$ may represent both electronic and nuclear spins. The internal partition function associated
+% Source PDF 189
+\origpage{171}%
+with the spin alone is
+\[
+Z_{\mathrm{int}}=(2I+1),
+\tag{51}\]
+this being the number of independent spin states. The spin contribution to the free energy is
+\[
+F_{\mathrm{int}}=-\tau\log(2I+1),
+\tag{52}\]
+and the spin entropy is
+\[
+\sigma_{\mathrm{int}}=\log(2I+1),
+\tag{53}\]
+by (50). The effect of the spin entropy on the chemical potential is found with the help of (48):
+\[
+\mu=\tau[\log(n/\nQ)-\log(2I+1)].
+\tag{54}\]
+\end{example}
+
+\subsection{Reversible Isothermal Expansion}
+
+Consider as a model example $1\times10^{22}$ atoms of \He4 at an initial volume of $10^3\unit{cm^3}$ at 300\,K. Let the gas expand slowly at constant temperature until the volume is $2\times10^3\unit{cm^3}$. The temperature is maintained constant by thermal contact with a large reservoir. In a reversible expansion the system at any instant is in its most probable configuration.
+
+\question{What is the pressure after expansion?}
+The final volume is twice the initial volume; the final temperature is equal to the initial temperature. From $pV=N\tau$ we see that the final pressure is one-half the initial pressure.
+
+\question{What is the increase of entropy on expansion?}
+The entropy of an ideal gas at constant temperature depends on volume as
+\[
+\sigma(V)=N\log V+\text{constant},
+\tag{55}\]
+whence
+\[
+\sigma_2-\sigma_1=N\log(V_2/V_1)=N\log2=(1\times10^{22})(0.693)=0.069\times10^{23}.
+\tag{56}\]
+Notice that the entropy is larger at the larger volume, because the system has more accessible states in the larger volume than in the smaller volume at the same temperature.
+
+% Source PDF 190
+\origpage{172}%
+\question{How much work is done by the gas in the expansion?}
+When the gas expands isothermally, it does work against a piston, as in Figure~6.7. The work done on the piston when the volume is doubled is
+\[
+\int_{V_1}^{V_2}pdV=\int_{V_1}^{V_2}(N\tau/V)dV=N\tau\log(V_2/V_1)=N\tau\log2.
+\tag{57}\]
+We evaluate $N\tau$ directly as $4.14\times10^8\unit{erg}=41.4$\,J. Thus the work done on the piston is, from (57),
+\[
+N\tau\log2=(41.4\unit J)(0.693)=28.7\unit J.
+\tag{58}\]
+The assumption that the process is reversible enters in (57) when we assume that a knowledge of $V$ at every stage determines $p$ at every stage of the expansion.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig6-07}
+  \caption{Work is done by the gas in an isothermal expansion. Here the gas does work by raising the weights. Under isothermal conditions $pV$ is constant for an ideal gas, so that the pressure must be reduced to allow the volume to expand. The pressure is reduced by removing the load of weights a little at a time.}\label{fig:6.7}
+\end{figure}
+
+We define $W$ as the work done \emph{on} the gas by external agencies. This is the negative of the work done by the gas on the piston. From (58),
+\[
+W=-\int pdV=-28.7\unit J.
+\tag{59}\]
+
+% Source PDF 191
+\origpage{173}%
+\question{What is the change of energy in the expansion?}
+The energy of an ideal monatomic gas is $U=\tfrac32N\tau$ and does not change in an expansion at constant temperature. However, the Helmholtz free energy decreases by $N\tau\log2$, which is the work done. The connection is discussed in Chapter~8.
+
+\question{How much heat flowed into the gas from the reservoir?}
+We have seen that the energy of the ideal gas remained constant when the gas did work on the piston. By conservation of energy it is necessary that a flow of energy in the form of heat into the gas occur from the reservoir through the walls of the container. The quantity $Q$ of heat added to the gas must be equal, but be opposite in sign, to the work done by the piston, because $Q+W=0$. Thus
+\[
+Q=28.7\unit J,
+\tag{60}\]
+from the result (59).
+
+\subsection{Reversible Expansion at Constant Entropy}
+
+We considered above an expansion at constant temperature. Suppose instead that the gas expands reversibly from $1\times10^3\unit{cm^3}$ to $2\times10^3\unit{cm^3}$ in an insulated container. No heat flow to or from the gas is permitted, so that $Q=0$. The entropy is constant in a system isolated from the reservoir if the expansion process is carried out reversibly (slowly). A process without a change of entropy is called an \textbf{isentropic process} or an adiabatic process. The term ``adiabatic'' has the specific meaning that there is no heat transfer in the process. For simplicity, we shall stick with ``isentropic.''
+
+\question{What is the temperature of the gas after expansion?}
+The entropy of an ideal monatomic gas depends on the volume and the temperature as
+\[
+\sigma(\tau,V)=N(\log\tau^{3/2}+\log V+\text{constant}),
+\tag{61}\]
+so that the entropy remains constant if
+\[
+\log\tau^{3/2}V=\text{constant};\qquad\tau^{3/2}V=\text{constant}.
+\tag{62}\]
+In an expansion at constant entropy from $V_1$ to $V_2$ we have
+\[
+\tau_1{}^{3/2}V_1=\tau_2{}^{3/2}V_2
+\tag{63}\]
+for an ideal monatomic gas.
+
+% Source PDF 192
+\origpage{174}%
+We use the ideal gas law $pV=N\tau$ to obtain two alternate forms. We insert $V=N\tau/p$ into (63) and cancel $N$ on both sides to obtain
+\[
+\frac{\tau_1{}^{5/2}}{p_1}=\frac{\tau_2{}^{5/2}}{p_2}.
+\tag{64}\]
+Similarly, we insert $\tau=pV/N$ in (63) to obtain
+\[
+p_1{}^{3/2}V_1{}^{5/2}=p_2{}^{3/2}V_2{}^{5/2};\qquad\text{or}\qquad p_1V_1{}^{5/3}=p_2V_2{}^{5/3}.
+\tag{65}\]
+Both (64) and (65) hold only for a monatomic gas.
+
+It is the subject of Problem~10 to generalize these results for an ideal gas of molecules with internal degrees of motion (rotations, vibrations). We obtain for an isentropic process
+\begin{gather*}
+\boxed{\tau_1V_1{}^{\gamma-1}=\tau_2V_2{}^{\gamma-1}}\tag{66}\\
+\boxed{\tau_1{}^{\gamma/(1-\gamma)}p_1=\tau_2{}^{\gamma/(1-\gamma)}p_2}\tag{67}\\
+\boxed{p_1V_1{}^\gamma=p_2V_2{}^\gamma.}\tag{68}
+\end{gather*}
+Here $\gamma\equiv C_p/C_V$ is the ratio of the heat capacities at constant pressure and constant volume.
+
+With $T_1=300$\,K and $V_1/V_2=\half$ we find from (63):
+\[
+T_2=(\half)^{2/3}(300\unit K)=189\unit K.
+\tag{69}\]
+This is the final temperature after the expansion at constant entropy. The gas is cooled in the expansion process by
+\[
+T_1-T_2=300\unit K-189\unit K=111\unit K.
+\tag{70}\]
+Expansion at constant entropy is an important method of refrigeration.
+
+\question{What is the change in energy in the expansion?}
+The energy change is calculated from the temperature change (70). For an ideal monatomic gas
+\[
+U_2-U_1=C_V(\tau_2-\tau_1)=\tfrac32N(\tau_2-\tau_1),
+\tag{71}\]
+% Source PDF 193
+\origpage{175}%
+or, in conventional units,
+\begin{align*}
+U_2-U_1&=\tfrac32N\kB(T_2-T_1)\\
+&=\tfrac32(1\times10^{22})(1.38\times10^{-16}\unit{erg\,K^{-1}})(-111\unit K)\\
+&=-2.3\times10^8\unit{erg}=-23\unit J.\tag{72}
+\end{align*}
+The energy decreases in an expansion at constant entropy. The work done by the gas is equal to the decrease in energy of the gas, which is $U_1-U_2=23$\,J.
+
+\subsection{Sudden Expansion into a Vacuum}
+
+Let the gas expand suddenly into a vacuum from an initial volume of 1 liter to a final volume of 2 liters. This is an excellent example of an irreversible process. When a hole is opened in the partition to permit the expansion, the first atoms rush through the hole and strike the opposite wall. If no heat flow through the walls is permitted, there is no way for the atoms to lose their kinetic energy. The subsequent flow may be turbulent (irreversible), with different parts of the gas at different values of the energy density. Irreversible energy flow between regions will eventually equalize conditions throughout the gas. We assume the whole process occurs rapidly enough so that no heat flows in through the walls.
+
+\question{How much work is done in the expansion?}
+No means of doing external work is provided, so that the work done is zero. Zero work is not necessarily a characteristic of all irreversible processes, but the work is zero for expansion into a vacuum.
+
+\question{What is the temperature after expansion?}
+No work is done and no heat is added in the expansion: $W=0$, $Q=0$, and $U_2-U_1=0$. Because the energy is unchanged, the temperature of the ideal gas is unchanged. The energy of a real gas may change in the process because the atoms are moved farther apart, which affects their interaction energy.
+
+\question{What is the change of entropy in the expansion?}
+The increase of entropy when the volume is doubled at constant temperature is given by (56):
+\[
+\Delta\sigma=\sigma_2-\sigma_1=N\log2=0.069\times10^{23}.
+\tag{73}\]
+For the expansion into a vacuum $Q=0$.
+
+Expansion into a vacuum is not a reversible process: the system is not in the most probable (equilibrium) configuration at every stage of the expansion. Only
+% Source PDF 194
+\origpage{176}%
+the initial configuration before removal of the partition and the final configuration after equilibration are most probable configurations. At intermediate stages the distribution in concentration and kinetic energy of atoms between the two regions into which the system is divided does not correspond to an equilibrium distribution. The central results of these calculations are summarized in Table~6.3.
+
+\begin{table}[htbp]
+  \caption{Summary of ideal monatomic gas expansion experiments}\label{tab:6.3}
+  \centering\small\renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{l@{\hspace{1.5em}}c@{\hspace{1.5em}}c@{\hspace{1.5em}}c@{\hspace{1.5em}}c}
+  \toprule
+  & $U_2-U_1$ & $\sigma_2-\sigma_1$ & $W$ & $Q$\\
+  \midrule
+  $\left.\begin{tabular}{@{}l@{}}Reversible\\[-.4ex] isothermal\\[-.4ex] expansion\end{tabular}\right\}$ & 0 & $N\log\dfrac{V_2}{V_1}$ & $-N\tau\log\dfrac{V_2}{V_1}$ & $N\tau\log\dfrac{V_2}{V_1}$\\[3.6ex]
+  $\left.\begin{tabular}{@{}l@{}}Reversible\\[-.4ex] isentropic\\[-.4ex] expansion\end{tabular}\right\}$ & $-\dfrac32N\tau_1\left[1-\left(\dfrac{V_1}{V_2}\right)^{2/3}\right]$ & 0 & $-\dfrac32N\tau_1\left[1-\left(\dfrac{V_1}{V_2}\right)^{2/3}\right]$ & 0\\[3.6ex]
+  $\left.\begin{tabular}{@{}l@{}}Irreversible\\[-.4ex] expansion into\\[-.4ex] vacuum\end{tabular}\right\}$ & 0 & $N\log\dfrac{V_2}{V_1}$ & 0 & 0\\[2.4ex]
+  \bottomrule
+  \end{tabular}
+\end{table}
+
+\section[Summary]{Summary: Steps Leading to the Ideal Gas Law for Spinless Monatomic Gas}
+
+\begin{center}\small\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}r@{\enspace}l@{\hspace{2em}}>{\raggedright\arraybackslash}p{.44\linewidth}@{}}
+(a) & $f(\eps)=\lambda\exp(-\eps/\tau)$ & Occupancy of an orbital in the classical limit of $f(\eps)\ll1$.\\[1ex]
+(b) & $\lambda=\dfrac{N}{\sum\exp(-\eps_{\vect n}/\tau)}$ & Given $N$, this equation determines $\lambda$ in the classical limit.\\[2.4ex]
+(c) & $\eps_{\vect n}=\dfrac{\hbar^2}{2M}\left(\dfrac{\pi n}{V^{1/3}}\right)^2$ & Energy of a free particle orbital of quantum number $\vect n$ in a cube of volume $V$.\\[2.4ex]
+(d) & $\displaystyle\sum_{\vect n}\exp(-\eps_{\vect n}/\tau)=\half\pi\int dn\,n^2\exp(-\eps/\tau)$ & Transformation of the sum to an integral.\\[2.4ex]
+(e) & $\lambda=N/\nQ V$ & Result of the integration (d) after substitution in (b).\\[1ex]
+(f) & $\nQ=(M\tau/2\pi\hbar^2)^{3/2}$ & Definition of the quantum concentration.\\[1ex]
+(g) & $\mu=\tau\log(n/\nQ)$ \origpage{177}& \\[1ex] % Source PDF 195
+(h) & \multicolumn{2}{l}{$\displaystyle F=\int dN\,\mu(N,\tau,V)=N\tau[\log(n/\nQ)-1]$}\\[1.6ex]
+(i) & \multicolumn{2}{l}{$p=-(\partial F/\partial V)_{\tau,N}=N\tau/V$}
+\end{tabular}
+\end{center}
+
+\section{Problems}
+
+\problem[Derivative of Fermi-Dirac Function]{Derivative of Fermi-Dirac function}
+Show that $-\partial f/\partial\eps$ evaluated at the Fermi level $\eps=\mu$ has the value $(4\tau)^{-1}$. Thus the lower the temperature, the steeper the slope of the Fermi-Dirac function.
+
+\problem[Symmetry of Filled and Vacant Orbitals]{Symmetry of filled and vacant orbitals}
+Let $\eps=\mu+\delta$, so that $f(\eps)$ appears as $f(\mu+\delta)$. Show that
+\[
+f(\mu+\delta)=1-f(\mu-\delta).
+\tag{74}\]
+Thus the probability that an orbital $\delta$ above the Fermi level is occupied is equal to the probability an orbital $\delta$ below the Fermi level is vacant. A vacant orbital is sometimes known as a \textbf{hole}.
+
+\problem[Distribution Function for Double Occupancy Statistics]{Distribution function for double occupancy statistics}
+Let us imagine a new mechanics in which the allowed occupancies of an orbital are 0, 1, and 2. The values of the energy associated with these occupancies are assumed to be 0, $\eps$, and $2\eps$, respectively.
+
+(a) Derive an expression for the ensemble average occupancy $\av N$, when the system composed of this orbital is in thermal and diffusive contact with a reservoir at temperature $\tau$ and chemical potential $\mu$.
+
+(b) Return now to the usual quantum mechanics, and derive an expression for the ensemble average occupancy of an energy level which is doubly degenerate; that is, two orbitals have the identical energy $\eps$. If both orbitals are occupied the total energy is $2\eps$.
+
+\problem[Energy of Gas of Extreme Relativistic Particles]{Energy of gas of extreme relativistic particles}
+Extreme relativistic particles have momenta $p$ such that $pc\gg Mc^2$, where $M$ is the rest mass of the particle. The de Broglie relation $\lambda=h/p$ for the quantum wavelength continues to apply. Show that the mean energy per particle of an extreme relativistic ideal gas is $3\tau$ if $\eps\cong pc$, in contrast to $\tfrac32\tau$ for the nonrelativistic problem. (An interesting variety of relativistic problems are discussed by E.~Fermi in \emph{Notes on Thermodynamics and Statistics}, University of Chicago Press, 1966, paperback.)
+
+\problem[Integration of the Thermodynamic Identity for an Ideal Gas]{Integration of the thermodynamic identity for an ideal gas}
+From the thermodynamic identity at constant number of particles we have
+\[
+d\sigma=\frac{dU}\tau+\frac{pdV}\tau=\frac1\tau\pdc U\tau Vd\tau+\frac1\tau\pdc UV\tau dV+\frac{pdV}\tau.
+\tag{75}\]
+% Source PDF 196
+\origpage{178}%
+Show by integration that for an ideal gas the entropy is
+\[
+\sigma=C_V\log\tau+N\log V+\sigma_1,
+\tag{76}\]
+where $\sigma_1$ is a constant, independent of $\tau$ and $V$.
+
+\problem[Entropy of Mixing]{Entropy of mixing}
+Suppose that a system of $N$ atoms of type A is placed in diffusive contact with a system of $N$ atoms of type B at the same temperature and volume. Show that after diffusive equilibrium is reached the total entropy is increased by $2N\log2$. The entropy increase $2N\log2$ is known as the entropy of mixing. If the atoms are identical ($\mathrm{A}\equiv\mathrm{B}$), show that there is no increase in entropy when diffusive contact is established. The difference in the results has been called the Gibbs paradox.
+
+\problem[Relation of Pressure and Energy Density]{Relation of pressure and energy density}
+(a) Show that the average pressure in a system in thermal contact with a heat reservoir is given by
+\[
+p=-\frac{\displaystyle\sum_s(\partial\eps_s/\partial V)_N\exp(-\eps_s/\tau)}{Z},
+\tag{77}\]
+where the sum is over all states of the system. (b) Show for a gas of free particles that
+\[
+\pdc{\eps_s}VN=-\frac23\frac{\eps_s}V,
+\tag{78}\]
+as a result of the boundary conditions of the problem. The result holds equally whether $\eps_s$ refers to a state of $N$ noninteracting particles or to an orbital. (c) Show that for a gas of free nonrelativistic particles
+\[
+p=2U/3V,
+\tag{79}\]
+where $U$ is the thermal average energy of the system. This result is not limited to the classical regime; it holds equally for fermion and boson particles, as long as they are nonrelativistic.
+
+\problem[Time for a Large Fluctuation]{Time for a large fluctuation}
+We quoted Boltzmann to the effect that two gases in a 0.1 liter container will unmix only in a time enormously long compared to $10^{(10^{10})}$ years. We shall investigate a related problem: we let a gas of atoms of \He4 occupy a container of volume of 0.1 liter at 300\,K and a pressure of 1\,atm, and we ask how long it will be before the atoms assume a configuration in which all are in one-half of the container.
+
+(a) Estimate the number of states accessible to the system in this initial condition.
+
+% Source PDF 197
+\origpage{179}%
+(b) The gas is compressed isothermally to a volume of 0.05 liter. How many states are accessible now?
+
+(c) For the system in the 0.1 liter container, estimate the value of the ratio
+\[
+\frac{\text{number of states for which all atoms are in one-half of the volume}}{\text{number of states for which the atoms are anywhere in the volume}}.
+\]
+
+(d) If the collision rate of an atom is $\approx10^{10}\unit{s^{-1}}$, what is the total number of collisions of all atoms in the system in a year? We use this as a crude estimate of the frequency with which the state of the system changes.
+
+(e) Estimate the number of years you would expect to wait before all atoms are in one-half of the volume, starting from the equilibrium configuration.
+
+\problem[Gas of Atoms with Internal Degree of Freedom]{Gas of atoms with internal degree of freedom}
+Consider an ideal monatomic gas, but one for which the atom has two internal energy states, one an energy $\Delta$ above the other. There are $N$ atoms in volume $V$ at temperature $\tau$. Find the (a) chemical potential; (b) free energy; (c) entropy; (d) pressure; (e) heat capacity at constant pressure.
+
+\problem[Isentropic Relations of Ideal Gas]{Isentropic relations of ideal gas}
+(a) Show that the differential changes for an ideal gas in an isentropic process satisfy
+\[
+\frac{dp}p+\gamma\frac{dV}V=0;\qquad\frac{d\tau}\tau+(\gamma-1)\frac{dV}V=0;\qquad\frac{dp}p+\frac{\gamma}{1-\gamma}\frac{d\tau}\tau=0.
+\tag{80}\]
+where $\gamma=C_p/C_V$; these relations apply even if the molecules have internal degrees of freedom. (b) The isentropic and isothermal bulk moduli are defined as
+\[
+B_\sigma=-V(\partial p/\partial V)_\sigma;\qquad B_\tau=-V(\partial p/\partial V)_\tau.
+\tag{81}\]
+Show that for an ideal gas $B_\sigma=\gamma p$; $B_\tau=p$. The velocity of sound in a gas is given by $c=(B_\sigma/\rho)^{1/2}$; there is very little heat transfer in a sound wave. For an ideal gas of molecules of mass $M$ we have $p=\rho\tau/M$, so that $c=(\gamma\tau/M)^{1/2}$. Here $\rho$ is the mass density.
+
+\problem[Convective Isentropic Equilibrium of the Atmosphere]{Convective isentropic equilibrium of the atmosphere}
+The lower 10--15\,km of the atmosphere---the troposphere---is often in a convective steady state at constant entropy, not constant temperature. In such equilibrium $pV^\gamma$ is independent of altitude, where $\gamma=C_p/C_V$. Use the condition of mechanical equilibrium in a uniform gravitational field to: (a) Show that $dT/dz=\text{constant}$, where $z$ is the altitude. This quantity, important in meteorology, is called the dry adiabatic lapse rate. (Do not use the barometric pressure relation that was derived in Chapter~5 for an isothermal atmosphere.) (b) Estimate $dT/dz$, in $^\circ$C per km. Take $\gamma=7/5$. (c) Show that $p\propto\rho^\gamma$, where $\rho$ is the mass density.
+% Source PDF 198
+\origpage{180}%
+If the actual temperature gradient is greater than the isentropic gradient, the atmosphere may be unstable with respect to convection.
+
+\problem[Ideal Gas in Two Dimensions]{Ideal gas in two dimensions}
+(a) Find the chemical potential of an ideal monatomic gas in two dimensions, with $N$ atoms confined to a square of area $A=L^2$. The spin is zero. (b) Find an expression for the energy $U$ of the gas. (c) Find an expression for the entropy $\sigma$. The temperature is $\tau$.
+
+\problem[Gibbs Sum for Ideal Gas]{Gibbs sum for ideal gas}
+(a) With the help of $Z_N=(\nQ V)^N/N!$ from Chapter~3, show that the Gibbs sum for an ideal gas of identical atoms is $\gsum=\exp(\lambda\nQ V)$. (b) Show that the probability there are $N$ atoms in the gas in volume $V$ in diffusive contact with a reservoir is
+\[
+P(N)=\av N^N\exp(-\av N)/N!,
+\tag{82}\]
+which is just the Poisson distribution function (Appendix~C). Here $\av N$ is the thermal average number of atoms in the volume, which we have evaluated previously as $\av N=\lambda V\nQ$. (c) Confirm that $P(N)$ above satisfies
+\[
+\sum_NP(N)=1\qquad\text{and}\qquad\sum_NNP(N)=\av N.
+\]
+
+\problem[Ideal Gas Calculations]{Ideal gas calculations}
+Consider one mole of an ideal monatomic gas at 300\,K and 1\,atm. First, let the gas expand isothermally and reversibly to twice the initial volume; second, let this be followed by an isentropic expansion from twice to four times the initial volume. (a) How much heat (in joules) is added to the gas in each of these two processes? (b) What is the temperature at the end of the second process? Suppose the first process is replaced by an irreversible expansion into a vacuum, to a total volume twice the initial volume. (c) What is the increase of entropy in the irreversible expansion, in joules per kelvin?
+
+\problem[Diesel Engine Compression]{Diesel engine compression}
+A diesel engine is an internal combustion engine in which fuel is sprayed into the cylinders after the air charge has been so highly compressed that it has attained a temperature sufficient to ignite the fuel. Assume that the air in the cylinders is compressed isentropically from an initial temperature of $27\degC$ (300\,K). If the compression ratio is 15, what is the maximum temperature in $^\circ$C to which the air is heated by the compression? Take $\gamma=1.4$.

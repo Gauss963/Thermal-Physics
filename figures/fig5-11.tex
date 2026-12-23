@@ -1,0 +1,12 @@
+\begin{tikzpicture}
+\begin{axis}[book,width=7.4cm,height=8.6cm,xmin=0,xmax=8,ymin=0,ymax=1,xtick={0,2,4,6,8},ytick={0,.5,1},yticklabels={0,0.5,1.0},grid=major,
+  xlabel={Concentration of $\mathrm{O_2}$, relative scale},ylabel={$f=\dfrac{[\mathrm{MbO_2}]}{[\mathrm{Mb}]+[\mathrm{MbO_2}]}$}]
+\addplot[curve,domain=0:2,samples=80] {x/(0.3+x)}; \node[fill=white,inner sep=1pt,font=\footnotesize] at (axis cs:2.5,0.9) {$10\degC$};
+\addplot[curve,domain=0:5.1,samples=80] {x/(0.55+x)}; \node[fill=white,inner sep=1pt,font=\footnotesize] at (axis cs:5.7,0.905) {$20\degC$};
+\addplot[curve,domain=0:6.1,samples=80] {x/(1.4+x)}; \node[fill=white,inner sep=1pt,font=\footnotesize] at (axis cs:6.65,0.82) {$30\degC$};
+\addplot[curve,domain=0:7,samples=80] {x/(2.15+x)}; \node[fill=white,inner sep=1pt,font=\footnotesize] at (axis cs:7.4,0.735) {$35\degC$};
+\addplot[curve,domain=0:3.05,samples=80] {x/(3.06+x)}; \node[fill=white,inner sep=1pt,font=\footnotesize] at (axis cs:3.65,0.46) {$40\degC$};
+\addplot[only marks,mark=*,ForceRed,mark size=1.4pt] coordinates {(0.121,0.251)(0.242,0.233)(0.364,0.343)(0.455,0.406)(0.576,0.484)(0.97,0.534)(1,0.609)(1.36,0.69)(1.52,0.716)(2.91,0.827)(3.03,0.857)(4.55,0.887)(4.94,0.901)(0.424,0.2)(0.939,0.307)(2,0.472)(2.97,0.582)(4.52,0.678)(7.03,0.776)};
+\addplot[only marks,mark=o,ForceRed,mark size=1.5pt] coordinates {(0.394,0.564)(0.424,0.531)(0.788,0.666)(1,0.77)(1.55,0.887)(1.94,0.887)(0.455,0.257)(0.879,0.4)(1.39,0.504)(2,0.591)(2.52,0.648)(4.55,0.779)(6.03,0.806)(0.97,0.248)(3,0.496)};
+\end{axis}
+\end{tikzpicture}

@@ -1,0 +1,916 @@
+% Source PDF 199
+\chapter{Fermi and Bose Gases}
+\origpage{181}%
+\chaptertoc
+
+% Source PDF 200
+\origpage{182}%
+\chapterstart
+It is a fundamental result of quantum theory that all particles, including atoms and molecules, are either fermions or bosons. They behave alike in the classical regime in which the concentration is small in comparison with the quantum concentration,
+\[
+n\ll\nQ\equiv(M\tau/2\pi\hbar^2)^{3/2}.
+\tag{1}\]
+Whenever $n\ge\nQ$ the gas is said to be in the quantum regime and is called a \textbf{quantum gas}. The difference in physical properties between a quantum gas of fermions and one of bosons is dramatic, and both are unlike a gas in the classical regime. A Fermi gas or liquid has a high kinetic energy, low heat capacity, low magnetic susceptibility, low interparticle collision rate, and exerts a high pressure on the container, even at absolute zero. A Bose gas or liquid has a high concentration of particles in the ground orbital, and these particles---called the Bose condensate---may act as a superfluid, with practically zero viscosity.
+
+For many systems the concentration $n$ is fixed, and the temperature is the important variable. The quantum regime obtains when the temperature is below
+\[
+\tau_0\equiv(2\pi\hbar^2/M)n^{2/3},
+\tag{2}\]
+defined by the condition $n=\nQ$. A gas in the quantum regime with $\tau\ll\tau_0$ is often said to be a \textbf{degenerate gas}.\fn{Here we have the second distinct usage of the word ``degenerate'' in statistical physics. The first usage was introduced in Chapter~1, where we called an energy level degenerate if more than one state has the same energy.}
+
+It was realized by Nernst that the entropy of a classical gas diverges as $\log\tau$ as $\tau\to0$. Quantum theory removes the difficulty: both fermion and boson gases approach a unique ground state as $\tau\to0$, so that the entropy goes to zero. We say that the entropy is squeezed out on cooling a quantum gas (see Problems 3 and 8).
+
+In the classical regime (Chapter~6) the thermal average number of particles in an orbital of energy $\eps$ is given by
+\[
+f(\eps)\simeq\exp[(\mu-\eps)/\tau].
+\tag{3}\]
+% Source PDF 201
+\origpage{183}%
+With the result for $\mu$ appropriate to this regime,
+\[
+f(\eps)\simeq(n/\nQ)\exp(-\eps/\tau),
+\tag{4}\]
+with the usual choice of the origin of $\eps$ at zero for the energy of the lowest orbital. The form (4) assures us that the average occupancy of any orbital is always $\le n/\nQ$, which is $\ll1$, consistent with our original picture of the classical regime.
+
+A fermion is any particle---elementary or composite---with a half-integral spin. A fermion is limited by the Pauli exclusion principle to an orbital occupancy of 0 or 1, with an average occupancy anywhere between these limits. At low temperatures it is clear that many low-lying orbitals will have one fermion in each orbital. At absolute zero all orbitals with $0<\eps<\eps_F$ will be occupied with $f=1$. Here $\eps_F$ is the energy below which there are just enough orbitals to hold the number of particles assigned to the system. This energy is called the \textbf{Fermi energy}. Above $\eps_F$ all orbitals will have $f=0$ at $\tau=0$. As $\tau$ increases the distribution function will develop a high energy tail, as in Figure~7.3.
+
+Bosons have integral or zero spin. They may be elementary or composite; if composite, they must be made up of an even number of elementary particles if these have spin $\half$, for there is no way to arrive at an integer from an odd number of half-integers. The Pauli principle does not apply to bosons, so there is no limit on the occupancy of any orbital. At absolute zero the ground orbital---the orbital of lowest energy---is occupied by all the particles in the system. As the temperature is increased the lowest single orbital loses its population only slowly, and each excited orbital---any orbital of higher energy---will contain a relatively small number of particles. We shall discuss this point carefully. Above $\tau=\tau_0$ the ground orbital loses its special feature, and its occupancy becomes much like that of any low-lying excited orbital.
+
+\section{Fermi Gas}
+
+A Fermi gas is called degenerate when the temperature is low in comparison with the Fermi energy. When the inequality $\tau\ll\eps_F$ is satisfied the orbitals of energy lower than the Fermi energy $\eps_F$ will be almost entirely occupied, and the orbitals of higher energy will be almost entirely vacant. An orbital is occupied fully when it contains one fermion. A Fermi gas is said to be nondegenerate when the temperature is high compared with the Fermi energy, as in the classical regime treated in Chapter~6.
+
+The important applications of the theory of degenerate Fermi gases include conduction electrons in metals; the white dwarf stars; liquid \He3; and nuclear matter. The most striking property of a fermion gas is the high kinetic energy
+% Source PDF 202
+\origpage{184}%
+of the ground state of the system at absolute zero. Suppose that it is necessary to accommodate $N$ noninteracting electrons in a length $L$ in one dimension. What orbitals will be occupied in the ground state of the $N$ electron system? In a one-dimensional crystal the quantum number of a free electron orbital of form $\sin(n\pi x/L)$ is a positive integer $n$, supplemented by the spin quantum number $m_s=\pm\half$ for spin up or spin down.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig7-01}
+  \caption{(a) The energies of the orbitals $n=1,2,\ldots,10$ for an electron confined to a line of length $L$. Each level corresponds to two orbitals, one for spin up and one for spin down. (b) The ground state of a system of 16 electrons. Orbitals above the shaded region are vacant in the ground state.}\label{fig:7.1}
+\end{figure}
+
+If the system has 8 electrons, then in the ground state the orbitals with $n=1,2,3,4$ and with $m_s=\pm\half$ are filled, and the orbitals of higher $n$ are empty. Any other arrangement gives a higher energy. To construct the ground state we fill the orbitals starting from $n=1$ at the bottom, and we continue filling higher orbitals with electrons until all $N$ electrons are accommodated. The orbitals that are filled in the ground state of a system of 16 electrons are shown in Figure~7.1.
+
+% Source PDF 203
+\origpage{185}%
+\subsection{Ground State of Fermi Gas in Three Dimensions}
+
+Let the system be a cube of side $L$ and volume $V=L^3$. The orbitals have the form of (3.58) and their energy is given by (3.59). The Fermi energy $\eps_F$ is the energy of the highest filled orbital at absolute zero; it is determined by the requirement that the system in the ground state hold $N$ electrons, with each orbital filled with one electron up to the energy
+\[
+\eps_F=\frac{\hbar^2}{2m}\left(\frac{\pi n_F}{L}\right)^2.
+\tag{5}\]
+Here $n_F$ is the radius of a sphere (in the space of the integers $n_x$, $n_y$, $n_z$) that separates filled and empty orbitals. For the system to hold $N$ electrons the orbitals must be filled up to $n_F$ determined by
+\[
+N=2\times\tfrac18\times\frac{4\pi}{3}n_F{}^3=\frac{\pi}{3}n_F{}^3;\qquad n_F=(3N/\pi)^{1/3}.
+\tag{6}\]
+The factor 2 arises because an electron has two possible spin orientations. The factor $\tfrac18$ arises because only triplets $n_x$, $n_y$, $n_z$ in the positive octant of the sphere in $n$ space are to be counted. The volume of the sphere is $4\pi n_F{}^3/3$. We may then write (5) as
+\[
+\eps_F=\frac{\hbar^2}{2m}\left(\frac{3\pi^2N}{V}\right)^{2/3}=\frac{\hbar^2}{2m}(3\pi^2n)^{2/3}\equiv\tau_F.
+\tag{7}\]
+This relates the Fermi energy to the electron concentration $N/V\equiv n$. The so-called ``Fermi temperature'' $\tau_F$ is defined as $\tau_F\equiv\eps_F$.
+
+The total energy of the system in the ground state is
+\[
+U_0=2\sum_{n\le n_F}\eps_{\vect n}=2\times\tfrac18\times4\pi\int_0^{n_F}dn\,n^2\eps_{\vect n}=\frac{\pi^3}{2m}\left(\frac{\hbar}{L}\right)^2\int_0^{n_F}dn\,n^4,
+\tag{8}\]
+with $\eps_{\vect n}=(\hbar^2/2m)(\pi n/L)^2$. In (8) and (9), $n$ is an integer and is not $N/V$. Consistent with (6), we have let
+\[
+2\sum_{\vect n}(\cdots)\to2(\tfrac18)(4\pi)\int dn\,n^2(\cdots)
+\tag{9}\]
+in the conversion of the sum into an integral. Integration of (8) gives the total ground state kinetic energy:
+\[
+U_0=\frac{\pi^3}{10m}\left(\frac{\hbar}{L}\right)^2n_F{}^5=\frac{3\hbar^2}{10m}\left(\frac{\pi n_F}{L}\right)^2N=\tfrac35N\eps_F,
+\tag{10}\]
+% Source PDF 204
+\origpage{186}%
+using (5) and (6). The average kinetic energy per particle is $U_0/N$ and is $\tfrac35$ of the Fermi energy $\eps_F$. At constant $N$ the energy increases as the volume decreases (Figure~7.2), so that the Fermi energy gives a repulsive contribution to the binding of any material; in most metals and in white dwarf and neutron stars it is the most important repulsive interaction. That is, the Fermi energy tends to increase the volume. It is balanced in metals by the Coulomb attraction between electrons and ions and in the stars by gravitational attraction.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig7-02}
+  \caption{Total ground state energy $U_0$ of one mole of electrons, versus volume.}\label{fig:7.2}
+\end{figure}
+
+\subsection{Density of States}
+
+Thermal averages for independent particle problems have the form
+\[
+\av X=\sum_{\vect n}f(\eps_{\vect n},\tau,\mu)X_{\vect n},
+\tag{11}\]
+where $\vect n$ denotes the quantum orbital; $X_{\vect n}$ is the value of the quantity $X$ in the orbital $\vect n$; and $f(\eps_{\vect n},\tau,\mu)$ is the thermal average occupancy, called the distribution function, of the orbital $\vect n$. We often express $\av X$ as an integral over the orbital energy $\eps$. Then (11) becomes
+\[
+\av X=\int d\eps\,\dos(\eps)f(\eps,\tau,\mu)X(\eps),
+\tag{12}\]
+% Source PDF 205
+\origpage{187}%
+where the sum over orbitals has been transformed to an integral by the substitution
+\[
+\sum_{\vect n}(\cdots)\to\int d\eps\,\dos(\eps)(\cdots).
+\tag{13}\]
+Here $\dos(\eps)d\eps$ is the number of orbitals of energy between $\eps$ and $\eps+d\eps$. The quantity $\dos(\eps)$ is nearly always called the \textbf{density of states}, although it is more accurate to call it the density of orbitals because it refers to the solutions of a one particle problem and not to the states of the $N$ particle system.
+
+Consider an example of the calculation of $\dos(\eps)$. We see from (7) that the number $N$ of free electron orbitals of energy less than or equal to some $\eps$ is
+\[
+N(\eps)=(V/3\pi^2)(2m/\hbar^2)^{3/2}\eps^{3/2},
+\tag{14}\]
+for volume $V$. Take the logarithm of both sides:
+\[
+\log N=\tfrac32\log\eps+\text{constant},
+\tag{15}\]
+and take differentials of $\log N$ and $\log\eps$:
+\[
+\frac{dN}{N}=\frac32\frac{d\eps}{\eps}.
+\tag{16}\]
+The quantity $dN=(3N/2\eps)d\eps$ is the number of orbitals of energy between $\eps$ and $\eps+d\eps$, so that
+\[
+\dos(\eps)\equiv dN/d\eps=3N(\eps)/2\eps
+\tag{17}\]
+is the density of orbitals. The two spin orientations of an electron have been counted throughout this derivation because they were counted in (6). We can write $\dos(\eps)$ as a function of $\eps$ alone because
+\[
+N(\eps)/\eps=(V/3\pi^2)(2m/\hbar^2)^{3/2}\eps^{1/2},
+\tag{18}\]
+from (14). Then (17) becomes
+\[
+\boxed{\dos(\eps)=\frac{V}{2\pi^2}\left(\frac{2m}{\hbar^2}\right)^{3/2}\eps^{1/2}.}
+\tag{19}\]
+
+% Source PDF 206
+\origpage{188}%
+When multiplied by the distribution function (Figure~6.3), the density of orbitals $\dos(\eps)$ becomes $\dos(\eps)f(\eps)$, the density of occupied orbitals (Figure~7.3). The total number of electrons in a system may now be written as
+\[
+N=\int_0^\infty d\eps\,\dos(\eps)f(\eps,\tau,\mu),
+\tag{20}\]
+where $f(\eps)$ is the Fermi-Dirac distribution function described in Chapter~6. In problems where we know the total number of particles, we determine $\mu$ by requiring that the total number of particles calculated from (20) be equal to the correct value. The total kinetic energy of the electrons is
+\[
+U=\int_0^\infty d\eps\,\eps\dos(\eps)f(\eps,\tau,\mu).
+\tag{21}\]
+If the system is in the ground state, all orbitals are filled up to the energy $\eps_F$, above which they are vacant. The number of electrons is equal to
+\[
+N=\int_0^{\eps_F}d\eps\,\dos(\eps),
+\tag{22}\]
+and the energy is
+\[
+U_0=\int_0^{\eps_F}d\eps\,\eps\dos(\eps).
+\tag{23}\]
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig7-03}
+  \caption{Density of orbitals as a function of energy, for a free electron gas in three dimensions. The dashed curve represents the density $f(\eps)\dos(\eps)$ of occupied orbitals at a finite temperature, but such that $\tau$ is small in comparison with $\eps_F$. The shaded area represents the occupied orbitals at absolute zero.}\label{fig:7.3}
+\end{figure}
+
+% Source PDF 207
+\origpage{189}%
+\subsection{Heat Capacity of Electron Gas}
+
+We derive a quantitative expression for the heat capacity of a degenerate Fermi gas of electrons in three dimensions. The calculation is perhaps the most impressive accomplishment of the theory of the degenerate Fermi gas. For an ideal monatomic gas the heat capacity is $\tfrac32N$, but for electrons in a metal very much lower values are found. The calculation that follows gives excellent agreement with the experimental results. The increase in the total energy of a system of $N$ electrons when heated from 0 to $\tau$ is denoted by $\Delta U\equiv U(\tau)-U(0)$, whence
+\[
+\Delta U=\int_0^\infty d\eps\,\eps\dos(\eps)f(\eps)-\int_0^{\eps_F}d\eps\,\eps\dos(\eps).
+\tag{24}\]
+Here $f(\eps)$ is the Fermi-Dirac function, and $\dos(\eps)$ is the number of orbitals per unit energy range. We multiply the identity
+\[
+N=\int_0^\infty d\eps\,f(\eps)\dos(\eps)=\int_0^{\eps_F}d\eps\,\dos(\eps)
+\tag{25}\]
+by $\eps_F$ to obtain
+\[
+\left(\int_0^{\eps_F}+\int_{\eps_F}^\infty\right)d\eps\,\eps_Ff(\eps)\dos(\eps)=\int_0^{\eps_F}d\eps\,\eps_F\dos(\eps).
+\tag{26}\]
+We use (26) to rewrite (24) as
+\[
+\Delta U=\int_{\eps_F}^\infty d\eps(\eps-\eps_F)f(\eps)\dos(\eps)+\int_0^{\eps_F}d\eps(\eps_F-\eps)[1-f(\eps)]\dos(\eps).
+\tag{27}\]
+The first integral on the right-hand side of (27) gives the energy needed to take electrons from $\eps_F$ to the orbitals of energy $\eps>\eps_F$, and the second integral gives the energy needed to bring the electrons to $\eps_F$ from orbitals below $\eps_F$. Both contributions to the energy are positive. The product $f(\eps)\dos(\eps)d\eps$ in the first integral is the number of electrons elevated to orbitals in the energy range $d\eps$ at an energy $\eps$. The factor $[1-f(\eps)]$ in the second integral is the probability that an electron has been removed from an orbital $\eps$. The function $\Delta U$ is plotted in Figure~7.4. In Figure~7.5 we plot the Fermi-Dirac distribution function versus $\eps$, for six values of the temperature. The electron concentration of the Fermi gas was taken such that $\eps_F/\kB=50\,000\unit{K}$, characteristic of the conduction electrons in a metal.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig7-04}
+  \caption{Temperature dependence of the energy of a noninteracting fermion gas in three dimensions. The energy is plotted in normalized form as $\Delta U/N\eps_F$, where $N$ is the number of electrons. The temperature is plotted as $\tau/\eps_F$.}\label{fig:7.4}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig7-05}
+  \caption{Fermi-Dirac distribution function at various temperatures, for $T_F\equiv\eps_F/\kB=50\,000\unit{K}$. The results apply to a gas in three dimensions. The total number of particles is constant, independent of temperature. The chemical potential at each temperature was calculated with the help of Eq.~(20) and may be read off the graph as the energy at which $f=\half$. Courtesy of B.~Feldman.}\label{fig:7.5}
+\end{figure}
+
+The heat capacity of the electron gas is found on differentiating $\Delta U$ with respect to $\tau$. The only temperature-dependent term in (27) is $f(\eps)$, whence we
+% Source PDF 208
+\origpage{190}%
+% Source PDF 209
+\origpage{191}%
+can group terms to obtain
+\[
+C_{\mathrm{el}}=\frac{dU}{d\tau}=\int_0^\infty d\eps(\eps-\eps_F)\frac{df}{d\tau}\dos(\eps).
+\tag{28}\]
+At the temperatures of interest in metals $\tau/\eps_F<0.01$, and we see from Figure~7.5 that the derivative $df/d\tau$ is large only at energies near $\eps_F$. It is a good approximation to evaluate the density of orbitals $\dos(\eps)$ at $\eps_F$ and take it outside of the integral:
+\[
+C_{\mathrm{el}}\cong\dos(\eps_F)\int_0^\infty d\eps(\eps-\eps_F)\frac{df}{d\tau}.
+\tag{29}\]
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig7-06}
+  \caption{Plot of the chemical potential $\mu$ versus temperature $\tau$ for a gas of noninteracting fermions in three dimensions. For convenience in plotting, the units of $\mu$ and $\tau$ are $0.763\eps_F$.}\label{fig:7.6}
+\end{figure}
+
+Examination of the graphs in Figures~7.6 and~7.7 of the variation of $\mu$ with $\tau$ suggests that when $\tau\ll\eps_F$ we ignore the temperature dependence of the chemical potential $\mu$ in the Fermi-Dirac distribution function and replace $\mu$ by the constant $\eps_F$. We have then:
+\[
+\frac{df}{d\tau}=\frac{\eps-\eps_F}{\tau^2}\cdot\frac{\exp[(\eps-\eps_F)/\tau]}{\{\exp[(\eps-\eps_F)/\tau]+1\}^2}.
+\tag{30}\]
+% Source PDF 210
+\origpage{192}%
+We set
+\[
+x\equiv(\eps-\eps_F)/\tau,
+\tag{31}\]
+and it follows from (29) and (30) that
+\[
+C_{\mathrm{el}}=\tau\dos(\eps_F)\int_{-\eps_F/\tau}^\infty dx\,x^2\frac{e^x}{(e^x+1)^2}.
+\tag{32}\]
+We may safely replace the lower limit by $-\infty$ because the factor $e^x$ in the integrand is already negligible at $x=-\eps_F/\tau$ if we are concerned with low temperatures such that $\eps_F/\tau\sim100$ or more. The integral\fn{The integral is not elementary, but may be evaluated from the more familiar result
+\[
+\int_0^\infty dx\frac{x}{e^{ax}+1}=\frac{\pi^2}{12a^2}
+\]
+on differentiation of both sides with respect to the parameter $a$.} becomes
+\[
+\boxed{\int_{-\infty}^\infty dx\,x^2\frac{e^x}{(e^x+1)^2}=\frac{\pi^2}{3},}
+\tag{33}\]
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig7-07}
+  \caption{Variation with temperature of the chemical potential $\mu$, for free electron Fermi gases in one and three dimensions. In common metals $\tau/\eps_F\approx0.01$ at room temperature, so that $\mu$ is closely equal to $\eps_F$. These curves were calculated from series expansions of the integral for the number of particles in the system.}\label{fig:7.7}
+\end{figure}
+
+% Source PDF 211
+\origpage{193}%
+\noindent whence we have for the heat capacity of an electron gas, when $\tau\ll\tau_F$,
+\[
+\boxed{C_{\mathrm{el}}=\tfrac13\pi^2\dos(\eps_F)\tau.}
+\tag{34}\]
+In conventional units,
+\[
+C_{\mathrm{el}}=\tfrac13\pi^2\dos(\eps_F)\kB{}^2T.
+\tag{35}\]
+We found that the density of orbitals at the Fermi energy is
+\[
+\dos(\eps_F)=3N/2\eps_F=3N/2\tau_F
+\tag{36}\]
+for a free electron gas, with $\tau_F\equiv\eps_F$. Do not be deceived by the notation $\tau_F$: it is \emph{not} the temperature of the Fermi gas, but only a convenient reference point. For $\tau\ll\tau_F$ the gas is degenerate; for $\tau\gg\tau_F$ the gas is in the classical regime. Thus (34) becomes
+\[
+\boxed{C_{\mathrm{el}}=\half\pi^2N\tau/\tau_F.}
+\tag{37}\]
+In conventional units there is an extra factor $\kB$, so that
+\[
+C_{\mathrm{el}}=\half\pi^2N\kB T/T_F,
+\tag{38}\]
+where $\kB T_F\equiv\eps_F$. Again, $T_F$ is not an actual temperature, but only a reference point.
+
+We can give a physical explanation of the form of the result (37). When the specimen is heated from absolute zero, chiefly those electrons in states within an energy range $\tau$ of the Fermi level are excited thermally, because the FD distribution function is affected over a region of the order of $\tau$ in width, illustrated by Figures~7.3 and~7.5. Thus the number of excited electrons is of the order of $N\tau/\eps_F$, and each of these has its energy increased approximately by $\tau$. The total electronic thermal energy is therefore of the order of $U_{\mathrm{el}}\approx N\tau^2/\eps_F$. Thus the electronic contribution to the heat capacity is given by
+\[
+C_{\mathrm{el}}=dU_{\mathrm{el}}/d\tau\approx N\tau/\eps_F\approx N\tau/\tau_F,
+\tag{39}\]
+which is directly proportional to $\tau$, in agreement with the exact result (34) and with the experimental results.
+
+% Source PDF 212
+\origpage{194}%
+\subsection{Fermi Gas in Metals}
+
+The alkali metals and copper, silver, and gold have one valence electron per atom, and the valence electron becomes the conduction electron in the metal. Thus the concentration of conduction electrons is equal to the concentration of atoms, which may be evaluated either from the density and the atomic weight or from the crystal lattice dimensions.
+
+\begin{table}[htbp]
+  \caption{Calculated Fermi energy parameters for free electrons}\label{tab:7.1}
+  \centering\small
+  \begin{tabular}{l@{\hspace{2em}}l@{\hspace{2em}}l@{\hspace{2em}}c@{\hspace{2em}}l}
+  \toprule
+  & \multicolumn{1}{@{}c@{\hspace{2em}}}{\begin{tabular}[b]{@{}c@{}}Conduction\\ electron\\ concentration\\ $N/V$, in $\mathrm{cm^{-3}}$\end{tabular}}
+  & \multicolumn{1}{@{}c@{\hspace{2em}}}{\begin{tabular}[b]{@{}c@{}}Velocity\\ $v_F$, in $\mathrm{cm\,s^{-1}}$\end{tabular}}
+  & \begin{tabular}[b]{@{}c@{}}Fermi\\ energy\\ $\eps_F$, in eV\end{tabular}
+  & \multicolumn{1}{@{}c@{}}{\begin{tabular}[b]{@{}c@{}}Fermi\\ temperature\\ $T_F=\eps_F/\kB$,\\ in K\end{tabular}}\\
+  \midrule
+  Li & $4.6\times10^{22}$ & $1.3\times10^8$ & 4.7 & $5.5\times10^4$\\
+  Na & 2.5 & 1.1 & 3.1 & 3.7\\
+  K & 1.34 & 0.85 & 2.1 & 2.4\\
+  Rb & 1.08 & 0.79 & 1.8 & 2.1\\
+  Cs & 0.86 & 0.73 & 1.5 & 1.8\\[.6ex]
+  Cu & 8.50 & 1.56 & 7.0 & 8.2\\
+  Ag & 5.76 & 1.38 & 5.5 & 6.4\\
+  Au & 5.90 & 1.39 & 5.5 & 6.4\\
+  \bottomrule
+  \end{tabular}
+\end{table}
+
+If the conduction electrons act as a free fermion gas, the value of the Fermi energy $\eps_F$ may be calculated from (7):
+\[
+\eps_F=(\hbar^2/2m)(3\pi^2n)^{2/3}.
+\tag{40}\]
+Values of $n$ and of $\eps_F$ are given in Table~7.1 and in Figure~7.8. The electron velocity $v_F$ at the Fermi surface is also given in the table; it is defined so that the kinetic energy is equal to $\eps_F$:
+\[
+\half mv_F{}^2=\eps_F,
+\tag{41}\]
+where $m$ is the mass of the electron. The values of the Fermi temperature $T_F\equiv\eps_F/\kB$ for ordinary metals are of the order of $5\times10^4\unit{K}$, so that the assumption $T\ll T_F$ used in the derivation of (35) is an excellent approximation at room temperature and below.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig7-08}
+  \caption{Fermi energy $\eps_F$ of a free electron gas as a function of the concentration. Calculated values are shown for several monovalent metals. The straight line is drawn for $\eps_F=5.835\times10^{-27}n^{2/3}$ ergs, with $n$ in $\mathrm{cm^{-3}}$.}\label{fig:7.8}
+\end{figure}
+
+The heat capacity of many metals at constant volume may be written as the sum of an electronic contribution and a lattice vibration contribution. At low temperatures the sum has the form
+\[
+C_V=\gamma\tau+A\tau^3,
+\tag{42}\]
+% Source PDF 213
+\origpage{195}%
+where $\gamma$ and $A$ are constants characteristic of the material. Here $\gamma\equiv\half\pi^2N/\tau_F$ from (37), and the lattice vibration term $A\tau^3$ was discussed in Chapter~4. The electronic term is linear in $\tau$ and is dominant at sufficiently low temperatures. It is helpful to display the experimental values of the heat capacity for a given material as a plot of $C_V/\tau$ versus $\tau^2$:
+\[
+C_V/\tau=\gamma+A\tau^2,
+\tag{43}\]
+for then the points should lie on a straight line. The intercept at $\tau=0$ gives the value of $\gamma$. Such a plot is shown for potassium in Figure~7.9. Observed values of $\gamma$ are given in Tables~7.2 and~7.3.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig7-09}
+  \caption{Experimental heat capacity values for potassium, plotted as $C/T$ versus $T^2$. After W.~H. Lien and N.~E. Phillips, Phys. Rev. \textbf{133}, A1370 (1964).}\label{fig:7.9}
+\end{figure}
+
+% Source PDF 214
+\origpage{196}%
+\begin{table}[htbp]
+  \caption{Experimental and free electron electronic heat capacities of monovalent metals}\label{tab:7.2}
+  \centering\small
+  \begin{tabular}{l@{\hspace{2em}}l@{\hspace{2em}}c@{\hspace{2em}}c}
+  \toprule
+  Metal & \multicolumn{1}{@{}c@{\hspace{2em}}}{\begin{tabular}[b]{@{}c@{}}$\gamma$ (exp),\\ $\mathrm{mJ\,mol^{-1}\,K^{-2}}$\end{tabular}} & \begin{tabular}[b]{@{}c@{}}$\gamma_0$ (free electron),\\ $\mathrm{mJ\,mol^{-1}\,K^{-2}}$\end{tabular} & $\gamma/\gamma_0$\\
+  \midrule
+  Li & \qquad 1.63 & 0.75 & 2.17\\
+  Na & \qquad 1.38 & 1.14 & 1.21\\
+  K & \qquad 2.08 & 1.69 & 1.23\\
+  Rb & \qquad 2.41 & 1.97 & 1.22\\
+  Cs & \qquad 3.20 & 2.36 & 1.35\\[.6ex]
+  Cu & \qquad 0.695 & 0.50 & 1.39\\
+  Ag & \qquad 0.646 & 0.65 & 1.00\\
+  Au & \qquad 0.729 & 0.65 & 1.13\\
+  \bottomrule
+  \end{tabular}
+
+  \medskip
+  {\footnotesize\textsc{note:} The values of $\gamma$ and $\gamma_0$ are in $\mathrm{mJ\,mol^{-1}\,K^{-2}}$.\\ \textsc{source:} Courtesy of N.~E. Phillips.\par}
+\end{table}
+
+\begin{table}[htbp]
+  \caption{Experimental values of electronic heat capacity constant $\gamma$ of metals}\label{tab:7.3}
+  \centering\input{figures/tab7-03}
+
+  \medskip
+  {\footnotesize\textsc{note:} The value of $\gamma$ is in $\mathrm{mJ\,mol^{-1}\,K^{-2}}$.\\ \textsc{source:} From compilations furnished by N.~E. Phillips and N. Pearlman.\par}
+\end{table}
+
+\subsection{White Dwarf Stars}
+
+White dwarf stars have masses comparable to that of the Sun. The mass and radius of the Sun are
+\[
+M_\odot=2.0\times10^{33}\unit{g};\qquad R_\odot=7.0\times10^{10}\unit{cm}.
+\tag{44}\]
+The radii of white dwarfs are very small, perhaps 0.01 that of the Sun. The density of the Sun, which is a normal star, is of the order of $1\unit{g\,cm^{-3}}$, like that of water on the Earth. The densities of white dwarfs are exceedingly high, of the
+% Source PDF 215
+\origpage{197}%
+order of $10^4$ to $10^7\unit{g\,cm^{-3}}$. Atoms under the densities prevalent in white dwarfs are entirely ionized into nuclei and free electrons, and the electron gas is a degenerate gas, as will be shown below.
+
+The companion of Sirius was the first white dwarf to be discovered. In 1844 Bessel observed that the path of the star Sirius oscillated slightly about a straight line, as if it had an invisible companion. The companion, Sirius B, was discovered near its predicted position by Clark in 1862. The mass of Sirius B was determined to be $2.0\times10^{33}\unit{g}$ by measurements on the orbits. The radius of Sirius B is estimated as $2\times10^9\unit{cm}$ by a comparison of the surface temperature and the radiant energy flux, using the properties of thermal radiant energy developed in Chapter~4.
+
+The mass and radius of Sirius B lead to the mean density
+\[
+\rho=\frac MV=\frac{2\times10^{33}\unit{g}}{\tfrac43\pi(2\times10^9\unit{cm})^3}\approx0.7\times10^5\unit{g\,cm^{-3}}.
+\tag{45}\]
+This extraordinarily high density was appraised by Eddington in 1926 in the following words: ``Apart from the incredibility of the result, there was no particular reason to view the calculation with suspicion.'' Other white dwarfs have higher densities: that named Van Maanen No.~2 has a mean density 100 times higher.
+
+Hydrogen atoms at a density of $10^6\unit{g\,cm^{-3}}$ have a volume per atom equal to
+\[
+V_A\approx\frac{1}{(10^6\unit{mol\,cm^{-3}})(6\times10^{23}\unit{atoms\,mol^{-1}})}\approx2\times10^{-30}\unit{cm^3}\text{ per atom}
+\]
+or $2\times10^{-6}\unit{\text{\AA}^3}$ per atom. The average nearest-neighbor separation is then of the order of 0.01\,\AA, as compared with the internuclear separation of 0.74\,\AA\ in a molecule of hydrogen. Under conditions of such high density the atomic electrons are no longer attached to individual nuclei. The electrons are ionized and form an electron gas. The matter in the white dwarfs is held together by gravitational attraction, which is the binding force in all stars.
+
+In the interior of white dwarf stars\fn{A good discussion of white dwarf stars is given by W.~K. Rose, \emph{Astrophysics}, Holt, Rinehart, and Winston, 1973.} the electron gas is degenerate; the temperature is much less than the Fermi energy $\eps_F$. The Fermi energy of an electron gas at a concentration of $1\times10^{30}\unit{electrons\,cm^{-3}}$ is given by
+\[
+\eps_F=(\hbar^2/2m)(3\pi^2n)^{2/3}\approx0.5\times10^{-6}\unit{erg}\approx3\times10^5\unit{eV},
+\tag{46}\]
+% Source PDF 216
+\origpage{198}%
+about $10^5$ higher than in a typical metal. The Fermi temperature $\eps_F/\kB$ of the electrons is $\approx3\times10^9\unit{K}$, as in Table~7.4. The actual temperature in the interior of a white dwarf is believed to be of the order of $10^7\unit{K}$. The electron gas in the interior of a white dwarf is highly degenerate because the thermal energy is much lower than the Fermi energy.
+
+\begin{table}[htbp]
+  \caption{Fermi energy of degenerate fermion gases (characteristic values)}\label{tab:7.4}
+  \centering\small
+  \begin{tabular}{l@{\hspace{2.5em}}l@{\hspace{2.5em}}c}
+  \toprule
+  Phase of matter & Particles & $T_F$, in K\\
+  \midrule
+  Liquid \He3 & atoms & 0.3\\
+  Metal & electrons & $5\times10^4$\\
+  White dwarf stars & electrons & $3\times10^9$\\
+  Nuclear matter & nucleons & $3\times10^{11}$\\
+  Neutron stars & neutrons & $3\times10^{12}$\\
+  \bottomrule
+  \end{tabular}
+\end{table}
+
+Are the electron energies in the relativistic regime? This question arises because our theory of the Fermi gas has used the nonrelativistic expression $p^2/2m$ for the kinetic energy of an electron of momentum $p$. The energy equivalence of the rest mass of an electron is
+\[
+\eps_0=mc^2\approx(1\times10^{-27}\unit{g})(3\times10^{10}\unit{cm\,s^{-1}})^2\approx1\times10^{-6}\unit{erg}.
+\tag{47}\]
+This energy is of the same order as the Fermi energy (46). Thus relativistic effects will be significant, but not dominant. At higher densities the Fermi gas is relativistic.
+
+\subsection{Nuclear Matter}
+
+We consider the state of matter within nuclei. The neutrons and protons of which nuclear matter is composed form a degenerate fermion gas, at least qualitatively. We estimate here the Fermi energy of the nucleon gas: The radius of a nucleus that contains $A$ nucleons is given by the empirical relation
+\[
+R\cong(1.3\times10^{-13}\unit{cm})\times A^{1/3}.
+\tag{48}\]
+According to this relation the average volume per particle is constant, for the volume goes as $R^3$, which is proportional to $A$. The concentration of nucleons in nuclear matter is
+\[
+n\cong\frac{A}{\tfrac43\pi(1.3\times10^{-13}\unit{cm})^3A}\cong0.11\times10^{39}\unit{cm^{-3}},
+\tag{49}\]
+% Source PDF 217
+\origpage{199}%
+about $10^8$ times higher than the concentration of nucleons in a white dwarf star. Neutrons and protons are not identical particles. The Fermi energy of the neutrons need not equal the Fermi energy of the protons. The concentration of one or the other, but not both, enters the familiar relation
+\[
+\eps_F=\frac{\hbar^2}{2M}(3\pi^2n)^{2/3}.
+\tag{50}\]
+
+For simplicity let us suppose that the number of protons is equal to the number of neutrons. Then
+\[
+n_{\mathrm{protons}}\approx n_{\mathrm{neutrons}}\approx0.05\times10^{39}\unit{cm^{-3}},
+\tag{51}\]
+as obtained from (49) on dividing by 2. The Fermi energy is
+\[
+\eps_F\cong(3.17\times10^{-30})n^{2/3}\approx0.43\times10^{-4}\unit{erg}\approx27\unit{Mev}.
+\tag{52}\]
+The average kinetic energy of a particle in a degenerate Fermi gas is $\tfrac35$ of the Fermi energy, so that in nuclear matter the average kinetic energy is $16\unit{Mev}$ per nucleon.
+
+\section{Boson Gas and Einstein Condensation}
+
+A very remarkable effect occurs in a gas of noninteracting bosons at a certain transition temperature, below which a substantial fraction of the total number of particles in the system will occupy the single orbital of lowest energy, called the ground orbital. Any other orbital, including the orbital of second lowest energy, at the same temperature will be occupied by a relatively negligible number of particles. The total occupancy of all orbitals will always be equal to the specified number of particles in the system. The ground-orbital effect is called the \textbf{Einstein condensation}.
+
+There would be nothing surprising to us in this result for the ground state occupancy if it were valid only below $10^{-14}\unit{K}$. This temperature is comparable with the energy spacing between the lowest and next lowest orbitals in a system of volume $1\unit{cm^3}$, as we show below. But the Einstein condensation temperature for a gas of fictitious noninteracting helium atoms at the observed density of liquid helium is very much higher, about $3\unit{K}$. Helium is the most familiar example of Einstein condensation in action.
+
+\subsection{Chemical Potential Near Absolute Zero}
+
+The key to the Einstein condensation is the behavior of the chemical potential of a boson system at low temperatures. The chemical potential is responsible
+% Source PDF 218
+\origpage{200}%
+for the apparent stabilization of a large population of particles in the ground orbital. We consider a system composed of a large number $N$ of noninteracting bosons. When the system is at absolute zero all particles occupy the lowest-energy orbital and the system is in the state of minimum energy. It is certainly not surprising that at $\tau=0$ all particles should be in the orbital of lowest energy. We can show that a substantial fraction remains in the ground orbital at low, although experimentally obtainable, temperatures.
+
+If we put the energy of the ground orbital at zero on our energy scale, then from the Bose-Einstein distribution function
+\[
+f(\eps,\tau)=\frac{1}{\exp[(\eps-\mu)/\tau]-1}
+\tag{53}\]
+we obtain the occupancy of the ground orbital at $\eps=0$ as
+\[
+f(0,\tau)=\frac{1}{\exp(-\mu/\tau)-1}.
+\tag{54}\]
+When $\tau\to0$ the occupancy of the ground orbital becomes equal to the total number of particles in the system, so that
+\[
+\lim_{\tau\to0}f(0,\tau)=N\approx\lim_{\tau\to0}\frac{1}{\exp(-\mu/\tau)-1}\approx\frac{1}{1-(\mu/\tau)-1}=-\frac{\tau}{\mu}.
+\]
+Here we have made use of the series expansion $\exp(-x)=1-x+\cdots$. We know that $x$, which is $\mu/\tau$, must be small in comparison with unity, for otherwise the total number of particles $N$ could not be large. From this result we find
+\[
+\boxed{N=-\tau/\mu;\qquad\mu=-\tau/N,}
+\tag{55}\]
+as $\tau\to0$. For $N=10^{22}$ at $T=1\unit{K}$, we have $\mu\cong-1.4\times10^{-38}\unit{erg}$. We note from (55) that
+\[
+\lambda\equiv\exp(\mu/\tau)\cong1-\frac1N,
+\tag{56}\]
+as $\tau\to0$. The chemical potential in a boson system must always be lower in energy than the ground state orbital, in order that the occupancy of every orbital be non-negative.
+
+% Source PDF 219
+\origpage{201}%
+\begin{example}[Spacing of Lowest and Second Lowest Orbitals of Free Atoms]{Spacing of lowest and second lowest orbitals of free atoms}
+The energy of an orbital of an atom free to move in a cube of volume $V=L^3$ is
+\[
+\eps=\frac{\hbar^2}{2M}\left(\frac\pi L\right)^2(n_x{}^2+n_y{}^2+n_z{}^2),
+\tag{57}\]
+where $n_x$, $n_y$, $n_z$ are positive integers. The energy $\eps(111)$ of the lowest orbital is
+\[
+\eps(111)=\frac{\hbar^2}{2M}\left(\frac\pi L\right)^2(1+1+1),
+\tag{58}\]
+and the energy $\eps(211)$ of one of the set of next lowest orbitals is
+\[
+\eps(211)=\frac{\hbar^2}{2M}\left(\frac\pi L\right)^2(4+1+1).
+\tag{59}\]
+The lowest excitation energy of the atom is
+\[
+\Delta\eps=\eps(211)-\eps(111)=3\times\frac{\hbar^2}{2M}\left(\frac\pi L\right)^2.
+\tag{60}\]
+If $M(\text{\He4})=6.6\times10^{-24}\unit{g}$ and $L=1\unit{cm}$,
+\[
+\Delta\eps=(3)(8.4\times10^{-32})(9.86)=2.48\times10^{-30}\unit{erg}.
+\tag{61}\]
+In temperature units, $\Delta\eps/\kB=1.80\times10^{-14}\unit{K}$.
+
+This splitting is extremely small, and it is difficult to conceive that it can play an important part in a physical problem even at the lowest reasonably accessible temperatures such as $1\unit{mK}$, which is $10^{-3}\unit{K}$. However, at the $1\unit{mK}$ temperature (55) gives $\mu\simeq-1.4\times10^{-41}\unit{erg}$ for $N=10^{22}$ atoms, referred to the orbital (58) as the zero of energy. Thus $\mu$ is much closer to the ground orbital than is the next lowest orbital (59), and $\exp\{[\eps(111)-\mu]/\tau\}$ is much closer to 1 than is $\exp\{[\eps(211)-\mu]/\tau\}$, so that $\eps(111)$ dominates the distribution function.
+
+The Boltzmann factor $\exp(-\Delta\eps/\tau)$ at $1\unit{mK}$ is
+\[
+\exp(-1.8\times10^{-11})\cong1-1.8\times10^{-11},
+\tag{62}\]
+which is essentially unity. By (4) we would expect that even if $n\approx\nQ$ the occupancy of the first excited orbital would only be of the order of 1. However, the Bose-Einstein distribution gives an entirely different value for the occupancy of the first excited orbital:
+\[
+f(\Delta\eps,\tau)=\frac{1}{\exp[(\Delta\eps-\mu)/\tau]-1}\cong\frac{1}{\exp(\Delta\eps/\tau)-1},
+\tag{63}\]
+% Source PDF 220
+\origpage{202}%
+because $\Delta\eps\gg\mu$. Thus the occupation of the first excited orbital at $1\unit{mK}$ is
+\[
+f\cong\frac{1}{1.8\times10^{-11}}\cong5\times10^{10},
+\tag{64}\]
+so that the fraction of the $N$ particles that are in this orbital is $f/N\simeq5\times10^{10}/10^{22}\simeq5\times10^{-12}$, which is very small. We see that the occupancy of the first excited orbital at low temperatures is relatively very much lower than would be expected at first sight from the simple Boltzmann factor (62). The Bose-Einstein distribution is quite strange; it favors a situation in which the greatest part of the population is left in the ground orbital at sufficiently low temperatures. The particles in the ground orbital, as long as their number is $\gg1$, are called the \textbf{Bose-Einstein condensate}. The atoms in the condensate act quite differently from the atoms in excited states.
+
+How do we understand the existence of the condensate? Suppose the atoms were governed by the Planck distribution (Chapter~4), which makes no provision for holding constant the total number of particles; instead, the thermal average number of photons increases with temperature as $\tau^3$, as found in Problem~4.1. If the laws of nature restricted the total number of photons to a value $N$, we would say that the ground orbital of the photon gas contained the difference $N_0=N-N(\tau)$ between the number allotted and the number thermally excited. The $N_0$ nonexcited photons would be described as condensed into the ground orbital, but $N_0$ becomes essentially zero at a temperature $\tau_c$ such that all $N$ photons are excited. There is no actual constraint on the total number of photons; however, there is a constraint on the total number $N$ of material bosons, such as \He4 atoms, in a system. This constraint is the origin of the condensation into the ground orbital. The difference between the Planck distribution and the Bose-Einstein distribution is that the latter will conserve the total number of particles, independent of temperature, so that nonexcited atoms are really in the ground state condensate.
+\end{example}
+
+\subsection{Orbital Occupancy Versus Temperature}
+
+We saw in (19) that the number of free particle orbitals per unit energy range is
+\[
+\dos(\eps)=\frac{V}{4\pi^2}\left(\frac{2M}{\hbar^2}\right)^{3/2}\eps^{1/2},
+\tag{65}\]
+for a particle of spin zero. The total number of atoms of helium-4 in the ground and excited orbitals is given by the sum of the occupancies of all orbitals:
+\[
+N=\sum_nf_n=N_0(\tau)+N_e(\tau)=N_0(\tau)+\int_0^\infty d\eps\,\dos(\eps)f(\eps,\tau).
+\tag{66}\]
+We have separated the sum over $n$ into two parts. Here $N_0(\tau)$ has been written for $f(0,\tau)$, the number of atoms in the ground orbital at temperature $\tau$. The integral in (66) gives the number of atoms $N_e(\tau)$ in all excited orbitals, with
+% Source PDF 221
+\origpage{203}%
+$f(\eps,\tau)$ as the Bose-Einstein distribution function. The integral gives only the number of atoms in excited orbitals and excludes the atoms in the ground orbital, because the function $\dos(\eps)$ is zero at $\eps=0$. To count the atoms correctly we must count separately the occupancy $N_0$ of the orbital with $\eps=0$. Although only a single orbital is involved, the value of $N_0$ may be very large in a gas of bosons. We shall call $N_0$ the number of atoms in the \textbf{condensed phase} and $N_e$ the number of atoms in the \textbf{normal phase}. The whole secret of the result which follows is that at low temperatures the chemical potential $\mu$ is very much closer in energy to the ground state orbital than the first excited orbital is to the ground state orbital. This closeness of $\mu$ to the ground orbital loads most of the population of the system into the ground orbital (Figure~7.10).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig7-10}
+  \caption{Plot of the boson distribution function for two temperatures, with sufficient particles present to ensure $\lambda\simeq1$. The integral of the distribution times the density of states gives the number $N_e$ of particles in excited orbitals; the rest of the particles present are condensed into the ground state orbital. The value of $N_0$ is too large to be shown on the plot.}\label{fig:7.10}
+\end{figure}
+
+% Source PDF 222
+\origpage{204}%
+The Bose-Einstein distribution function when written for the orbital at $\eps=0$ is
+\[
+N_0(\tau)=\frac{1}{\lambda^{-1}-1},
+\tag{67}\]
+as in (54), where $\lambda$ will depend on the temperature $\tau$. The number of particles in all excited orbitals increases as $\tau^{3/2}$:
+\[
+N_e(\tau)=\frac{V}{4\pi^2}\left(\frac{2M}{\hbar^2}\right)^{3/2}\int_0^\infty d\eps\frac{\eps^{1/2}}{\lambda^{-1}\exp(\eps/\tau)-1}.
+\]
+or, with $x\equiv\eps/\tau$,
+\[
+N_e(\tau)=\frac{V}{4\pi^2}\left(\frac{2M}{\hbar^2}\right)^{3/2}\tau^{3/2}\int_0^\infty dx\frac{x^{1/2}}{\lambda^{-1}e^x-1}.
+\tag{68}\]
+Notice the factor $\tau^{3/2}$ which gives the temperature dependence of $N_e$.
+
+At sufficiently low temperatures the number of particles in the ground state will be a very large number. Equation (67) tells us that $\lambda$ must be very close to unity whenever $N_0$ is $\gg1$. Then $\lambda$ is very accurately constant, because a macroscopic value of $N_0$ forces $\lambda$ to be close to unity. The condition for the validity of the calculation is that $N_0\gg1$, and it is not required that $N_e\ll N$. When $\eps\approx\tau$ in the integrand, the value of the integrand is insensitive to small deviations of $\lambda$ from 1, so that we can set $\lambda=1$ in (68), although not in (67).
+
+The value of the integral\fn{To evaluate the integral we write
+\begin{align*}
+\int_0^\infty dx\frac{x^{1/2}}{e^x-1}&=\int_0^\infty dx\frac{x^{1/2}e^{-x}}{1-e^{-x}}=\sum_{s=1}^\infty\int_0^\infty dx\,x^{1/2}e^{-sx}\\
+&=\left(\sum_{s=1}^\infty s^{-3/2}\right)\int_0^\infty dy\,y^{1/2}e^{-y}.
+\end{align*}
+The infinite sum is easily evaluated numerically to be 2.612. The integral may be transformed with $y=u^2$ to give
+\[
+2\int_0^\infty du\,u^2\exp(-u^2)=\half\sqrt\pi.
+\]} in (68) is, when $\lambda=1$,
+\[
+\int_0^\infty dx\frac{x^{1/2}}{e^x-1}=1.306\pi^{1/2}.
+\tag{69}\]
+% Source PDF 223
+\origpage{205}%
+Thus the number of atoms in excited states is
+\[
+N_e=\frac{1.306V}{4}\left(\frac{2M\tau}{\pi\hbar^2}\right)^{3/2}=2.612\nQ V,
+\tag{70}\]
+where $\nQ\equiv(M\tau/2\pi\hbar^2)^{3/2}$ is again the quantum concentration. We divide $N_e$ by $N$ to obtain the fraction of atoms in excited orbitals:
+\[
+N_e/N\simeq2.612\nQ V/N=2.612\nQ/n.
+\tag{71}\]
+
+The value $\lambda\simeq1$ or $1-1/N$ which led to (71) is valid as long as a large number of atoms are in the ground state. All particles have to be in some orbital, either in an excited orbital or in the ground orbital. The number in excited orbitals is relatively insensitive to small changes in $\lambda$, but the rest of the particles have to be in the ground orbital. To assure this we must take $\lambda$ very close to 1 as long as $N_0$ is a large number. Even $10^3$ is a large number for the occupancy of an orbital. Yet within $\Delta\tau/\tau_E=10^{-6}$ of the transition, where $\tau_E$ is defined by (72) below, the occupancy of the ground orbital is $>10^{15}\unit{atoms\,cm^{-3}}$ at the concentration of liquid \He4. Thus our argument is highly accurate at $\Delta\tau/\tau_E=10^{-6}$.
+
+\subsection{Einstein Condensation Temperature}
+
+We define the \textbf{Einstein condensation temperature}\fn{A. Einstein, Akademie der Wissenschaften, Berlin, Sitzungsberichte \textbf{1924}, 261; \textbf{1925}, 3.} $\tau_E$ as the temperature for which the number of atoms in excited states is equal to the total number of atoms. That is, $N_e(\tau_E)=N$. Above $\tau_E$ the occupancy of the ground orbital is not a macroscopic number; below $\tau_E$ the occupancy is macroscopic. From (70) with $N$ for $N_e$ we find for the condensation temperature
+\[
+\boxed{\tau_E\equiv\frac{2\pi\hbar^2}{M}\left(\frac{N}{2.612V}\right)^{2/3}.}
+\tag{72}\]
+Now (71) may be written as
+\[
+N_e/N\simeq(\tau/\tau_E)^{3/2},
+\tag{73}\]
+where $N$ is the total number of atoms. The number of atoms in excited orbitals varies as $\tau^{3/2}$ at temperatures below $\tau_E$, as shown in Figure~7.11. The calculated value of $T_E$ for atoms of \He4 is $\approx3\unit{K}$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig7-11}
+  \caption{Condensed boson gas: temperature dependence of the proportion $N_0/N$ of atoms in the ground orbital and of the proportion $N_e/N$ of atoms in all excited orbitals. We have labeled the two components as normal and superfluid to agree with the customary description of liquid helium. The slopes of all three curves are intended to be zero at $\tau=0$.}\label{fig:7.11}
+\end{figure}
+
+% Source PDF 224
+\origpage{206}%
+The number of particles in the ground orbital is found from (73):
+\[
+N_0=N-N_e=N[1-(\tau/\tau_E)^{3/2}].
+\tag{74}\]
+We note that $N$ may be of the order of $10^{22}$. For $\tau$ even slightly less than $\tau_E$ a large number of particles will be in the ground orbital, as we see in Figure~7.11. We have said that the particles in the ground orbital below $\tau$ form the condensed phase or the superfluid phase.
+
+The condensation temperature in kelvin is given by the numerical relation
+\[
+T_E(\text{in K})=(115/V_M{}^{2/3}M),
+\tag{75}\]
+where $V_M$ is the molar volume in $\mathrm{cm^3\,mol^{-1}}$ and $M$ is the molecular weight. For liquid helium $V_M=27.6\unit{cm^3\,mol^{-1}}$ and $M=4$; thus $T_E=3.1\unit{K}$.
+
+% Source PDF 225
+\origpage{207}%
+\subsection{Liquid \He4}
+
+The calculated temperature of $3\unit{K}$ is suggestively close to the actual temperature of $2.17\unit{K}$ at which a transition to a new state of matter is observed to take place in liquid helium (Figure~7.12). We believe that in liquid \He4 below $2.17\unit{K}$ there is a condensation of a substantial fraction of the atoms of \He4 into the ground orbital of the system. This is different from the condensation in coordinate space that occurs in the condensation of a gas to a liquid. Evidently the interatomic forces that lead to the liquefaction of \He4 at $4.2\unit{K}$ under a pressure of one atmosphere are too weak to destroy the major effects of the boson condensation at $2.17\unit{K}$. In this respect the liquid behaves as a gas. The condensation into the ground orbital is certainly connected with the properties of bosons.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig7-12}
+  \caption{Heat capacity of liquid \He4. The sharp peak near $2.17\unit{K}$ is evidence of an important transition in the nature of the liquid. The viscosity of the liquid above the transition temperature is typical of normal liquids, whereas the viscosity below the transition as determined by rate of flow through narrow slits is vanishingly small, at least $10^6$ times smaller than the viscosity above the transition. The transition is often called a lambda transition merely because of the shape of the graph. After Keesom et al.}\label{fig:7.12}
+\end{figure}
+
+% Source PDF 226
+\origpage{208}%
+The condensation is normally not permitted for fermions, but pairs of fermions may act as bosons, as in the superconductivity of electron pairs (Cooper pairs) in metals. A different type of transition to complex phases with superfluid properties has been observed in liquid \He3 below $3\unit{mK}$. Atoms of \He3 have spin $\half$ and are fermions, but pairs of \He3 atoms act as bosons.
+
+We can give several arguments in support of our view of liquid helium as a gas of noninteracting particles. At first sight this is a drastic oversimplification of the problem, but there are some important features of liquid helium for which the view is correct.
+
+(a) The molar volume of liquid \He4 at absolute zero is 3.1 times the volume that we calculate from the known interactions of helium atoms. The interaction forces between pairs of helium atoms are well known experimentally and theoretically, and from these forces by standard elementary methods of solid state physics we can calculate the equilibrium volume of a \emph{static} lattice of helium atoms. In a typical calculation we find the molar volume to be $9\unit{cm^3\,mol^{-1}}$, as compared with the observed $27.6\unit{cm^3\,mol^{-1}}$. Thus the kinetic motion of the helium atoms has a large effect on the liquid state and leads to an expanded structure in which the atoms to a certain extent can move freely over appreciable distances. We can say that the quantum zero-point motion is responsible for the expansion of the molar volume.
+
+(b) The transport properties of liquid helium in the normal state are not very different from those of a normal classical gas. In particular, the ratio of the thermal conductivity $K$ to the product of the viscosity $\eta$ times the heat capacity per unit mass has the values
+\[
+\frac{K}{\eta C_V}=\begin{cases}2.6,&\text{at\quad}2.8\unit{K}\\ 3.2,&\text{at\quad}4.0\unit{K}\end{cases}
+\]
+These values are quite close to those observed for normal gases at room temperature---see Table~14.3. The values of the transport coefficients themselves in the liquid are within an order of magnitude of those calculated for the gas at the same density. Normal liquids act quite differently.
+
+(c) The forces in the liquid are relatively weak, and the liquid does not exist above the critical temperature of $5.2\unit{K}$, which is the maximum boiling point observed. The binding energy would be perhaps ten times stronger in the equilibrium configuration of a static lattice, but the expansion of the molar volume by the quantum zero-point motion of the atoms is responsible for the reduction in the binding energy to the observed value. The value of the critical temperature is directly proportional to the binding energy.
+
+(d) The liquid is stable at absolute zero at pressures under $25\unit{atm}$; above $25\unit{atm}$ the solid is more stable.
+
+% Source PDF 227
+\origpage{209}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig7-13}
+  \caption{Comparison of rates of flow of liquid \He3 and liquid \He4 under gravity through a fine hole. Notice the sudden onset of high fluidity or superfluidity in \He4. After D.~W. Osborne, B. Weinstock, and B.~M. Abraham, Phys. Rev. \textbf{75}, 988 (1949).}\label{fig:7.13}
+\end{figure}
+
+The new state of matter into which liquid \He4 enters when cooled below $2.17\unit{K}$ has quite astonishing properties. The viscosity as measured in a flow experiment\fn{In other arrangements there may be an effective viscosity: this is true of a disk oscillating in liquid \He4 at any finite temperature below the condensation temperature. For a combination of two fluids of different viscosities, some experiments measure the average viscosity, and other experiments measure the average of $1/\eta$, or the average fluidity.} is essentially zero (Figure~7.13), and the thermal conductivity is very high. We say that liquid \He4 below the transition temperature is a superfluid. More precisely, we denote liquid \He4 below the transition temperature as liquid He~II, and we say that liquid He~II is a mixture of normal fluid and superfluid components. The normal fluid component consists of the helium atoms in thermally excited orbitals, and the superfluid component consists of the helium atoms condensed into the ground orbital. It is known that the radioactive boson \He6 in solution in liquid \He4 does not take part in the superflow of the latter; neither, of course, does the fermion \He3 in solution in \He4 take part in the superflow.
+
+We speak of liquid \He4 above the transition temperature as liquid He~I. There is no superfluid component in liquid He~I, for here the ground orbital occupancy is negligible, being of the same order of magnitude as the occupancy
+% Source PDF 228
+\origpage{210}%
+of any other low-lying orbital, as we have seen. The regions of pressure and temperature in which liquid He~I and II exist are shown in Figure~7.14.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig7-14}
+  \caption{The melting curve of liquid and solid helium (\He4), and the transition curve between the two forms of liquid helium, He~I and He~II. The liquid He~II form exhibits superflow properties as a consequence of the condensation of atoms into the ground orbital of the system. Note that helium is a liquid at absolute zero at pressures below $25\unit{atm}$. The liquid-vapor boiling curve is not included in this graph as it would merge with the zero pressure line. After C.~A. Swenson, Phys. Rev. \textbf{79}, 626 (1950).}\label{fig:7.14}
+\end{figure}
+
+The development of superfluid properties is not an automatic consequence of the Einstein condensation of atoms into the ground orbital. Advanced calculations show that it is the existence of some form (almost any form) of interaction among atoms that leads to the development of superfluid properties in the atoms condensed in the ground orbital.
+
+\subsection{Phase Relations of Helium}
+
+The phase diagram of \He4 was shown in Figure~7.14. The liquid-vapor curve can be followed from the critical point of $5.2\unit{K}$ down to absolute zero without any appearance of the solid. At the transition temperature the normal liquid, called He~I, makes a transition to the form with superfluid properties, called He~II. A temperature called the $\lambda$ point is the triple point at which liquid He~I, liquid He~II, and vapor coexist. Keesom, who first solidified helium, found that the solid\fn{An interesting discussion of solid helium is given by B. Bertram and R.~A. Guyer, Scientific American, August 1967, pp.~85--95. Solid \He4 exists in three crystal structures according to the conditions of temperature and pressure.} did not exist below a pressure of $25\unit{atm}$. Another triple point exists
+% Source PDF 229
+\origpage{211}%
+at $1.743\unit{K}$: here the solid is in equilibrium with the two liquid modifications, He~I and He~II. The two triple points are connected by a line that separates the regions of existence of He~II and He~I.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig7-15}
+  \caption{Phase diagrams for liquid \He3, (a) in kelvin and (b) in millikelvin. In the region of negative slope shown in (a) on the phase boundary the solid has a higher entropy than the liquid, and we have to add heat to the liquid to solidify it. Superfluid properties appear in (b) in the A and B phases of liquid \He3. The A phase is double---in a magnetic field the phase divides into two components with opposite nuclear magnetic moments.}\label{fig:7.15}
+\end{figure}
+
+The phase diagram of \He3 differs in a remarkable way from the phase diagram of \He4. Figure~7.15 exhibits the importance of the fermion nature of \He3. Note the negative slope of the coexistence curve at low temperatures. As explained
+% Source PDF 230
+\origpage{212}%
+in Chapter~10, the negative slope means that the entropy of the liquid phase is lower than the entropy of the solid phase.
+
+\subsection{Quasiparticles and Superfluidity, \He4}
+
+For many purposes the superfluid component of liquid helium II behaves as if it were a vacuum, as if it were not there at all. The $N_0$ atoms of the superfluid are condensed into the ground orbital and have no excitation energy, for the ground orbital by definition has no excitation energy. The superfluid has energy only when the center of mass of the superfluid is given a velocity relative to the laboratory reference frame---as when the superfluid is set into flow relative to the laboratory.
+
+The condensed component of $N_0$ atoms will flow with zero viscosity so long as the flow does not create excitations in the superfluid---that is, so long as no atoms make transitions between the ground orbital and the excited orbitals. Such transitions might be caused by collisions of helium atoms with irregularities in the wall of the tube through which the helium atoms are flowing. The transitions, if they occur, are a cause of energy loss and of momentum loss from the moving fluid, and the flow is not resistanceless if such collisions can occur.
+
+The criterion for superfluidity involves the energy and momentum relationship of the excitations in liquid He~II. If the excited orbitals were really like the orbitals of free atoms, with a free particle relation
+\[
+\eps=\half Mv^2=\frac{1}{2M}(\hbar k)^2
+\tag{76}\]
+between the energy $\eps$ and the momentum $Mv$ or $\hbar\vect k$ of an atom, then we can show that superfluidity would not be expected. Here $k=2\pi/\text{wavelength}$. But because of the existence of interactions between the atoms the low energy excitations do not resemble free particle excitations, but are longitudinal sound waves, longitudinal phonons (Chapter~4). After all, it is not unreasonable that a longitudinal sound wave should propagate in any liquid, even though we have no previous experience of superliquids.
+
+A language has grown up to describe the low-lying excited states of a system of many atoms. These states are called \textbf{elementary excitations} and in their particle aspect the states are called \textbf{quasiparticles}. Longitudinal phonons are the elementary excitations of liquid He~II. We shall give the clear-cut experimental evidence for this, but first we derive a necessary condition for superfluidity. This condition will show us why the phonon-like nature of the elementary excitations leads to the superfluid behavior of liquid He~II.
+
+% Source PDF 231
+\origpage{213}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig7-16}
+  \caption{Body of mass $M_0$ moving with velocity $\vect V$ down a cylinder that contains liquid He~II at absolute zero.}\label{fig:7.16}
+\end{figure}
+
+We consider in Figure~7.16 a body, perhaps a steel ball or a neutron, of mass $M_0$ falling with velocity $\vect V$ down a column of liquid helium at rest at absolute zero, so that initially no elementary excitations are excited. If the motion of the body generates elementary excitations, there will be a damping force on the body. In order to generate an elementary excitation of energy $\eps_{\vect k}$ and momentum $\hbar\vect k$, we must satisfy the law of conservation of energy:
+\[
+\half M_0V^2=\half M_0V'^2+\eps_{\vect k},
+\tag{77}\]
+where $V'$ is the velocity of the body after creation of the elementary excitation. Furthermore, we must satisfy the law of conservation of momentum
+\[
+M_0\vect V=M_0\vect V'+\hbar\vect k.
+\tag{78}\]
+
+The two conservation laws cannot always be satisfied at the same time even if the direction of the excitation created in the process is unrestricted. To show
+% Source PDF 232
+\origpage{214}%
+this we rewrite (78) as
+\[
+M_0\vect V-\hbar\vect k=M_0\vect V'
+\]
+and take the square of both sides:
+\[
+M_0{}^2V^2-2M_0\hbar\vect V\cdot\vect k+\hbar^2k^2=M_0{}^2V'^2.
+\]
+On multiplication by $1/2M_0$ we have
+\[
+\half M_0V^2-\hbar\vect V\cdot\vect k+\frac{1}{2M_0}\hbar^2k^2=\half M_0V'^2.
+\tag{79}\]
+We subtract (79) from (77) to obtain
+\[
+\hbar\vect V\cdot\vect k-\frac{1}{2M_0}\hbar^2k^2=\eps_{\vect k}.
+\tag{80}\]
+
+There is a lowest value of the magnitude of the velocity $\vect V$ for which this equation can be satisfied. The lowest value will occur when the direction of $\vect k$ is parallel to that of $\vect V$. This critical velocity is given by
+\[
+V_c=\text{minimum of }\frac{\eps_{\vect k}+\dfrac{1}{2M_0}\hbar^2k^2}{\hbar k}.
+\tag{81}\]
+The condition is a little simpler to express if we let the mass $M_0$ of the body become very large, for then
+\[
+\boxed{V_c=\text{minimum of }\frac{\eps_{\vect k}}{\hbar k}.}
+\tag{82}\]
+A body moving with a lower velocity than $V_c$ will not be able to create excitations in the liquid, so that the motion will be resistanceless. The viscosity will appear to be zero. A body moving with higher velocity will encounter resistance because of the generation of excitations.
+
+There is a simple geometrical construction for (82). We make a plot of the energy $\eps_{\vect k}$ of an elementary excitation as a function of the momentum $\hbar k$ of the excitation. We construct the straight line from the origin which just touches
+% Source PDF 233
+\origpage{215}%
+the curve from below. The slope of this line is equal to the critical velocity. If $\eps_{\vect k}=\hbar^2k^2/2M$, as for the excitation of a free atom, the straight line has zero slope and the critical velocity is zero:
+\[
+\text{Free atoms:}\qquad V_c=\text{minimum of }\hbar k/2M=0.
+\tag{83}\]
+The energy of a low energy phonon in liquid He~II is $\eps_{\vect k}=\hbar\omega_k=\hbar v_sk$ in the frequency region of sound waves where the product of wavelength and frequency is equal to the velocity of sound $v_s$, or where the circular frequency $\omega_k$ is equal to the product of $v_s$ times the wavevector $k$. Now the critical velocity is
+\[
+\text{Phonons:}\qquad V_c=\text{minimum of }\hbar v_sk/\hbar k=v_s.
+\tag{84}\]
+The critical velocity $V_c$ is equal to the velocity of sound if (84) is valid for all wavevectors, which it is not in liquid helium II. The observed critical flow velocities are indeed nonzero, but considerably lower than the velocity of sound and usually lower than the solid straight line in Figure~7.17, presumably because the plot of $\eps_{\vect k}$ versus $\hbar k$ may turn downward at very high $\hbar k$.
+
+The actual spectrum of elementary excitations in liquid helium II has been determined by the observations on the inelastic scattering of slow neutrons. The experimental results are shown in Figure~7.17. The solid straight line is the Landau critical velocity for the range of wavevectors covered by the neutron experiments, and for this line the critical velocity is
+\[
+V_c=\Delta/\hbar k_0\approx5\times10^3\unit{cm\,s^{-1}},
+\tag{85}\]
+where $\Delta$ and $k_0$ are identified on the figure.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig7-17}
+  \caption{Energy $\eps_k$ versus wavevector $k$ of elementary excitations in liquid helium at $1.12\unit{K}$. The parabolic curve rising from the origin represents the theoretically calculated curve for free helium atoms at absolute zero. The open circles correspond to the energy and momentum of the measured excitations. A smooth curve has been drawn through the points. The broken curve rising linearly from the origin is the theoretical phonon branch with a velocity of sound of $237\unit{m\,s^{-1}}$. The solid straight line gives the critical velocity, in appropriate units: The line gives the minimum of $\eps_k/k$ over the region of $k$ covered in these experiments. After D.~G. Henshaw and A.~D.~B. Woods, Phys. Rev. \textbf{121}, 1266 (1961).}\label{fig:7.17}
+\end{figure}
+
+Charged ions of helium in solution in liquid helium II under certain experimental conditions of pressure and temperature have been observed\fn{L. Meyer and F. Reif, Phys. Rev. \textbf{123}, 727 (1961); G.~W. Rayfield, Phys. Rev. Letters \textbf{16}, 934 (1966).} to move almost like free particles and to have a limiting drift velocity near $5\times10^3\unit{cm\,s^{-1}}$ closely equal to the calculated value of (85). Under other experimental conditions the motion of the ions is limited at a lower velocity by the creation of vortex rings. Such vortex rings are transverse modes of motion and do not appear in the longitudinal modes covered by Figure~7.17.
+
+Our result (84) for a necessary condition for the critical velocity is more general than the calculation we have given. Our calculation demonstrates that a body will move without resistance through liquid He~II at absolute zero if the velocity $V$ of the body is less than the critical velocity $V_c$. However, at
+% Source PDF 234
+\origpage{216}%
+temperatures above absolute zero, but below the Einstein temperature, there will be a normal fluid component of elementary excitations that are thermally excited. The normal fluid component is the source of resistance to the motion of the body. The superflow aspect appears first in experiments in which the liquid flows out through a fine tube in the side of a container. The normal fluid component may remain behind in the container while the superfluid component leaks out without resistance. The derivation we have given of the
+% Source PDF 235
+\origpage{217}%
+critical velocity also holds for this situation, with $\vect V$ as the velocity of the superfluid relative to the walls of the tube; $M_0$ is the mass of the fluid. Excitations would be created above $V_c$ by the interaction between the flow of the liquid and any mechanical irregularity in the walls.
+
+\subsection{Superfluid Phases of \He3}
+
+Three superfluid phases of liquid \He3 are known\fn{For elementary reviews, see J.~C. Wheatley, Physics Today, February 1976, p.~32; A.~J. Leggett, Physics Bulletin \textbf{25}, 311 (1975), and J.~R. Hook, Physics Bulletin \textbf{29}, 513 (1978). For deeper reviews, see J.~C. Wheatley, Rev. Mod. Phys. \textbf{47}, 415 (1975) and A.~J. Leggett, Rev. Mod. Phys. \textbf{47}, 331 (1975).} (Figure~7.15b), but---in contrast to liquid \He4---with transition temperatures of only a few millikelvin. The superfluid phases are believed to be qualitatively similar to the superconducting state of electrons in metals, where pairs of particles in orbitals near the Fermi surface form a type of bound state known as a Cooper pair. Such a pair is qualitatively like a diatomic molecule, but the radius of the molecule is much larger than the average interelectron spacing in a metal or the average interparticle spacing in liquid \He3.
+
+In metallic superconductivity the two electrons that form a Cooper pair are in a nonmagnetic (singlet) spin state. In the superfluid states of liquid \He3 the two atoms that form a pair are in the triplet spin states of the two \He3 nuclei, so that three magnetic superfluids are possible, corresponding to spin orientations $M_I=1$, 0, and $-1$, or mixtures of these three states. The magnetic superfluids have been explored experimentally, and both the magnetic and superfluid properties have been confirmed.
+
+\section{Summary}
+
+\begin{summary}
+\item Compared to a classical gas, a Fermi gas at low temperature has high kinetic energy, high pressure, and low heat capacity. The entropy of the Fermi gas is zero in the ground state. The energy of the highest filled orbital in the ground state of a free particle gas of fermions of spin $\half$ is
+\[
+\eps_F=\frac{\hbar^2}{2M}\left(\frac{3\pi^2N}{V}\right)^{2/3}.
+\]
+\item The total kinetic energy in the ground state is
+\[
+U_0=\tfrac35N\eps_F.
+\]
+% Source PDF 236
+\origpage{218}%
+\item The density of orbitals at $\eps_F$ is
+\[
+\dos(\eps_F)=3N/2\eps_F.
+\]
+\item The heat capacity of an electron gas at $\tau\ll\tau_F$ is
+\[
+C_{\mathrm{el}}=\tfrac13\pi^2\dos(\eps_F)\tau\simeq N\tau/\tau_F,
+\]
+in fundamental units.
+\item For a Bose gas at $\tau<\tau_E$ the fraction of atoms in excited orbitals is
+\[
+N_e/N=2.612\nQ/n\simeq(\tau/\tau_E)^{3/2}.
+\]
+\item The Einstein condensation temperature of a gas of noninteracting bosons is
+\[
+\tau_E=\frac{2\pi\hbar^2}{M}\left(\frac{N}{2.612V}\right)^{2/3}.
+\]
+\end{summary}
+
+\section{Problems}
+
+\problem[Density of Orbitals in One and Two Dimensions]{Density of orbitals in one and two dimensions}
+(a) Show that the density of orbitals of a free electron in one dimension is
+\[
+\dos_1(\eps)=(L/\pi)(2m/\hbar^2\eps)^{1/2},
+\tag{86}\]
+where $L$ is the length of the line. (b) Show that in two dimensions, for a square of area $A$,
+\[
+\dos_2(\eps)=Am/\pi\hbar^2,
+\tag{87}\]
+independent of $\eps$.
+
+\problem[Energy of Relativistic Fermi Gas]{Energy of relativistic Fermi gas}
+For electrons with an energy $\eps\gg mc^2$, where $m$ is the rest mass of the electron, the energy is given by $\eps\simeq pc$, where $p$ is the momentum. For electrons in a cube of volume $V=L^3$ the momentum is of the form $(\pi\hbar/L)$, multiplied by $(n_x{}^2+n_y{}^2+n_z{}^2)^{1/2}$, exactly as for the nonrelativistic limit. (a) Show that in this extreme relativistic limit the Fermi energy of a gas of $N$ electrons is given by
+\[
+\eps_F=\hbar\pi c(3n/\pi)^{1/3},
+\tag{88}\]
+% Source PDF 237
+\origpage{219}%
+where $n=N/V$. (b) Show that the total energy of the ground state of the gas is
+\[
+U_0=\tfrac34N\eps_F.
+\tag{89}\]
+The general problem is treated by F. J\"uttner, Zeitschrift f\"ur Physik \textbf{47}, 542 (1928).
+
+\problem[Pressure and Entropy of Degenerate Fermi Gas]{Pressure and entropy of degenerate Fermi gas}
+(a) Show that a Fermi electron gas in the ground state exerts a pressure
+\[
+p=\frac{(3\pi^2)^{2/3}}{5}\cdot\frac{\hbar^2}{m}\left(\frac NV\right)^{5/3}.
+\tag{90}\]
+In a uniform decrease of the volume of a cube every orbital has its energy raised: The energy of an orbital is proportional to $1/L^2$ or to $1/V^{2/3}$. (b) Find an expression for the entropy of a Fermi electron gas in the region $\tau\ll\eps_F$. Notice that $\sigma\to0$ as $\tau\to0$.
+
+\problem[Chemical Potential Versus Temperature]{Chemical potential versus temperature}
+Explain graphically why the initial curvature of $\mu$ versus $\tau$ is upward for a fermion gas in one dimension and downward in three dimensions (Figure~7.7). \emph{Hint}: The $\dos_1(\eps)$ and $\dos_3(\eps)$ curves are different, where $\dos_1$ is given in Problem~1. It will be found useful to set up the integral for $N$, the number of particles, and to consider from the graphs the behavior of the integrand between zero temperature and a finite temperature.
+
+\problem[Liquid \He3 as a Fermi Gas]{Liquid \He3 as a Fermi gas}
+The atom \He3 has spin $I=\half$ and is a fermion. (a) Calculate as in Table~7.1 the Fermi sphere parameters $v_F$, $\eps_F$, and $T_F$ for \He3 at absolute zero, viewed as a gas of noninteracting fermions. The density of the liquid is $0.081\unit{g\,cm^{-3}}$. (b) Calculate the heat capacity at low temperatures $T\ll T_F$ and compare with the experimental value $C_V=2.89N\kB T$ as observed for $T<0.1\unit{K}$ by A.~C. Anderson, W. Reese, and J.~C. Wheatley, Phys. Rev. \textbf{130}, 495 (1963); see also Figure~7.18. Excellent surveys of the properties of liquid \He3 are given by J. Wilks, \emph{Properties of liquid and solid helium}, Oxford, 1967, and by J.~C. Wheatley, ``Dilute solutions of \He3 in \He4 at low temperatures,'' American Journal of Physics \textbf{36}, 181--210 (1968). The principles of refrigerators based on \He3--\He4 mixtures are reviewed in Chapter~12 on cryogenics; such refrigerators produce steady temperatures down to $0.01\unit{K}$ in continuously acting operation.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig7-18}
+  \caption{Heat capacity of liquid \He3 and of a 5 percent solution of \He3 in liquid \He4. The quantity plotted on the vertical axis is $C/T$, and the horizontal axis is $T$. Thus for a Fermi gas in the degenerate temperature region the theoretical curves of $C/T$ at constant volume are horizontal. The curve for pure \He3 is taken at constant pressure, which accounts for the slight slope. The curve for the solution of \He3 in liquid \He4 indicates that the \He3 in solution acts as a Fermi gas; the degenerate region at low temperature goes over to the nondegenerate region at higher temperature. The solid line through the experimental points for the solution is drawn for $T_F=0.331\unit{K}$, which agrees with the calculation for free atoms if the effective mass is taken as 2.38 times the mass of an atom of \He3. Curves after J.~C. Wheatley, Amer. J. Physics \textbf{36} (1968).}\label{fig:7.18}
+\end{figure}
+
+\problem[Mass-Radius Relationship for White Dwarfs]{Mass-radius relationship for white dwarfs}
+Consider a white dwarf of mass $M$ and radius $R$. Let the electrons be degenerate but nonrelativistic; the protons are nondegenerate. (a) Show that the order of magnitude of the gravitational self-energy is $-GM^2/R$, where $G$ is the gravitational constant. (If the mass density is constant within the sphere of radius $R$, the exact potential energy is
+% Source PDF 238
+\origpage{220}%
+$-3GM^2/5R$). (b) Show that the order of magnitude of the kinetic energy of the electrons in the ground state is
+\[
+\frac{\hbar^2N^{5/3}}{mR^2}\approx\frac{\hbar^2M^{5/3}}{mM_H{}^{5/3}R^2},
+\]
+where $m$ is the mass of an electron and $M_H$ is the mass of a proton. (c) Show that if the gravitational and kinetic energies are of the same order of magnitude (as required by the virial theorem of mechanics), $M^{1/3}R\approx10^{20}\unit{g^{1/3}\,cm}$. (d) If the
+% Source PDF 239
+\origpage{221}%
+mass is equal to that of the Sun ($2\times10^{33}\unit{g}$), what is the density of the white dwarf? (e) It is believed that pulsars are stars composed of a cold degenerate gas of neutrons. Show that for a neutron star $M^{1/3}R\approx10^{17}\unit{g^{1/3}\,cm}$. What is the value of the radius for a neutron star with a mass equal to that of the Sun? Express the result in km.
+
+\problem[Photon Condensation]{Photon condensation}
+Consider a science fiction universe in which the number of photons $N$ is constant, at a concentration of $10^{20}\unit{cm^{-3}}$. The number of thermally excited photons we assume is given by the result of Problem~4.1, which is $N_e=2.404V\tau^3/\pi^2\hbar^3c^3$. Find the critical temperature in K below which $N_e<N$. The excess $N-N_e$ will be in the photon mode of lowest frequency; the excess might be described as a photon condensate in which there is a large concentration of photons in the lowest mode. In reality there is no such principle that the total number of photons be constant, hence there is no photon condensate.
+
+\problem[Energy, Heat Capacity, and Entropy of Degenerate Boson Gas]{Energy, heat capacity, and entropy of degenerate boson gas}
+Find expressions as a function of temperature in the region $\tau<\tau_E$ for the energy, heat capacity, and entropy of a gas of $N$ noninteracting bosons of spin zero confined to a volume $V$. Put the definite integral in dimensionless form; it need not be evaluated. The calculated heat capacity above and below $\tau_E$ is shown in Figure~7.19. The experimental curve was shown in Figure~7.12. The difference
+% Source PDF 240
+\origpage{222}%
+between the two curves is marked: It is ascribed to the effect of interactions between the atoms.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig7-19}
+  \caption{Heat capacity of an ideal Bose-Einstein gas at constant volume.}\label{fig:7.19}
+\end{figure}
+
+\problem[Boson Gas in One Dimension]{Boson gas in one dimension}
+Calculate the integral for $N_e(\tau)$ for a one-dimensional gas of noninteracting bosons, and show that the integral does not converge. This result suggests that a boson ground state condensate does not form in one dimension. Take $\lambda=1$ for the calculation. (The problem should really be treated by means of a sum over orbitals on a finite line.)
+
+\problem[Relativistic White Dwarf Stars]{Relativistic white dwarf stars}
+Consider a Fermi gas of $N$ electrons each of rest mass $m$ in a sphere of radius $R$. Conditions in certain white dwarfs are such that the great majority of electrons have extreme relativistic kinetic energies $\eps\simeq pc$, where $p$ is the momentum. The de Broglie relation remains $\lambda=2\pi\hbar/p$. Problem~2 gives the ground state kinetic energy of the $N$ electrons on the assumption that $\eps=pc$ for all electrons. Treat the sphere as a cube of equal volume. (a) Use the standard virial theorem argument to predict the value of $N$. Assume that the whole star is ionized hydrogen, but neglect the kinetic energy of the protons compared to that of the electrons. (b) Estimate the value of $N$. A careful treatment by Chandrasekhar leads not to a single value of $N$, but to a limit above which a stable white dwarf cannot exist: see D.~D. Clayton, \emph{Principles of stellar evolution and nucleosynthesis}, McGraw-Hill, 1968, p.~161; M. Harwit, \emph{Astrophysical concepts}, Wiley, 1973.
+
+\problem[Fluctuations in a Fermi Gas]{Fluctuations in a Fermi gas}
+Show for a single orbital of a fermion system that
+\[
+\av{(\Delta N)^2}=\av N(1-\av N),
+\tag{91}\]
+if $\av N$ is the average number of fermions in that orbital. Notice that the fluctuation vanishes for orbitals with energies deep enough below the Fermi energy so that $\av N=1$. By definition, $\Delta N\equiv N-\av N$.
+
+\problem[Fluctuations in a Bose Gas]{Fluctuations in a Bose gas}
+If $\av N$ as in (11) is the average occupancy of a single orbital of a boson system, then from (5.83) show that
+\[
+\av{(\Delta N)^2}=\av N(1+\av N).
+\tag{92}\]
+Thus if the occupancy is large, with $\av N\gg1$, the fractional fluctuations are of the order of unity: $\av{(\Delta N)^2}/\av N^2\approx1$, so that the actual fluctuations can be enormous. It has been said that ``bosons travel in flocks.'' The first edition of this text has an elementary discussion of the fluctuations of photons.
+
+\problem[Chemical Potential Versus Concentration]{Chemical potential versus concentration}
+(a) Sketch carefully the chemical potential versus the number of particles for a boson gas in volume $V$ at
+% Source PDF 241
+\origpage{223}%
+temperature $\tau$. Include both classical and quantum regimes. (b) Do the same for a system of fermions.
+
+\problem[Two Orbital Boson System]{Two orbital boson system}
+Consider a system of $N$ bosons of spin zero, with orbitals at the single particle energies 0 and $\eps$. The chemical potential is $\mu$, and the temperature is $\tau$. Find $\tau$ such that the thermal average population of the lowest orbital is twice the population of the orbital at $\eps$. Assume $N\gg1$ and make what approximations are reasonable.

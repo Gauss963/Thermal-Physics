@@ -1,0 +1,7 @@
+\begin{tikzpicture}[>={Latex[length=2mm,width=1.5mm]}]
+\begin{axis}[book,width=7.4cm,height=7.8cm,xmin=1.2,xmax=2.6,ymin=0,ymax=3,xtick={1.2,1.4,...,2.6},xticklabel style={/pgf/number format/fixed,/pgf/number format/precision=1,/pgf/number format/fixed zerofill},ytick={0,.5,...,3},yticklabels={0,0.5,1.0,1.5,2.0,2.5,3.0},grid=major,
+  xlabel={Temperature, in K},ylabel={Heat capacity, in $\mathrm{cal\,g^{-1}\,K^{-1}}$}]
+\addplot[curve,smooth,tension=.5] coordinates {(1.31,.13)(1.4,.22)(1.6,.46)(1.8,.75)(1.92,1)(2,1.21)(2.08,1.5)(2.13,1.8)(2.16,2.15)(2.178,2.5)(2.183,2.93)};
+\addplot[curve,smooth,tension=.5] coordinates {(2.21,1)(2.235,.8)(2.27,.67)(2.32,.6)(2.4,.565)(2.5,.55)(2.6,.54)};
+\end{axis}
+\end{tikzpicture}

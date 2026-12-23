@@ -1,0 +1,12 @@
+\begin{tikzpicture}
+\begin{axis}[book,width=9cm,height=5.2cm,xmin=7,xmax=11,ymin=0,ymax=8,xtick={7,...,11},xticklabels={$10^7$,$10^8$,$10^9$,$10^{10}$,$10^{11}$},
+  minor xtick={7.301,7.699,8.301,8.699,9.301,9.699,10.301,10.699},ytick={0,...,8},yticklabels={},grid=both,
+  xlabel={Concentration $n$, in particles $\mathrm{cm}^{-3}\ \longrightarrow$},ylabel={Chemical potential,\\ relative scale $\longrightarrow$},ylabel style={align=center}]
+\addplot[curve] coordinates {(7,3)(11,7)}; \addplot[curve] coordinates {(7,2.5)(11,6.5)}; \addplot[curve] coordinates {(7,1)(11,5)};
+\addplot[construction,semithick] coordinates {(7,3.3)(10.35,3.3)};
+\addplot[only marks,mark=*,ForceRed,mark size=1.6pt] coordinates {(7.301,3.3)(7.8,3.3)(9.301,3.3)};
+\begin{scope}[every node/.style={fill=white,inner sep=1.2pt,font=\footnotesize,rotate=16}]
+\node at (axis cs:10.3,6.95) {$B=0$}; \node at (axis cs:10.45,5.35) {10 kG}; \node at (axis cs:10.55,3.85) {20 kG};
+\end{scope}
+\end{axis}
+\end{tikzpicture}

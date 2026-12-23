@@ -1,0 +1,7 @@
+\begin{tikzpicture}
+\begin{axis}[book,width=7cm,height=4.8cm,xmin=0,xmax=3,ymin=0,ymax=2,grid=both,
+  xtick={0,1,2,3},ytick={0,1,2},minor ytick={.5,1.5},
+  xlabel={$\tau/\hbar\omega\longrightarrow$},ylabel={Entropy $\sigma\longrightarrow$}]
+\addplot[curve,domain=.03:2.8,samples=120] {1/(x*(exp(1/x)-1))-ln(1-exp(-1/x))};
+\end{axis}
+\end{tikzpicture}

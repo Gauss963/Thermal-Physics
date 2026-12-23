@@ -1,0 +1,7 @@
+\begin{tikzpicture}
+\begin{axis}[book,width=6cm,height=6cm,xmin=0,xmax=300,ymin=0,ymax=.3,xtick={0,100,200,300},ytick={0,.1,.2,.3},yticklabels={0,0.1,0.2,0.3},grid=major,
+  xlabel={$T_{\mathrm{mag}}$, in mK},ylabel={$\overline{\left(\dfrac{\Delta V}{V}\right)^2}\times10^4$}]
+\addplot[curve] coordinates {(0,0)(300,.297)};
+\addplot[points,mark=o] coordinates {(11.5,0.0146)(24.6,0.0259)(47.5,0.0486)(63.9,0.06)(82,0.0811)(108,0.109)(128,0.133)(152,0.156)(185,0.182)(211,0.212)(233,0.238)(269,0.268)};
+\end{axis}
+\end{tikzpicture}

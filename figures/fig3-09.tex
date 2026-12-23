@@ -1,0 +1,12 @@
+\begin{tikzpicture}
+\begin{axis}[book,xmode=log,width=10.4cm,height=5.8cm,xmin=10,xmax=8500,ymin=0,ymax=4,grid=major,
+  xtick={10,25,50,75,100,250,500,750,1000,2500,5000,7500},xticklabels={10,25,50,75,100,250,500,,1000,2500,5000,},
+  x tick label style={font=\scriptsize},ytick={0,1,2,3,4},minor ytick={.5,1.5,2.5,3.5},
+  xlabel={Temperature, K},ylabel={$C_V$},ylabel style={rotate=-90}]
+\addplot[curve,smooth,tension=.4] coordinates {(10,1.5)(20,1.5)(35,1.5)(50,1.51)(62,1.53)(75,1.58)(100,1.72)(125,1.92)(150,2.09)
+ (200,2.31)(250,2.42)(350,2.5)(500,2.53)(700,2.58)(1000,2.69)(1500,2.89)(2000,3.06)(2500,3.21)(3500,3.41)(5000,3.51)(7000,3.53)(8500,3.53)};
+\node[fill=white,inner sep=2pt] at (axis cs:25,1.25) {Translation};
+\node[fill=white,inner sep=2pt] at (axis cs:270,1.8) {Rotation};
+\node[fill=white,inner sep=2pt] at (axis cs:4300,2.8) {Vibration};
+\end{axis}
+\end{tikzpicture}

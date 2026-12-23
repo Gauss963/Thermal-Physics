@@ -1,0 +1,8 @@
+\begin{tikzpicture}
+\begin{axis}[book,width=6cm,height=8.2cm,xmin=-20,xmax=20,ymin=0,ymax=12,grid=major,
+  xtick={-20,-10,0,10,20},xticklabels={20,10,0,10,20},ytick={0,2,...,10},
+  xlabel={$s\longrightarrow$},ylabel={$g(100,s)\times10^{-28}$}]
+\addplot[curve,domain=-20:20,samples=121] {10.115*exp(-2*x^2/100)};
+\draw[construction,semithick] (-7.071,0)--(-7.071,3.721)--(7.071,3.721)--(7.071,0);
+\end{axis}
+\end{tikzpicture}

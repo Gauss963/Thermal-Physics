@@ -1,0 +1,10 @@
+\begin{tikzpicture}[font=\small]
+\draw[box body] (0,0) rectangle (2.9,2.9); \node[above] at (1.45,2.95) {Reservoir};
+\draw[second,fill=white] (3.5,1.45) circle (.6); \node[right] at (4.15,1.45) {Vacant}; \node[right,align=left] at (3.55,.4) {0 fermions\\ 0 energy};
+\node[below right,align=left,inner xsep=0pt] at (0,-.1) {$N_0$ fermions\\ $U_0$ energy\\ $g(N_0,U_0)$\\[.8ex] $\sigma(N_0,U_0)=\log g(N_0,U_0)$};
+\begin{scope}[shift={(6,0)}]
+\draw[box body] (0,0) rectangle (2.9,2.9); \node[above] at (1.45,2.95) {Reservoir};
+\draw[second,fill=ForceRed!30] (3.5,1.45) circle (.6); \node[right] at (4.15,1.45) {Occupied}; \node[right,align=left] at (3.55,.4) {1 fermion\\ $\eps$ energy};
+\node[below right,align=left,inner xsep=0pt] at (0,-.1) {$N_0-1$ fermions\\ $U_0-\eps$ energy\\ $g(N_0-1,U_0-\eps)$\\[.8ex] $\sigma(N_0-1,U_0-\eps)=\sigma(N_0,U_0)-\pdc\sigma N{U}-\eps\pdc\sigma UN$\\[1ex] \phantom{$\sigma(N_0-1,U_0-\eps)$}$\,=\sigma(N_0,U_0)+\dfrac\mu\tau-\dfrac\eps\tau$};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,12 @@
+\begin{tikzpicture}[font=\small]
+\draw[->] (0,0)--(0,4.9); \draw (0,0)--(4.4,0);
+\draw[profile] (0,0) .. controls (.7,1.3) and (2.1,2.5) .. (2.55,2.82) coordinate (b) .. controls (2.9,3.08) .. (3.5,3.52);
+\coordinate (a) at (2.2,2.55);
+\draw[construction,semithick] (0,2.55) node[left,black] {$\sigma(U_0-\eps)$}--(a)--(2.2,0);
+\draw[construction,semithick] (0,2.82) node[left=0pt,yshift=5pt,black] {$\sigma(U_0)$}--(b)--(2.55,0);
+\draw[FieldTeal,thick] (a)--(2.55,2.55); \node[below,FieldTeal] at (2.38,2.55) {$\eps$};
+\draw[->,thin] (1.75,-.32) node[left] {$U_0-\eps$}-|(2.2,-.03);
+\draw[->,thin] (2.8,-.32) node[right] {$U_0$}-|(2.55,-.03);
+\node at (2.1,-.9) {Energy of the reservoir $\longrightarrow$};
+\node[rotate=90] at (-2.05,2.4) {Entropy of the reservoir};
+\end{tikzpicture}

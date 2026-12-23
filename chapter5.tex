@@ -1,0 +1,769 @@
+% Source PDF 135
+\chapter[Chemical Potential and Gibbs Distribution]{Chemical Potential and\\ Gibbs Distribution}
+\origpage{117}%
+\chaptertoc
+
+% Source PDF 136
+\origpage{118}%
+\chapterstart
+We considered in Chapter~2 the properties of two systems in thermal contact, and we were led naturally to the definition of the temperature. If the two systems have the same temperature, there is no net energy flow between them. If the temperatures of two systems are different, energy will flow from the system with the higher temperature to the system with the lower temperature.
+
+Now consider systems that can exchange particles as well as energy. Such systems are said to be in diffusive (and thermal) contact: molecules can move from one system to the other by diffusion through a permeable interface. Two systems are in equilibrium with respect to particle exchange when the net particle flow is zero.
+
+The \textbf{chemical potential} governs the flow of particles between the systems, just as the temperature governs the flow of energy. If two systems with a single chemical species are at the same temperature and have the same value of the chemical potential, there will be no net particle flow and no net energy flow between them. If the chemical potentials of the two systems are different, particles will flow from the system at the higher chemical potential to the system at the lower chemical potential. As an example, the chemical potential of electrons at one terminal of a storage battery is higher than at the other terminal. When the terminals are connected by a wire, electrons will flow in the wire from high to low chemical potential.
+
+Consider the establishment of diffusive equilibrium between two systems $\sys_1$ and $\sys_2$ that are in thermal and diffusive contact. We maintain $\tau$ constant by placing both systems in thermal contact (Figure~5.1) with a large reservoir $\res$. We found earlier that for a single system $\sys$ in thermal equilibrium with a reservoir $\res$, the Helmholtz free energy of $\sys$ will assume the minimum value compatible with the common temperature $\tau$ and with other restraints on the system, such as the volume and the number of particles. This result applies equally to the combined $\sys_1+\sys_2$ in equilibrium with $\res$. In diffusive equilibrium between $\sys_1$ and $\sys_2$, the particle distribution $N_1$, $N_2$ between the systems makes the total Helmholtz free energy
+\[
+F=F_1+F_2=U_1+U_2-\tau(\sigma_1+\sigma_2)
+\tag{1}\]
+a minimum, subject to $N=N_1+N_2=\text{constant}$. Because $N$ is constant, the Helmholtz free energy of the combined system is a minimum with respect to
+% Source PDF 137
+\origpage{119}%
+variations $\delta N_1=-\delta N_2$. At the minimum,
+\[
+dF=(\partial F_1/\partial N_1)_\tau\,dN_1+(\partial F_2/\partial N_2)_\tau\,dN_2=0,
+\tag{2}\]
+with $V_1$, $V_2$, also held constant. With $dN_1=-dN_2$, we have
+\[
+dF=[(\partial F_1/\partial N_1)_\tau-(\partial F_2/\partial N_2)_\tau]dN_1=0,
+\tag{3}\]
+so that at equilibrium
+\[
+(\partial F_1/\partial N_1)_\tau=(\partial F_2/\partial N_2)_\tau.
+\tag{4}\]
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig5-01}
+  \caption{Example of two systems, $\sys_1$ and $\sys_2$, in thermal contact with each other and with a large reservoir $\res$, forming a closed total system. By opening the valve, $\sys_1$ and $\sys_2$ can be brought in diffusive contact while remaining at the common temperature $\tau$. The arrows at the valve have been drawn for a net particle transfer from $\sys_1$ to $\sys_2$.}\label{fig:5.1}
+\end{figure}
+
+\section{Definition of Chemical Potential}
+
+We define the chemical potential as
+\[
+\boxed{\mu(\tau,V,N)\equiv\pdc FN{\tau,V}.}
+\tag{5}\]
+% Source PDF 138
+\origpage{120}%
+where $\mu$ is the Greek letter mu. Then
+\[
+\boxed{\mu_1=\mu_2}
+\]
+expresses the condition for diffusive equilibrium. If $\mu_1>\mu_2$, we see from (3) that $dF$ will be negative when $dN_1$ is negative: When particles are transferred from $\sys_1$ to $\sys_2$, the value of $dN_1$ is negative, and $dN_2$ is positive. Thus the free energy decreases as particles flow from $\sys_1$ to $\sys_2$; that is, particles flow from the system of high chemical potential to the system of low chemical potential. The strict definition of $\mu$ is in terms of a difference and not a derivative, because particles are not divisible:
+\[
+\mu(\tau,V,N)\equiv F(\tau,V,N)-F(\tau,V,N-1).
+\tag{6}\]
+
+The chemical potential regulates the particle transfer between systems in contact, and it is fully as important as the temperature, which regulates the energy transfer. Two systems that can exchange both energy and particles are in combined thermal and diffusive equilibrium when their temperatures and chemical potentials are equal: $\tau_1=\tau_2$; $\mu_1=\mu_2$.
+
+A difference in chemical potential acts as a driving force for the transfer of particles just as a difference in temperature acts as a driving force for the transfer of energy.
+
+If several chemical species are present, each has its own chemical potential. For species $j$,
+\[
+\mu_j=(\partial F/\partial N_j)_{\tau,V,N_1,N_2,\ldots},
+\tag{7}\]
+where in the differentiation the numbers of all particles are held constant except for the species $j$.
+
+\begin{example}[Chemical Potential of the Ideal Gas]{Chemical potential of the ideal gas}
+In (3.70) we showed that the free energy of the monatomic ideal gas is
+\[
+F=-\tau[N\log Z_1-\log N!],
+\tag{8}\]
+% Source PDF 139
+\origpage{121}%
+where
+\[
+Z_1=\nQ V=(M\tau/2\pi\hbar^2)^{3/2}V
+\tag{9}\]
+is the partition function for a single particle. From (8),
+\[
+\mu=(\partial F/\partial N)_{\tau,V}=-\tau\left[\log Z_1-\frac{d}{dN}\log N!\right].
+\tag{10}\]
+If we use the Stirling approximation for $N!$ and assume that we can differentiate the factorial, we find
+\begin{align*}
+\frac{d}{dN}\log N!&=\frac{d}{dN}\bigl[\log\sqrt{2\pi}+(N+\half)\log N-N\bigr]\\
+&=\log N+(N+\half)\cdot\frac1N-1=\log N+\frac{1}{2N},\tag{11}
+\end{align*}
+which approaches $\log N$ for large values of $N$. Hence the chemical potential of the ideal gas is
+\[
+\mu=-\tau(\log Z_1-\log N)=\tau\log(N/Z_1),
+\]
+or, by (9),
+\[
+\boxed{\mu=\tau\log(n/\nQ),}
+\tag{12a}\]
+where $n=N/V$ is the concentration of particles and $\nQ=(M\tau/2\pi\hbar^2)^{3/2}$ is the quantum concentration defined by (3.63).
+
+If we use $\mu=F(N)-F(N-1)$ from (6) as the definition of $\mu$, we do not need to use the Stirling approximation. From (8) we obtain $\mu=-\tau[\log Z_1-\log N]$, which agrees with (12). The result depends on the concentration of particles, not on their total number or on the system volume separately. By use of the ideal gas law $p=n\tau$ we can write (12) as
+\[
+\mu=\tau\log(p/\tau\nQ).
+\tag{12b}\]
+
+The chemical potential increases as the concentration of particles increases. This is what we expect intuitively: particles flow from higher to lower chemical potential, from higher to lower concentration. Figure~5.2 shows the dependence on concentration of an ideal gas composed of electrons or of helium atoms, for two temperatures, the boiling temperature
+% Source PDF 140
+\origpage{122}%
+of liquid helium at atmospheric pressure, 4.2\,K, and room temperature, 300\,K. Atomic and molecular gases always have negative chemical potentials under physically realizable conditions: at classical concentrations such that $n/\nQ\ll1$, we see from (12) that $\mu$ is negative.
+\end{example}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig5-02}
+  \caption{The concentration dependence of $\mu$, in units of $\tau$, of an ideal gas composed of electrons or helium atoms, at 4.2\,K and 300\,K. To be in the classical regime with $n\ll\nQ$, a gas must have a value of $-\mu$ at least $\tau$. For electrons this is satisfied only for concentrations appreciably less than those in metals, as in the range of typical semiconductors. For gases it is always satisfied under normal conditions.}\label{fig:5.2}
+\end{figure}
+
+\subsection{Internal and Total Chemical Potential}
+
+The best way to understand the chemical potential is to discuss diffusive equilibrium in the presence of a potential step that acts on the particles. This
+% Source PDF 141
+\origpage{123}%
+problem has wide application and includes the semiconductor $p$--$n$ junction discussed in Chapter~13. We again consider two systems, $\sys_1$ and $\sys_2$, at the same temperature and capable of exchanging particles, but not yet in diffusive equilibrium. We assume that initially $\mu_2>\mu_1$, and we denote the initial nonequilibrium chemical potential difference by $\Delta\mu(\text{initial})=\mu_2-\mu_1$. Now let a difference in potential energy be established between the two systems, such that the potential energy of each particle in system $\sys_1$ is raised by exactly $\Delta\mu(\text{initial})$ above its initial value. If the particles carry a charge $q$, one simple way to establish this potential step is to apply between the two systems a voltage $\Delta V$ such that
+\[
+q\Delta V=q(V_2-V_1)=\Delta\mu(\text{initial}),
+\tag{13}\]
+with the polarity shown in Figure~5.3. A difference in gravitational potential also can serve as a potential difference: when we raise a system of particles each of mass $M$ by the height $h$, we establish a potential difference $Mgh$, where $g$ is the gravitational acceleration.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig5-03}
+  \caption{A potential step between two systems of charged particles can be established by applying a voltage between the systems. For the voltage polarity shown, the potential energy of positive particles with charge $q>0$ in system $\sys_1$ would be raised by $q\Delta V$ with respect to $\sys_2$. The potential energy of negative particles would be lowered in $\sys_1$ with respect to $\sys_2$.}\label{fig:5.3}
+\end{figure}
+
+Once a potential step is present, the potential energy of the particles produced by this step is included in the energy $U$ and in the free energy $F$ of the system. If in Figure~5.3 we keep the free energy of system $\sys_2$ fixed, the step raises the free energy of $\sys_1$ by $N_1\Delta\mu(\text{initial})=N_1q\Delta V$ relative to its initial value. In the language of energy states, to the energy of each state of $\sys_1$ the potential energy $N_1\Delta\mu(\text{initial})$ has been added. The insertion of the potential barrier specified by (13) raises the chemical potential of $\sys_1$ by $\Delta\mu(\text{initial})$, to make the final chemical potential of $\sys_1$ equal to that of $\sys_2$:
+\begin{align*}
+\mu_1(\text{final})&=\mu_1(\text{initial})+[\mu_2(\text{initial})-\mu_1(\text{initial})]\\
+&=\mu_2(\text{initial})=\mu_2(\text{final}).\tag{14}
+\end{align*}
+% Source PDF 142
+\origpage{124}%
+When the barrier was inserted, $\mu_2$ was held fixed. Thus the barrier $q\Delta V=\mu_2(\text{initial})-\mu_1(\text{initial})$ brings the two systems into diffusive equilibrium.
+
+\begin{center}
+\fbox{\begin{minipage}{.86\linewidth}\smallskip\hspace*{1.5em}The chemical potential is equivalent to a true potential energy: the difference in chemical potential between two systems is equal to the potential barrier that will bring the two systems into diffusive equilibrium.\smallskip\end{minipage}}
+\end{center}
+
+This statement gives us a feeling for the physical effect of the chemical potential, and it forms the basis for the measurement of chemical potential differences between two systems. To measure $\mu_2-\mu_1$, we establish a potential step between two systems that can transfer particles, and we determine the step height at which the net particle transfer vanishes.
+
+Only differences of chemical potential have a physical meaning. The absolute value of the chemical potential depends on the zero of the potential energy scale. The ideal gas result (12) depends on the choice of the zero of energy of a free particle as equal to the zero of the kinetic energy.
+
+When external potential steps are present, we can express the \textbf{total chemical potential} of a system as the sum of two parts:
+\[
+\mu=\mu_{\mathrm{tot}}=\mu_{\mathrm{ext}}+\mu_{\mathrm{int}}.
+\tag{15}\]
+Here $\mu_{\mathrm{ext}}$ is the potential energy per particle in the external potential, and $\mu_{\mathrm{int}}$ is the \textbf{internal chemical potential}\fn{Gibbs called $\mu$ the potential and $\mu_{\mathrm{int}}$ the intrinsic potential. He recognized that a voltmeter measures differences in $\mu$.} defined as the chemical potential that would be present if the external potential were zero. The term $\mu_{\mathrm{ext}}$ may be mechanical, electrical, magnetic, gravitational, etc. in origin. The equilibrium condition $\mu_2=\mu_1$ can be expressed as
+\[
+\Delta\mu_{\mathrm{ext}}=-\Delta\mu_{\mathrm{int}}.
+\tag{16}\]
+Unfortunately, the distinction between external and internal chemical potential sometimes is not made in the literature. Some writers, particularly those working with charged particles in the fields of electrochemistry and of semiconductors, often mean the internal chemical potential when they use the words chemical potential without a further qualifier.
+
+The total chemical potential may be called the electrochemical potential if the potential barriers of interest are electrostatic. Although the term
+% Source PDF 143
+\origpage{125}%
+electrochemical potential is clear and unambiguous, we shall use ``total chemical potential.'' The use of ``chemical potential'' without an adjective should be avoided in situations in which any confusion about its meaning could occur.
+
+\begin{example}[Variation of Barometric Pressure with Altitude]{Variation of barometric pressure with altitude}
+The simplest example of the diffusive equilibrium between systems in different external potentials is the equilibrium between layers at different heights of the Earth's atmosphere, assumed to be isothermal. The real atmosphere is in imperfect equilibrium; it is constantly upset by meteorological processes, both in the form of macroscopic air movements and of strong temperature gradients from cloud formation, and because of heat input from the ground. We may make an approximate model of the atmosphere by treating the different air layers as systems of ideal gases in thermal and diffusive equilibrium with each other, in different external potentials (Figure~5.4). If we place the zero of the potential energy at ground level, the potential energy per molecule at height $h$ is $Mgh$, where $M$ is the particle mass and $g$ the gravitational acceleration. The internal chemical potential of the particles is given by (12). The total chemical potential is
+\[
+\mu=\tau\log(n/\nQ)+Mgh.
+\tag{17}\]
+In equilibrium, this must be independent of the height. Thus
+\[
+\tau\log[n(h)/\nQ]+Mgh=\tau\log[n(0)/\nQ],
+\]
+and the concentration $n(h)$ at height $h$ satisfies
+\[
+n(h)=n(0)\exp(-Mgh/\tau).
+\tag{18}\]
+
+% Source PDF 144
+\origpage{126}%
+The pressure of an ideal gas is proportional to the concentration; therefore the pressure at altitude $h$ is
+\[
+p(h)=p(0)\exp(-Mgh/\tau)=p(0)\exp(-h/h_c).
+\tag{19}\]
+This is the \textbf{barometric pressure equation}. It gives the dependence of the pressure on altitude in an isothermal atmosphere of a single chemical species. At the characteristic height $h_c=\tau/Mg$ the atmospheric pressure decreases by the fraction $e^{-1}\simeq0.37$. To estimate the characteristic height, consider an isothermal atmosphere composed of nitrogen molecules with a molecular weight of 28. The mass of an $\mathrm{N_2}$ molecule is $48\times10^{-24}$\,gm. At a temperature of 290\,K the value of $\tau\equiv\kB T$ is $4.0\times10^{-14}$\,erg. With $g=980\unit{cm\,s^{-2}}$, the characteristic height $h_c$ is 8.5\,km, approximately 5 miles. Lighter molecules, $\mathrm{H_2}$ and He, will extend farther up, but these have largely escaped from the atmosphere: see Problem~2.
+
+Because the Earth's atmosphere is not accurately isothermal, $n(h)$ has a more complicated behavior. Figure~5.5 is a logarithmic plot of pressure data between 10 and 40 kilometers, taken on rocket flights. The data points fall near a straight line, suggesting roughly
+% Source PDF 145
+\origpage{127}%
+isothermal behavior. The straight line connecting the data points of Figure~5.5 spans a pressure range $p(h_2){:}\,p(h_1)=1000{:}1$, over an altitude range from $h_1=2$\,km to $h_2=48$\,km. Now, from (19),
+\[
+\log\frac{p(h_1)}{p(h_2)}=\frac{Mg}{\tau}(h_2-h_1),
+\tag{20}\]
+so that the slope of the line is $Mg/\tau$, which leads to $T=\tau/\kB=227$\,K. The non-intersection of the observed curve with the point $h=0$, $p(h)/p(0)=1$, is caused by the higher temperature at lower altitudes.
+
+The atmosphere consists of more than one species of gas. In atomic percent, the composition of dry air at sea level is 78 pct $\mathrm{N_2}$, 21 pct $\mathrm{O_2}$, and 0.9 pct Ar; other constituents account for less than 0.1 pct each. The water vapor content of the atmosphere may be appreciable: at $T=300$\,K (27\,C), a relative humidity of 100 pct corresponds to 3.5 pct $\mathrm{H_2O}$. The carbon dioxide concentration varies about a nominal value of 0.03 pct. In an ideal static isothermal atmosphere each gas would be in equilibrium with itself. The concentration of each would fall off with a separate Boltzmann factor of the form $\exp(-Mgh/\tau)$, with $M$ the appropriate molecular mass. Because of the differences in mass, the different constituents fall off at different rates.
+\end{example}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig5-04}
+  \caption{A model of the variation of atmospheric pressure with altitude: two volumes of gas at different heights in a uniform gravitational field, in thermal and diffusive contact.}\label{fig:5.4}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig5-05}
+  \caption{Decrease of atmospheric pressure with altitude. The crosses represent the average atmosphere as sampled on rocket flights. The connecting straight line has a slope corresponding to a temperature $T=227$\,K.}\label{fig:5.5}
+\end{figure}
+
+\begin{example}[Chemical Potential of Mobile Magnetic Particles in a Magnetic Field]{Chemical potential of mobile magnetic particles in a magnetic field}
+Consider a system of $N$ identical particles each with a magnetic moment $\vect m$. For simplicity suppose each moment is directed either parallel $\up$ or antiparallel $\dn$ to an applied magnetic field $\vect B$. Then the potential energy of a $\up$ particle is $-mB$, and the potential energy of a $\dn$ particle is $+mB$. We may treat the particles as belonging to the two distinct chemical species labelled $\up$ and $\dn$, one with external chemical potential $\mu_{\mathrm{ext}}(\up)=-mB$ and the other with $\mu_{\mathrm{ext}}(\dn)=mB$. The particles $\up$ and $\dn$ are as distinguishable as two different isotopes of an element or as two different elements; we speak of $\up$ and $\dn$ as distinct species in equilibrium with each other. The internal chemical potentials of the particles viewed as ideal gases with concentrations $n_\up$ and $n_\dn$ are
+\[
+\mu_{\mathrm{int}}(\up)=\tau\log(n_\up/\nQ);\qquad\mu_{\mathrm{int}}(\dn)=\tau\log(n_\dn/\nQ),
+\tag{21}\]
+where $\nQ\equiv(M\tau/2\pi\hbar^2)^{3/2}$ is the same for both species.
+
+The total chemical potentials are
+\begin{align*}
+\mu_{\mathrm{tot}}(\up)&=\tau\log(n_\up/\nQ)-mB;\tag{22a}\\
+\mu_{\mathrm{tot}}(\dn)&=\tau\log(n_\dn/\nQ)+mB.\tag{22b}
+\end{align*}
+If the magnetic field $B$ varies in magnitude over the volume of the system, the concentration $n_\up$ must vary over the volume in order to maintain a constant total chemical potential $\mu_{\mathrm{tot}}(\up)$ over the volume (Figure~5.6). (The total chemical potential of a species is constant independent of position, if there is free diffusion of particles within the volume.) Because the two
+% Source PDF 146
+\origpage{128}%
+species in equilibrium have equal chemical potentials,
+\[
+\mu_{\mathrm{tot}}(\up)=\text{constant}=\mu_{\mathrm{tot}}(\dn).
+\tag{23}\]
+The desired solutions of (22) and (23) are easily seen by substitution to be:
+\[
+n_\up(B)=\half n(0)\exp(mB/\tau);\qquad n_\dn(B)=\half n(0)\exp(-mB/\tau),
+\tag{24}\]
+where $n(0)$ is the total concentration $n_\up+n_\dn$ at a point where the field $B=0$. The total concentration at a point at magnetic field $B$ is
+\begin{align*}
+n(B)&=n_\up(B)+n_\dn(B)=\half n(0)[\exp(mB/\tau)+\exp(-mB/\tau)];\\
+n(B)&=n(0)\cosh(mB/\tau)\simeq n(0)\left(1+\frac{m^2B^2}{2\tau^2}+\cdots\right).\tag{25}
+\end{align*}
+
+The result shows the tendency of magnetic particles to concentrate in regions of high magnetic field intensity. The functional form of the result is not limited to atoms with two magnetic orientations, but is applicable to fine ferromagnetic particles in suspension in a colloidal solution. Such suspensions are used in the laboratory in the study of the magnetic flux structure of superconductors and the domain structure of ferromagnetic materials. In engineering, the suspensions are used to test for fine structural cracks in high strength steel, such as turbine blades and aircraft landing gear. When these are coated with a ferromagnetic
+% Source PDF 147
+\origpage{129}%
+suspension and placed in a magnetic field, the particle concentration becomes enhanced at the intense fields at the edges of the crack.
+
+In the preceding discussion we added to $\mu_{\mathrm{ext}}$ the internal chemical potential of the particles. If the particles were ideal gas atoms, $\mu_{\mathrm{int}}$ would be given by (12). The logarithmic form for $\mu_{\mathrm{int}}$ is not restricted to ideal gases, but is a consequence of the conditions that the particles do not interact and that their concentration is sufficiently low. Hence, (12) applies to macroscopic particles as well as to atoms that satisfy these assumptions. The only difference is the value of the quantum concentration $\nQ$. We can therefore write
+\[
+\mu_{\mathrm{int}}=\tau\log n+\text{constant},
+\tag{26}\]
+where the constant ($=-\tau\log\nQ$) does not depend on the concentration of the particles.
+\end{example}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig5-06}
+  \caption{Dependence of the chemical potential of a gas of magnetic particles on the concentration, at several values of the magnetic field intensity. If $n=2\times10^7\unit{cm^{-3}}$ for $B=0$, then at a point where $B=20$ kilogauss (2 tesla) the concentration will be $2\times10^9\unit{cm^{-3}}$.}\label{fig:5.6}
+\end{figure}
+
+\begin{example}{Batteries}
+One of the most vivid examples of chemical potentials and potential steps is the electrochemical battery. In the familiar lead-acid battery the negative electrode consists of metallic lead, Pb, and the positive electrode is a layer of reddish-brown lead oxide, $\mathrm{PbO_2}$, on a Pb substrate. The electrodes are immersed in diluted sulfuric acid, $\mathrm{H_2SO_4}$, which is partially ionized into $\mathrm{H^+}$ ions (protons) and $\mathrm{SO_4{}^{--}}$ ions (Figure~5.7). It is the ions that matter.
+
+In the discharge process both the metallic Pb of the negative electrode and the $\mathrm{PbO_2}$ of the positive electrode are converted to lead sulfate, $\mathrm{PbSO_4}$, via the two reactions:\fn{The reactions given are net reactions. The actual reaction steps are more complicated.}
+
+\smallskip\noindent Negative electrode:
+\[
+\mathrm{Pb+SO_4{}^{--}\to PbSO_4+2e^-;}
+\tag{27a}\]
+Positive electrode:
+\[
+\mathrm{PbO_2+2H^++H_2SO_4+2e^-\to PbSO_4+2H_2O.}
+\tag{27b}\]
+Because of (27a) the negative electrode acts as a sink for $\mathrm{SO_4{}^{--}}$ ions, keeping the internal chemical potential $\mu(\mathrm{SO_4{}^{--}})$ of the sulfate ions at the surface of the negative electrode lower than inside the electrolyte (see Figure~5.7b). Similarly, because of (27b) the positive electrode acts as a sink for $\mathrm{H^+}$ ions, keeping the internal chemical potential $\mu(\mathrm{H^+})$ of the hydrogen ions lower at the surface of the positive electrode than inside the electrolyte. The chemical potential gradients drive the ions towards the electrodes, and they drive the electrical currents during the discharge process.
+
+If the battery terminals are not connected, electrons are depleted from the positive electrode and accumulate in the negative electrode, thereby charging both. As a result, electrochemical potential steps develop at the electrode-electrolyte interfaces, steps of exactly the correct magnitude to equalize the chemical potential steps and to stop the diffusion of ions, which stops the chemical reactions from proceeding further. If an external current is permitted to flow, the reactions resume. Electron flow directly through the electrolyte is negligible, because of a negligible electron concentration in the electrolyte.
+
+% Source PDF 148
+\origpage{130}%
+% Source PDF 149
+\origpage{131}%
+During the charging process the reactions opposite to (27a,b) take place, because now an external voltage is applied that generates electrostatic potential steps at the surface of the electrode of such magnitude as to reverse the sign of the (total) chemical potential gradients, and hence the direction of ion flow.
+
+We denote by $\Delta V_-$ and $\Delta V_+$ the differences in electrostatic potential of the negative and positive electrodes relative to the common electrolyte. Because the sulfate ions carry two negative charges, diffusion will stop when
+\[
+-2q\Delta V_-=\Delta\mu(\mathrm{SO_4{}^{--}}).
+\tag{28a}\]
+Diffusion of the $\mathrm{H^+}$ ions will stop when
+\[
++q\Delta V_+=\Delta\mu(\mathrm{H^+}).
+\tag{28b}\]
+
+The two potentials $\Delta V_-$ and $\Delta V_+$ are called \textbf{half-cell potentials} or half-cell EMF's (electromotive forces); their magnitudes are known:
+\[
+\Delta V_-=-0.4\text{ volt};\qquad\Delta V_+=+1.6\text{ volt}.
+\]
+The total electrostatic potential difference developed across one full cell of the battery, as required to stop the diffusion reaction, is
+\[
+\Delta V=\Delta V_+-\Delta V_-=2.0\text{ volt}.
+\tag{29}\]
+This is the \textbf{open-circuit voltage} or \textbf{EMF} of the battery. It drives the electrons from the negative terminal to the positive terminal, when the two are connected.
+
+We have ignored free electrons in the electrolyte. The potential steps tend to drive electrons from the negative electrodes into the electrolyte, and from the electrolyte into the positive electrode. Such an electron current is present, but the magnitude is so small as to be practically negligible, because the concentration of electrons in the electrolyte is many orders of magnitude less than that of the ions. The only effective electron flow path is through the external connection between the electrodes.
+\end{example}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig5-07}
+  \caption{(a) The lead-acid battery consists of a Pb and a $\mathrm{PbO_2}$ electrode immersed in partially ionized $\mathrm{H_2SO_4}$. One $\mathrm{SO_4^{--}}$ ion converts one Pb atom into $\mathrm{PbSO_4+2e^-}$; two $\mathrm{H^+}$ ions plus one un-ionized $\mathrm{H_2SO_4}$ molecule convert one $\mathrm{PbO_2}$ molecule into $\mathrm{PbSO_4+2H_2O}$, consuming two electrons. (b) The electrochemical potentials for $\mathrm{SO_4^{--}}$ and $\mathrm{H^+}$ before the development of internal potential barriers that stop the diffusion and the chemical reaction. (c) The electrostatic potential $\varphi(x)$ after the formation of the barrier.}\label{fig:5.7}
+\end{figure}
+
+\subsection{Chemical Potential and Entropy}
+
+In (5) we defined the chemical potential as a derivative of the Helmholtz free energy. Here we derive an alternate relation, needed later:
+\[
+\frac{\mu(U,V,N)}{\tau}=-\pdc\sigma N{U,V}.
+\tag{30}\]
+This expresses the ratio $\mu/\tau$ as a derivative of the entropy, similar to the way $1/\tau$ was defined in Chapter~2.
+
+% Source PDF 150
+\origpage{132}%
+To derive (30), consider the entropy as a function of the independent variables $U$, $V$, and $N$. The differential
+\[
+d\sigma=\pdc\sigma U{V,N}dU+\pdc\sigma V{U,N}dV+\pdc\sigma N{U,V}dN
+\tag{31}\]
+gives the differential change of the entropy for arbitrary, independent differential changes $dU$, $dV$, and $dN$. Let $dV=0$ for the processes under consideration. Further, select the ratios of $d\sigma$, $dU$, and $dN$ in such a way that the overall temperature change $d\tau$ will be zero. If we denote these interdependent values of $d\sigma$, $dU$, and $dN$ by $(\delta\sigma)_\tau$, $(\delta U)_\tau$ and $(\delta N)_\tau$, then $d\tau=0$ when
+\[
+(\delta\sigma)_\tau=\pdc\sigma UN(\delta U)_\tau+\pdc\sigma NU(\delta N)_\tau.
+\]
+After division by $(\delta N)_\tau$,
+\[
+\frac{(\delta\sigma)_\tau}{(\delta N)_\tau}=\pdc\sigma UN\frac{(\delta U)_\tau}{(\delta N)_\tau}+\pdc\sigma NU.
+\tag{32}\]
+The ratio $(\delta\sigma)_\tau/(\delta N)_\tau$ is $(\partial\sigma/\partial N)_\tau$, and $(\delta U)_\tau/(\delta N)_\tau$ is $(\partial U/\partial N)_\tau$, all at constant volume. With the original definition of $1/\tau$, we have
+\[
+\tau\pdc\sigma N{\tau,V}=\pdc UN{\tau,V}+\tau\pdc\sigma N{U,V}.
+\tag{33}\]
+This expresses a derivative at constant $U$ in terms of derivatives at constant $\tau$. By the original definition of the chemical potential,
+\[
+\mu\equiv\pdc FN{\tau,V}\equiv\pdc UN{\tau,V}-\tau\pdc\sigma N{\tau,V},
+\tag{34}\]
+and on comparison with (33) we obtain
+\[
+\boxed{\mu=-\tau(\partial\sigma/\partial N)_{U,V}.}
+\tag{35}\]
+
+The two expressions (5) and (35) represent two different ways to express the same quantity $\mu$. The difference between them is the following. In (5), $F$ is a
+% Source PDF 151
+\origpage{133}%
+function of its natural independent variables $\tau$, $V$, and $N$, so that $\mu$ appears as a function of the same variables. In (31) we assumed $\sigma=\sigma(U,V,N)$, so that (35) yields $\mu$ as a function of $U$, $V$, $N$. The quantity $\mu$ is the same in both (5) and (35), but expressed in terms of different variables. The object of Problem~11 is to find a third relation for $\mu$:
+\[
+\mu(\sigma,V,N)=(\partial U/\partial N)_{\sigma,V},
+\tag{36}\]
+and in Chapter~10 we derive a relation for $\mu$ as a function of $\tau$, $p$, and $N$. Table~5.1 compiles expressions for $\tau$, $p$, and $\mu$ as derivatives of $\sigma$, $U$, and $F$. All forms have their uses.
+
+\begin{table}[htbp]
+  \caption{Summary of relations expressing the temperature $\tau$, the pressure $p$, and the chemical potential $\mu$ in terms of partial derivatives of the entropy $\sigma$, the energy $U$, and the free energy $F$, with $\sigma$, $U$, and $F$ given as functions of their natural independent variables}\label{tab:5.1}
+  \centering\small\renewcommand{\arraystretch}{1.3}
+  \begin{tabular}{r|c@{\hspace{2.5em}}c@{\hspace{2.5em}}c}
+  \toprule
+  & $\sigma(U,V,N)$ & $U(\sigma,V,N)$ & $F(\tau,V,N)$\\
+  \midrule
+  $\tau$: & $\displaystyle\frac1\tau=\pdc\sigma U{V,N}$ & $\displaystyle\tau=\pdc U\sigma{V,N}$ & \begin{tabular}{@{}l@{}}$\tau$ is independent\\[-.4ex] variable\end{tabular}\\[2.4ex]
+  $p$: & $\displaystyle\frac p\tau=\pdc\sigma V{U,N}$ & $\displaystyle-p=\pdc UV{\sigma,N}$ & $\displaystyle-p=\pdc FV{\tau,N}$\\[2.4ex]
+  $\mu$: & $\displaystyle-\frac\mu\tau=\pdc\sigma N{U,V}$ & $\displaystyle\mu=\pdc UN{\sigma,V}$ & $\displaystyle\mu=\pdc FN{\tau,V}$\\[1.6ex]
+  \bottomrule
+  \end{tabular}
+\end{table}
+
+\runin[Thermodynamic Identity]{Thermodynamic identity}
+We can generalize the statement of the thermodynamic identity given in (3.34a) to include systems in which the number of particles is allowed to change. As in (31),
+\[
+d\sigma=\pdc\sigma U{V,N}dU+\pdc\sigma V{U,N}dV+\pdc\sigma N{U,V}dN.
+\tag{37}\]
+By use of the definition (2.26) of $1/\tau$, the relation (3.32) for $p/\tau$, and the relation (30) for $-\mu/\tau$, we write $d\sigma$ as
+\[
+d\sigma=dU/\tau+pdV/\tau-\mu dN/\tau.
+\tag{38}\]
+% Source PDF 152
+\origpage{134}%
+This may be rearranged to give
+\[
+\boxed{dU=\tau d\sigma-pdV+\mu dN,}
+\tag{39}\]
+which is a broader statement of the thermodynamic identity than we were able to develop in Chapter~3.
+
+\section{Gibbs Factor and Gibbs Sum}
+
+The Boltzmann factor, derived in Chapter~3, allows us to give the ratio of the probability that a system will be in a state of energy $\eps_1$ to the probability the system will be in a state of energy $\eps_2$, for a system in thermal contact with a reservoir at temperature $\tau$:
+\[
+\frac{P(\eps_1)}{P(\eps_2)}=\frac{\exp(-\eps_1/\tau)}{\exp(-\eps_2/\tau)}.
+\tag{40}\]
+This is perhaps the best known result of statistical mechanics. The Gibbs factor is the generalization of the Boltzmann factor to a system in thermal and diffusive contact with a reservoir at temperature $\tau$ and chemical potential $\mu$. The argument retraces much of that presented in Chapter~3.
+
+We consider a very large body with constant energy $U_0$ and constant particle number $N_0$. The body is composed of two parts, the very large reservoir $\res$ and the system $\sys$, in thermal and diffusive contact (Figure~5.8). They may exchange particles and energy. The contact assures that the temperature and the chemical potential of the system are equal to those of the reservoir. When the system has $N$ particles, the reservoir has $N_0-N$ particles; when the system has energy $\eps$, the reservoir has energy $U_0-\eps$. To obtain the statistical properties of the system, we make observations as before on identical copies of the system $+$ reservoir, one copy for each accessible quantum state of the combination. What is the probability in a given observation that the system will be found to contain $N$ particles and to be in a state $s$ of energy $\eps_s$?
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig5-08}
+  \caption{A system in thermal and diffusive contact with a large reservoir of energy and of particles. The total system $\res+\sys$ is insulated from the external world, so that the total energy and the total number of particles are constant. The temperature of the system is equal to the temperature of the reservoir, and the chemical potential of the system is equal to the chemical potential of the reservoir. The system may be as small as one atom or it may be macroscopic, but the reservoir is always to be thought of as much larger than the system.}\label{fig:5.8}
+\end{figure}
+
+The state $s$ is a state of a system having some specified number of particles. The energy $\eps_{s(N)}$ is the energy of the state $s$ of the $N$-particle system; sometimes we write only $\eps_s$, if the meaning is clear. When can we write the energy of a system having $N$ particles in an orbital as $N$ times the energy of one particle in the orbital? Only when interactions between the particles are neglected, so that the particles may be treated as independent of each other.
+
+% Source PDF 153
+\origpage{135}%
+Let $P(N,\eps_s)$ denote the probability that the system has $N$ particles and is in a particular state $s$. This probability is proportional to the number of accessible states of the reservoir when the state of the system is exactly specified. That is, if we specify the state of $\sys$, the number of accessible states of $\res+\sys$ is just the number of accessible states of $\res$:
+\[
+g(\res+\sys)=g(\res)\times1.
+\tag{41}\]
+The factor 1 reminds us that we are looking at the system $\sys$ in a single specified state. The $g(\res)$ states of the reservoir have $N_0-N$ particles and have energy $U_0-\eps_s$. Because the system probability $P(N,\eps_s)$ is proportional to the number of accessible states of the reservoir,
+\[
+P(N,\eps_s)\propto g(N_0-N,U_0-\eps_s).
+\tag{42}\]
+% Source PDF 154
+\origpage{136}%
+Here $g$ refers to the reservoir alone and depends on the number of particles in the reservoir and on the energy of the reservoir.
+
+We can express (42) as a ratio of two probabilities, one that the system is in state 1 and the other that the system is in state 2:
+\[
+\frac{P(N_1,\eps_1)}{P(N_2,\eps_2)}=\frac{g(N_0-N_1,U_0-\eps_1)}{g(N_0-N_2,U_0-\eps_2)},
+\tag{43}\]
+where $g$ refers to the state of the reservoir. The situation is shown in Figure~5.9. By definition of the entropy
+\[
+g(N_0,U_0)\equiv\exp[\sigma(N_0,U_0)],
+\tag{44}\]
+so that the probability ratio in (43) may be written as
+\[
+\frac{P(N_1,\eps_1)}{P(N_2,\eps_2)}=\frac{\exp[\sigma(N_0-N_1,U_0-\eps_1)]}{\exp[\sigma(N_0-N_2,U_0-\eps_2)]};
+\tag{45}\]
+or
+\begin{align*}
+\frac{P(N_1,\eps_1)}{P(N_2,\eps_2)}&=\exp[\sigma(N_0-N_1,U_0-\eps_1)-\sigma(N_0-N_2,U_0-\eps_2)]\\
+&=\exp(\Delta\sigma).\tag{46}
+\end{align*}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig5-09}
+  \caption{The reservoir is in thermal and diffusive contact with the system. In (a) the system is in quantum state 1, and the reservoir has $g(N_0-N_1,U_0-\eps_1)$ states accessible to it. In (b) the system is in quantum state 2, and the reservoir has $g(N_0-N_2,U_0-\eps_2)$ states accessible to it. Because we have specified the exact state of the system, the total number of states accessible to $\res+\sys$ is just the number of states accessible to $\res$.}\label{fig:5.9}
+\end{figure}
+
+% Source PDF 155
+\origpage{137}%
+\noindent
+Here, $\Delta\sigma$ is the entropy difference:
+\[
+\Delta\sigma\equiv\sigma(N_0-N_1,U_0-\eps_1)-\sigma(N_0-N_2,U_0-\eps_2).
+\tag{47}\]
+
+The reservoir is very large in comparison with the system, and $\Delta\sigma$ may be approximated quite accurately by the first order terms in a series expansion in the two quantities $N$ and $\eps$ that relate to the system. The entropy of the reservoir becomes
+\[
+\sigma(N_0-N,U_0-\eps)=\sigma(N_0,U_0)-N\pdc\sigma{N_0}{U_0}-\eps\pdc\sigma{U_0}{N_0}+\cdots.
+\tag{48}\]
+For $\Delta\sigma$ defined by (47) we have, to the first order in $N_1-N_2$ and in $\eps_1-\eps_2$,
+\[
+\Delta\sigma=-(N_1-N_2)\pdc\sigma{N_0}{U_0}-(\eps_1-\eps_2)\pdc\sigma{U_0}{N_0}.
+\tag{49}\]
+We know that
+\[
+\frac1\tau\equiv\pdc\sigma{U_0}{N_0},
+\tag{50a}\]
+by our original definition of the temperature. This is written for the reservoir, but the system will have the same temperature. Also,
+\[
+-\frac\mu\tau\equiv\pdc\sigma{N_0}{U_0},
+\tag{50b}\]
+by (30).
+
+The entropy difference (49) is
+\[
+\Delta\sigma=\frac{(N_1-N_2)\mu}{\tau}-\frac{(\eps_1-\eps_2)}{\tau}.
+\tag{51}\]
+Here $\Delta\sigma$ refers to the reservoir, but $N_1$, $N_2$, $\eps_1$, $\eps_2$ refer to the system. The central result of statistical mechanics is found on combining (46) and (51):
+\[
+\boxed{\frac{P(N_1,\eps_1)}{P(N_2,\eps_2)}=\frac{\exp[(N_1\mu-\eps_1)/\tau]}{\exp[(N_2\mu-\eps_2)/\tau]}.}
+\tag{52}\]
+% Source PDF 156
+\origpage{138}%
+The probability is the ratio of two exponential factors, each of the form $\exp[(N\mu-\eps)/\tau]$. A term of this form is called a \textbf{Gibbs factor}. The Gibbs factor is proportional to the probability that the system is in a state $s$ of energy $\eps_s$ and number of particles $N$. The result was first given by J.~W. Gibbs, who referred to it as the grand canonical distribution.
+
+The sum of Gibbs factors, taken over all states of the system for all numbers of particles, is the normalizing factor that converts relative probabilities to absolute probabilities:
+\[
+\boxed{\gsum(\mu,\tau)=\sum_{N=0}^{\infty}\sum_{s(N)}\exp[(N\mu-\eps_{s(N)})/\tau]=\sum_{\mathrm{ASN}}\exp[(N\mu-\eps_{s(N)})/\tau].}
+\tag{53}\]
+This is called the \textbf{Gibbs sum}, or the \textbf{grand sum}, or the grand partition function. The sum is to be carried out over all states of the system for all numbers of particles: this defines the abbreviation ASN. We have written $\eps_s$ as $\eps_{s(N)}$ to emphasize the dependence of the state on the number of particles $N$. That is, $\eps_{s(N)}$ is the energy of the state $s(N)$ of the exact $N$-particle hamiltonian. The term $N=0$ must be included; if we assign its energy as zero, then the first term in $\gsum$ will be 1.
+
+The absolute probability that the system will be found in a state $N_1$, $\eps_1$ is given by the Gibbs factor divided by the Gibbs sum:
+\[
+P(N_1,\eps_1)=\frac{\exp[(N_1\mu-\eps_1)/\tau]}{\gsum}.
+\tag{54}\]
+This applies to a system that is at temperature $\tau$ and chemical potential $\mu$. The ratio of any two $P$'s is consistent with our central result (52) for the Gibbs factors. Thus (52) gives the correct relative probabilities for the states $N_1$, $\eps_1$ and $N_2$, $\eps_2$. The sum of the probabilities of all states for all numbers of particles of the system is unity:
+\[
+\sum_N\sum_sP(N,\eps_s)=\sum_{\mathrm{ASN}}P(N,\eps_s)=\frac{\displaystyle\sum_{\mathrm{ASN}}\exp[(N\mu-\eps_{s(N)})/\tau]}{\gsum}=\frac\gsum\gsum=1,
+\tag{55}\]
+by the definition of $\gsum$. Thus (54) gives the correct absolute probability.\fn{Readers interested in probability theory will find Appendix~C on the Poisson distribution to be particularly helpful. The method used there to derive the Poisson distribution depends on the Gibbs sum. See also Problem~(6.13).}
+
+% Source PDF 157
+\origpage{139}%
+Average values over the systems in diffusive and thermal contact with a reservoir are easily found. If $X(N,s)$ is the value of $X$ when the system has $N$ particles and is in the quantum state $s$, then the thermal average of $X$ over all $N$ and all $s$ is
+\[
+\av X=\sum_{\mathrm{ASN}}X(N,s)P(N,\eps_s)=\frac{\displaystyle\sum_{\mathrm{ASN}}X(N,s)\exp[(N\mu-\eps_s)/\tau]}{\gsum}.
+\tag{56}\]
+We shall use this result to calculate thermal averages.
+
+\runin[Number of Particles]{Number of particles}
+The number of particles in the system can vary because the system is in diffusive contact with a reservoir. The thermal average of the number of particles in the system is
+\[
+\av N=\frac{\displaystyle\sum_{\mathrm{ASN}}N\exp[(N\mu-\eps_s)/\tau]}{\gsum},
+\tag{57}\]
+according to (56). To obtain the numerator, each term in the Gibbs sum has been multiplied by the appropriate value of $N$. More convenient forms of $\av N$ can be obtained from the definition of $\gsum$:
+\[
+\pd\gsum\mu=\frac1\tau\sum_{\mathrm{ASN}}N\exp[(N\mu-\eps_s)/\tau],
+\tag{58}\]
+whence
+\[
+\av N=\frac\tau\gsum\pd\gsum\mu=\tau\pd{\log\gsum}{\mu}.
+\tag{59}\]
+The thermal average number of particles is easily found from the Gibbs sum $\gsum$ by direct use of (59). When no confusion arises, we shall write $N$ for the thermal average $\av N$. When we speak later of the occupancy of an orbital, $f$ or $\av f$ will be written interchangeably for $N$ or $\av N$.
+
+We often employ the handy notation
+\[
+\boxed{\lambda\equiv\exp(\mu/\tau),}
+\tag{60}\]
+where $\lambda$ is called the \textbf{absolute activity}. Here $\lambda$ is the Greek letter lambda. We see from (12) that for an ideal gas $\lambda$ is directly proportional to the concentration.
+% Source PDF 158
+\origpage{140}%
+The Gibbs sum is written as
+\[
+\gsum=\sum_N\sum_s\lambda^N\exp(-\eps_s/\tau)=\sum_{\mathrm{ASN}}\lambda^N\exp(-\eps_s/\tau),
+\tag{61}\]
+and the ensemble average number of particles (57) is
+\[
+\av N=\lambda\pd{}\lambda\log\gsum.
+\tag{62}\]
+This relation is useful, because in many actual problems we determine $\lambda$ by finding the value that will make $\av N$ come out equal to the given number of particles.
+
+\runin{Energy}
+The thermal average energy of the system is
+\[
+U=\av\eps=\frac{\displaystyle\sum_{\mathrm{ASN}}\eps_s\exp[\beta(N\mu-\eps_s)]}{\gsum},
+\tag{63}\]
+where we have temporarily introduced the notation $\beta\equiv1/\tau$. We shall usually write $U$ for $\av\eps$. Observe that
+\[
+\av{N\mu-\eps}=\av N\mu-U=\frac1\gsum\pd\gsum\beta=\pd{}\beta\log\gsum,
+\tag{64}\]
+so that (59) and (63) may be combined to give
+\[
+U=\left(\frac\mu\beta\pd{}\mu-\pd{}\beta\right)\log\gsum=\left(\tau\mu\pd{}\mu-\pd{}{(1/\tau)}\right)\log\gsum.
+\tag{65}\]
+A simpler expression that is more widely used in calculations was obtained in Chapter~3 in terms of the partition function $Z$.
+
+\begin{example}[Occupancy Zero or One]{Occupancy zero or one}
+A red-blooded example of a system that may be occupied by zero molecules or by one molecule is the heme group, which may be vacant or may be occupied by one $\mathrm{O_2}$ molecule---and never by more than one $\mathrm{O_2}$ molecule (Figure~5.10). A single heme group occurs in the protein myoglobin, which is responsible for the red color of meat. If $\eps$ is the energy of an adsorbed molecule of $\mathrm{O_2}$ relative to $\mathrm{O_2}$ at rest at
+% Source PDF 159
+\origpage{141}%
+infinite distance, then the Gibbs sum is
+\[
+\gsum=1+\lambda\exp(-\eps/\tau).
+\tag{66}\]
+If energy must be added to remove the atom from the heme, $\eps$ will be negative. The term 1 in the sum arises from occupancy zero; the term $\lambda\exp(-\eps/\tau)$ arises from single occupancy. These are the only possibilities. We have $\mathrm{Mb+O_2}$ or $\mathrm{MbO_2}$ present, where Mb denotes myoglobin, a protein of molecular weight 17\,000.
+
+Experimental results for the fractional occupancy versus the concentration of oxygen are shown in Figure~5.11. We compare the observed oxygen saturation curves of myoglobin and hemoglobin in Figure~5.12. Hemoglobin is the oxygen-carrying component of blood. It is made up of four molecular strands, each strand nearly identical with the single strand of myoglobin, and each capable of binding a single oxygen molecule. Historically, the classic work on the adsorption of oxygen by hemoglobin was done by Christian Bohr, the father of Niels Bohr. The oxygen saturation curve for hemoglobin (Hb) has a slower rise at low pressures, because the binding energy of a single $\mathrm{O_2}$ to a molecule of Hb is lower than for Mb. At higher pressures of oxygen the Hb curve has a region that is concave upwards, because the binding energy per $\mathrm{O_2}$ increases after the first $\mathrm{O_2}$ is adsorbed.
+
+The $\mathrm{O_2}$ molecules on hemes are in equilibrium with the $\mathrm{O_2}$ in the surrounding liquid, so that the chemical potentials of $\mathrm{O_2}$ are equal on the myoglobin and in solution:
+\[
+\mu(\mathrm{MbO_2})=\mu(\mathrm{O_2});\qquad\lambda(\mathrm{MbO_2})=\lambda(\mathrm{O_2})
+\tag{67}\]
+where $\lambda\equiv\exp(\mu/\tau)$. From Chapter~3 we find the value of $\lambda$ in terms of the gas pressure by the relation
+\[
+\lambda=n/\nQ=p/\tau\nQ.
+\tag{68}\]
+We assume the ideal gas result applies to $\mathrm{O_2}$ in solution. At constant temperature $\lambda(\mathrm{O_2})$ is directly proportional to the pressure $p$.
+
+The fraction $f$ of Mb occupied by $\mathrm{O_2}$ is found from (66) to be
+\[
+f=\frac{\lambda\exp(-\eps/\tau)}{1+\lambda\exp(-\eps/\tau)}=\frac{1}{\lambda^{-1}\exp(\eps/\tau)+1},
+\tag{69}\]
+% Source PDF 160
+\origpage{142}%
+% Source PDF 161
+\origpage{143}%
+which is the same as the Fermi-Dirac distribution function derived in Chapter~7. We substitute (68) in (69) to obtain
+\[
+f=\frac{1}{(\nQ\tau/p)\exp(\eps/\tau)+1}=\frac{p}{\nQ\tau\exp(\eps/\tau)+p},
+\tag{70}\]
+or, with $p_0\equiv\nQ\tau\exp(\eps/\tau)$,
+\[
+\boxed{f=\frac{p}{p_0+p},}
+\tag{71}\]
+where $p_0$ is constant with respect to pressure, but depends on the temperature. The result (71) is known as the \textbf{Langmuir adsorption isotherm} when used to describe the adsorption of gases on the surfaces of solids.
+\end{example}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig5-10}
+  \caption{Adsorption of an $\mathrm{O_2}$ by a heme, where $\eps$ is the energy of an adsorbed $\mathrm{O_2}$ relative to an $\mathrm{O_2}$ at infinite separation from the site. If energy must be supplied to detach the $\mathrm{O_2}$ from the heme, then $\eps$ will be negative.}\label{fig:5.10}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig5-11}
+  \caption{The reaction of a myoglobin (Mb) molecule with oxygen may be viewed as the adsorption of a molecule of $\mathrm{O_2}$ at a site on the large myoglobin molecule. The results follow a Langmuir isotherm quite accurately. Each myoglobin molecule can adsorb one $\mathrm{O_2}$ molecule. These curves show the fraction of myoglobin with adsorbed $\mathrm{O_2}$ as a function of the partial pressure of $\mathrm{O_2}$. The curves are for human myoglobin in solution. Myoglobin is found in muscles; it is responsible for the color of steak. After A.~Rossi-Fanelli and E.~Antonini, Archives of Biochemistry and Biophysics \textbf{77}, 478 (1958).}\label{fig:5.11}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig5-12}
+  \caption{Saturation curves of $\mathrm{O_2}$ bound to myoglobin (Mb) and hemoglobin (Hb) molecules in solution in water. The partial pressure of $\mathrm{O_2}$ is plotted as the horizontal axis. The vertical axis gives the fraction of the molecules of Mb which has one bound $\mathrm{O_2}$ molecule, or the fraction of the strands of Hb which have one bound $\mathrm{O_2}$ molecule. Hemoglobin has a much larger change in oxygen content in the pressure range between the arteries and the veins. This circumstance facilitates the action of the heart, viewed as a pump. The curve for myoglobin has the predicted form for the reaction $\mathrm{Mb+O_2\leftrightarrow MbO_2}$. The curve for hemoglobin has a different form because of interactions between $\mathrm{O_2}$ molecules bound to the four strands of the Hb molecule. The drawing is after J.~S. Fruton and S.~Simmonds, \emph{General biochemistry}, Wiley, 1961.}\label{fig:5.12}
+\end{figure}
+
+\begin{example}[Impurity Atom Ionization in a Semiconductor]{Impurity atom ionization in a semiconductor}
+Atoms of numerous chemical elements when present as impurities in a semiconductor may lose an electron by ionization to the conduction band of the semiconductor crystal. In the conduction band the electron moves about much as if it were a free particle, and the electron gas in the conduction band may often be treated as an ideal gas. The impurity atoms are small systems $\sys$ in thermal and diffusive equilibrium with the large reservoir formed by the rest of the semiconductor: the atoms exchange electrons and energy with the semiconductor.
+
+Let $I$ be the ionization energy of the impurity atom. We suppose that one, but only one, electron can be bound to an impurity atom; either orientation $\up$ or $\dn$ of the electron spin is accessible. Therefore the system $\sys$ has three allowed states---one without an electron, one with an electron attached with spin $\up$, and one with an electron attached with spin $\dn$. When $\sys$ has zero electrons, the impurity atom is ionized. We choose the zero of energy of $\sys$ as this state; the other two states therefore have the common energy $\eps=-I$. The accessible states of $\sys$ are summarized below.
+\begin{center}
+\begin{tabular}{c@{\hspace{2.5em}}l@{\hspace{2.5em}}c@{\hspace{2em}}r}
+\emph{State number} & \multicolumn{1}{c@{\hspace{2.5em}}}{\emph{Description}} & $N$ & $\eps$\ \ \\[.6ex]
+1 & Electron detached & 0 & 0\\
+2 & Electron attached, spin $\up$ & 1 & $-I$\\
+3 & Electron attached, spin $\dn$ & 1 & $-I$
+\end{tabular}
+\end{center}
+The Gibbs sum is given by
+\[
+\gsum=1+2\exp[(\mu+I)/\tau].
+\tag{72}\]
+% Source PDF 162
+\origpage{144}%
+The probability that $\sys$ is ionized ($N=0$) is
+\[
+P(\text{ionized})=P(0,0)=\frac1\gsum=\frac{1}{1+2\exp[(\mu+I)/\tau]}.
+\tag{73}\]
+The probability that $\sys$ is neutral (un-ionized) is
+\[
+P(\text{neutral})=P(1\up,-I)+P(1\dn,-I),
+\tag{74}\]
+which is just $1-P(0,0)$.
+\end{example}
+
+\section{Summary}
+
+\begin{summary}
+\item The chemical potential is defined as $\mu(\tau,V,N)\equiv(\partial F/\partial N)_{\tau,V}$ and may also be found from $\mu=(\partial U/\partial N)_{\sigma,V}=-\tau(\partial\sigma/\partial N)_{U,V}$. Two systems are in diffusive equilibrium if $\mu_1=\mu_2$.
+\item The chemical potential is made up of two parts, external and internal. The external part is the potential energy of a particle in an external field of force. The internal part is of thermal origin; for an ideal monatomic gas $\mu(\text{int})=\tau\log(n/\nQ)$, where $n$ is the concentration and $\nQ\equiv(M\tau/2\pi\hbar^2)^{3/2}$ is the quantum concentration.
+\item The Gibbs factor
+\[
+P(N,\eps_s)=\exp[(N\mu-\eps_s)/\tau]/\gsum
+\]
+gives the probability that a system at chemical potential $\mu$ and temperature $\tau$ will have $N$ particles and be in a quantum state $s$ of energy $\eps_s$.
+\item The Gibbs sum
+\[
+\gsum\equiv\sum_{\mathrm{ASN}}\exp[(N\mu-\eps_{s(N)})/\tau]
+\]
+is taken over all states for all numbers of particles.
+\item The absolute activity $\lambda$ is defined by $\lambda\equiv\exp(\mu/\tau)$.
+\item The thermal average number of particles is
+\[
+\av N=\lambda\pd{}\lambda\log\gsum.
+\]
+\end{summary}
+
+% Source PDF 163
+\section{Problems}
+\origpage{145}%
+
+\problem{Centrifuge}
+A circular cylinder of radius $R$ rotates about the long axis with angular velocity $\omega$. The cylinder contains an ideal gas of atoms of mass $M$ at temperature $\tau$. Find an expression for the dependence of the concentration $n(r)$ on the radial distance $r$ from the axis, in terms of $n(0)$ on the axis. Take $\mu$ as for an ideal gas.
+
+\problem[Molecules in the Earth's Atmosphere]{Molecules in the Earth's atmosphere}
+If $n$ is the concentration of molecules at the surface of the Earth, $M$ the mass of a molecule, and $g$ the gravitational acceleration at the surface, show that at constant temperature the total number of molecules in the atmosphere is
+\[
+N=4\pi n(R)\exp(-MgR/\tau)\int_R^\infty dr\,r^2\exp(MgR^2/r\tau),
+\tag{75}\]
+with $r$ measured from the center of the Earth; here $R$ is the radius of the Earth. The integral diverges at the upper limit, so that $N$ cannot be bounded and the atmosphere cannot be in equilibrium. Molecules, particularly light molecules, are always escaping from the atmosphere.
+
+\problem[Potential Energy of Gas in a Gravitational Field]{Potential energy of gas in gravitational field}
+Consider a column of atoms each of mass $M$ at temperature $\tau$ in a uniform gravitational field $g$. Find the thermal average potential energy per atom. The thermal average kinetic energy density is independent of height. Find the total heat capacity per atom. The total heat capacity is the sum of contributions from the kinetic energy and from the potential energy. Take the zero of the gravitational energy at the bottom $h=0$ of the column. Integrate from $h=0$ to $h=\infty$.
+
+\problem[Active Transport]{Active transport}
+The concentration of potassium $\mathrm{K^+}$ ions in the internal sap of a plant cell (for example, a fresh water alga) may exceed by a factor of $10^4$ the concentration of $\mathrm{K^+}$ ions in the pond water in which the cell is growing. The chemical potential of the $\mathrm{K^+}$ ions is higher in the sap because their concentration $n$ is higher there. Estimate the difference in chemical potential at 300\,K and show that it is equivalent to a voltage of 0.24\,V across the cell wall. Take $\mu$ as for an ideal gas. Because the values of the chemical potentials are different, the ions in the cell and in the pond are not in diffusive equilibrium. The plant cell membrane is highly impermeable to the passive leakage of ions through it. Important questions in cell physics include these: How is the high concentration of ions built up within the cell? How is metabolic energy applied to energize the active ion transport?
+
+\problem[Magnetic Concentration]{Magnetic concentration}
+Determine the ratio $m/\tau$ for which Figure~5.6 is drawn. If $T=300$\,K, how many Bohr magnetons $\mu_B\equiv e\hbar/2mc$ would the particles contain to give a magnetic concentration effect of the magnitude shown?
+
+% Source PDF 164
+\origpage{146}%
+\problem[Gibbs Sum for a Two Level System]{Gibbs sum for a two level system}
+(a) Consider a system that may be unoccupied with energy zero or occupied by one particle in either of two states, one of energy zero and one of energy $\eps$. Show that the Gibbs sum for this system is
+\[
+\gsum=1+\lambda+\lambda\exp(-\eps/\tau).
+\tag{76}\]
+Our assumption excludes the possibility of one particle in each state at the same time. Notice that we include in the sum a term for $N=0$ as a particular state of a system of a variable number of particles.
+
+(b) Show that the thermal average occupancy of the system is
+\[
+\av N=\frac{\lambda+\lambda\exp(-\eps/\tau)}{\gsum}.
+\tag{77}\]
+
+(c) Show that the thermal average occupancy of the state at energy $\eps$ is
+\[
+\av{N(\eps)}=\lambda\exp(-\eps/\tau)/\gsum.
+\tag{78}\]
+
+(d) Find an expression for the thermal average energy of the system.
+
+(e) Allow the possibility that the orbital at 0 and at $\eps$ may be occupied each by one particle at the same time; show that
+\[
+\gsum=1+\lambda+\lambda\exp(-\eps/\tau)+\lambda^2\exp(-\eps/\tau)=(1+\lambda)[1+\lambda\exp(-\eps/\tau)].
+\tag{79}\]
+Because $\gsum$ can be factored as shown, we have in effect two independent systems.
+
+\problem[States of Positive and Negative Ionization]{States of positive and negative ionization}
+Consider a lattice of fixed hydrogen atoms; suppose that each atom can exist in four states:
+\begin{center}\small
+\begin{tabular}{l@{\hspace{2.5em}}c@{\hspace{2.5em}}r}
+\multicolumn{1}{c@{\hspace{2.5em}}}{\emph{State}} & \emph{Number of electrons} & \emph{Energy}\\[.6ex]
+Ground & 1 & $-\half\Delta$\\
+Positive ion & 0 & $-\half\delta$\\
+Negative ion & 2 & $\half\delta$\\
+Excited & 1 & $\half\Delta$
+\end{tabular}
+\end{center}
+Find the condition that the average number of electrons per atom be unity. The condition will involve $\delta$, $\lambda$, and $\tau$.
+
+\problem[Carbon Monoxide Poisoning]{Carbon monoxide poisoning}
+In carbon monoxide poisoning the CO replaces the $\mathrm{O_2}$ adsorbed on hemoglobin (Hb) molecules in the blood. To show the effect, consider a model for which each adsorption site on a heme may be vacant or may be occupied either with energy $\eps_A$ by one molecule $\mathrm{O_2}$ or with energy $\eps_B$ by one molecule CO. Let $N$ fixed heme sites be in equilibrium with
+% Source PDF 165
+\origpage{147}%
+$\mathrm{O_2}$ and CO in the gas phases at concentrations such that the activities are $\lambda(\mathrm{O_2})=1\times10^{-5}$ and $\lambda(\mathrm{CO})=1\times10^{-7}$, all at body temperature $37\degC$. Neglect any spin multiplicity factors. (a) First consider the system in the absence of CO. Evaluate $\eps_A$ such that 90 percent of the Hb sites are occupied by $\mathrm{O_2}$. Express the answer in eV per $\mathrm{O_2}$. (b) Now admit the CO under the specified conditions. Find $\eps_B$ such that only 10 percent of the Hb sites are occupied by $\mathrm{O_2}$.
+
+\problem[Adsorption of \texorpdfstring{$\mathrm{O_2}$}{O2} in a Magnetic Field]{Adsorption of $\mathbf{O_2}$ in a magnetic field}
+Suppose that at most one $\mathrm{O_2}$ can be bound to a heme group (see Problem~8), and that when $\lambda(\mathrm{O_2})=10^{-5}$ we have 90 percent of the hemes occupied by $\mathrm{O_2}$. Consider $\mathrm{O_2}$ as having a spin of 1 and a magnetic moment of 1\,$\mu_B$. How strong a magnetic field is needed to change the adsorption by 1 percent at $T=300$\,K? (The Gibbs sum in the limit of zero magnetic field will differ from that of Problem~8 because there the spin multiplicity of the bound state was neglected.)
+
+\problem[Concentration Fluctuations]{Concentration fluctuations}
+The number of particles is not constant in a system in diffusive contact with a reservoir. We have seen that
+\[
+\av N=\frac\tau\gsum\pdc\gsum\mu{\tau,V},
+\tag{80}\]
+from (59). (a) Show that
+\[
+\av{N^2}=\frac{\tau^2}{\gsum}\pdd\gsum\mu.
+\tag{81}\]
+The mean-square deviation $\av{(\Delta N)^2}$ of $N$ from $\av N$ is defined by
+\begin{gather*}
+\av{(\Delta N)^2}=\av{(N-\av N)^2}=\av{N^2}-2\av N\av N+\av N^2=\av{N^2}-\av N^2;\\
+\av{(\Delta N)^2}=\tau^2\left[\frac1\gsum\pdd\gsum\mu-\frac{1}{\gsum^2}\left(\pd\gsum\mu\right)^2\right].\tag{82}
+\end{gather*}
+(b) Show that this may be written as
+\[
+\av{(\Delta N)^2}=\tau\partial\av N/\partial\mu.
+\tag{83}\]
+In Chapter~6 we apply this result to the ideal gas to find that
+\[
+\frac{\av{(\Delta N)^2}}{\av N^2}=\frac{1}{\av N}
+\tag{84}\]
+is the mean square fractional fluctuation in the population of an ideal gas in diffusive contact with a reservoir. If $\av N$ is of the order of $10^{20}$ atoms, then the
+% Source PDF 166
+\origpage{148}%
+fractional fluctuation is exceedingly small. In such a system the number of particles is well defined even though it cannot be rigorously constant because diffusive contact is allowed with the reservoir. When $\av N$ is low, this relation can be used in the experimental determination of the molecular weight of large molecules such as DNA of MW $10^8-10^{10}$; see M.~Weissman, H.~Schindler, and G.~Feher, Proc. Nat. Acad. Sci. \textbf{73}, 2776 (1976).
+
+\problem[Equivalent Definition of Chemical Potential]{Equivalent definition of chemical potential}
+The chemical potential was defined by (5) as $(\partial F/\partial N)_{\tau,V}$. An equivalent expression listed in Table~5.1 is
+\[
+\mu=(\partial U/\partial N)_{\sigma,V}.
+\tag{85}\]
+Prove that this relation, which was used by Gibbs to define $\mu$, is equivalent to the definition (5) that we have adopted. It will be convenient to make use of the results (31) and (35). Our reasons for treating (5) as the definition of $\mu$, and (85) as a mathematical consequence, are two-fold. In practice, we need the chemical potential more often as a function of the temperature $\tau$ than as a function of the entropy $\sigma$. Operationally, a process in which a particle is added to a system while the temperature of the system is kept constant is a more natural process than one in which the entropy is kept constant: Adding a particle to a system at a finite temperature tends to increase its entropy unless we can keep each system of the ensemble in a definite, although new, quantum state. There is no natural laboratory process by which this can be done. Hence the definition (5) or (6), in which the chemical potential is expressed as the change in free energy per added particle under conditions of constant temperature, is operationally the simpler. We point out that (85) will not give $U=\mu N$ on integration, because $\mu(N,\sigma,V)$ is a function of $N$; compare with (9.13).
+
+\problem[Ascent of Sap in Trees]{Ascent of sap in trees}
+Find the maximum height to which water may rise in a tree under the assumption that the roots stand in a pool of water and the uppermost leaves are in air containing water vapor at a relative humidity $r=0.9$. The temperature is $25\degC$. If the relative humidity is $r$, the actual concentration of water vapor in the air at the uppermost leaves is $rn_0$, where $n_0$ is the concentration in the saturated air that stands immediately above the pool of water.
+
+\problem[Isentropic Expansion]{Isentropic expansion}
+(a) Show that the entropy of an ideal gas can be expressed as a function only of the orbital occupancies. (b) From this result show that $\tau V^{2/3}$ is constant in an isentropic expansion of an ideal monatomic gas.
+
+\problem[Multiple Binding of \texorpdfstring{$\mathrm{O_2}$}{O2}]{Multiple binding of $\mathbf{O_2}$}
+A hemoglobin molecule can bind four $\mathrm{O_2}$ molecules. Assume that $\eps$ is the energy of each bound $\mathrm{O_2}$, relative to $\mathrm{O_2}$ at rest at infinite distance. Let $\lambda$ denote the absolute activity $\exp(\mu/\tau)$ of the free $\mathrm{O_2}$ (in solution). (a) What is the probability that one and only one $\mathrm{O_2}$ is adsorbed on a
+% Source PDF 167
+\origpage{149}%
+hemoglobin molecule? Sketch the result qualitatively as a function of $\lambda$. (b) What is the probability that four and only four $\mathrm{O_2}$ are adsorbed? Sketch this result also.
+
+\problem[External Chemical Potential]{External chemical potential}
+Consider a system at temperature $\tau$, with $N$ atoms of mass $M$ in volume $V$. Let $\mu(0)$ denote the value of the chemical potential at the surface of the earth. (a) Prove carefully and honestly that the value of the total chemical potential for the identical system when translated to altitude $h$ is
+\[
+\mu(h)=\mu(0)+Mgh,
+\]
+where $g$ is the acceleration of gravity. (b) Why is this result different from that applicable to the barometric equation of an isothermal atmosphere?

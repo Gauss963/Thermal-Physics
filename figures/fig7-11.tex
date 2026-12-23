@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>={Latex[length=2mm,width=1.5mm]}]
+\begin{axis}[book,width=8.4cm,height=8.4cm,xmin=0,xmax=1,ymin=0,ymax=1,xtick={0,.2,.4,.6,.8,1},xticklabels={0,0.2,0.4,0.6,0.8,1.0},ytick={0,.2,.4,.6,.8,1},yticklabels={0,0.2,0.4,0.6,0.8,1.0},grid=major,clip=false,
+  xlabel={$\tau/\tau_E\longrightarrow$}]
+\addplot[curve] coordinates {(0,1)(0.04,0.992)(0.08,0.9774)(0.12,0.9584)(0.16,0.936)(0.2,0.9106)(0.24,0.8824)(0.28,0.8518)(0.32,0.819)(0.36,0.784)(0.4,0.747)(0.44,0.7081)(0.48,0.6674)(0.52,0.625)(0.56,0.5809)(0.6,0.5352)(0.64,0.488)(0.68,0.4393)(0.72,0.3891)(0.76,0.3374)(0.8,0.2845)(0.84,0.2301)(0.88,0.1745)(0.92,0.1176)(0.96,0.0594)(1,0)};
+\addplot[curve2] coordinates {(0,0)(0.04,0.008)(0.08,0.02263)(0.12,0.04157)(0.16,0.064)(0.2,0.08944)(0.24,0.1176)(0.28,0.1482)(0.32,0.181)(0.36,0.216)(0.4,0.253)(0.44,0.2919)(0.48,0.3326)(0.52,0.375)(0.56,0.4191)(0.6,0.4648)(0.64,0.512)(0.68,0.5607)(0.72,0.6109)(0.76,0.6626)(0.8,0.7155)(0.84,0.7699)(0.88,0.8255)(0.92,0.8824)(0.96,0.9406)(1,1)};
+\addplot[curve3] coordinates {(0,1)(1,1)};
+\begin{scope}[every node/.style={fill=white,inner sep=1.5pt}]
+\draw[->] (axis cs:.3,.905) node[right] {$\dfrac{N_0}{N}$}--(axis cs:.245,.885);
+\draw[->] (axis cs:.72,.93)--(axis cs:.75,.995); \node at (axis cs:.7,.885) {$\dfrac{N_0+N_e}{N}$};
+\draw[->] (axis cs:.71,.71)--(axis cs:.762,.672); \node at (axis cs:.67,.72) {$\dfrac{N_e}{N}$};
+\draw[->] (axis cs:.38,.66)--(axis cs:.452,.695); \node[align=center] at (axis cs:.27,.67) {Superfluid\\ component};
+\draw[->] (axis cs:.42,.355)--(axis cs:.485,.34); \node[align=center] at (axis cs:.29,.33) {Normal fluid\\ component};
+\end{scope}
+\end{axis}
+\end{tikzpicture}

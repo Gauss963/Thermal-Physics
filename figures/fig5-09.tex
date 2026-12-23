@@ -1,0 +1,14 @@
+\begin{tikzpicture}[font=\small]
+\begin{scope}[shift={(0,0)}]
+\draw[box body] (0,0) rectangle (3.5,3.3);
+\node at (1.75,2.95) {$\res$}; \node at (1.75,2.3) {Particles $N_0-N_1$}; \node at (1.75,1.6) {Energy $U_0-\eps_1$}; \node at (1.75,.9) {$g(N_0-N_1,U_0-\eps_1)$};
+\draw[second,fill=ForceRed!8] (4.2,1.65) circle (.7); \node[align=center] at (4.2,1.65) {$\sys$\\ State 1};
+\node[align=left,right] at (3.7,.45) {Particles $N_1$\\ Energy $\eps_1$}; \node at (2.6,-.5) {(a)};
+\end{scope}
+\begin{scope}[shift={(6.6,0)}]
+\draw[box body] (0,0) rectangle (3.5,3.3);
+\node at (1.75,2.95) {$\res$}; \node at (1.75,2.3) {Particles $N_0-N_2$}; \node at (1.75,1.6) {Energy $U_0-\eps_2$}; \node at (1.75,.9) {$g(N_0-N_2,U_0-\eps_2)$};
+\draw[second,fill=ForceRed!8] (4.2,1.65) circle (.7); \node[align=center] at (4.2,1.65) {$\sys$\\ State 2};
+\node[align=left,right] at (3.7,.45) {Particles $N_2$\\ Energy $\eps_2$}; \node at (2.6,-.5) {(b)};
+\end{scope}
+\end{tikzpicture}

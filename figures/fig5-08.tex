@@ -1,0 +1,6 @@
+\begin{tikzpicture}[font=\small]
+\draw[insulation] (-.2,-.2) rectangle (6.4,5); \draw[profile,fill=white] (0,0) rectangle (6.2,4.8);
+\draw[box body] (1,1.1) rectangle (3.5,3.7); \node[align=center] at (2.25,2.4) {Reservoir\\ $\res$};
+\draw[second,fill=ForceRed!8] (4.2,2.4) circle (.7); \node[align=center] at (4.2,2.4) {System\\ $\sys$};
+\draw[->] (3.4,.45) node[right] {Insulation} to[out=180,in=70] (2.8,-.08);
+\end{tikzpicture}

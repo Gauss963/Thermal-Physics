@@ -1,0 +1,605 @@
+% Source PDF 105
+\chapter[Thermal Radiation and Planck Distribution]{Thermal Radiation\\ and Planck Distribution}
+\origpage{87}%
+\chaptertoc
+
+% Source PDF 106
+\origpage{88}%
+\begin{epigraphs}
+[We consider] the distribution of the energy $U$ among $N$ oscillators of frequency $\nu$. If $U$ is viewed as divisible without limit, then an infinite number of distributions are possible. We consider however---and this is the essential point of the whole calculation---$U$ as made up of an entirely determined number of finite equal parts, and we make use of the natural constant $h=6.55\times10^{-27}$ erg-sec. This constant when multiplied by the common frequency $\nu$ of the oscillators gives the element of energy $\eps$ in ergs\,\ldots.
+\epiby{M. Planck}
+\end{epigraphs}
+
+% Source PDF 107
+\origpage{89}%
+\section{Planck Distribution Function}
+
+The Planck distribution describes the spectrum of the electromagnetic radiation in thermal equilibrium within a cavity. Approximately, it describes the emission spectrum of the Sun or of metal heated by a welding torch. The Planck distribution was the first application of quantum thermal physics. Thermal electromagnetic radiation is often called black body radiation. The Planck distribution also describes the thermal energy spectrum of lattice vibrations in an elastic solid.
+
+The word ``mode'' characterizes a particular oscillation amplitude pattern in the cavity or in the solid. We shall always refer to $\omega=2\pi f$ as the frequency of the radiation. The characteristic feature of the radiation problem is that a mode of oscillation of frequency $\omega$ may be excited only in units of the quantum of energy $\hbar\omega$. The energy $\eps_s$ of the state with $s$ quanta in the mode is
+\[
+\eps_s=s\hbar\omega,
+\tag{1}\]
+where $s$ is zero or any positive integer (Figure~4.1). We omit the zero point energy $\half\hbar\omega$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig4-01}
+  \caption{States of an oscillator that represents a mode of frequency $\omega$ of an electromagnetic field. When the oscillator is in the orbital of energy $s\hbar\omega$, the state is equivalent to $s$ photons in the mode.}\label{fig:4.1}
+\end{figure}
+
+These energies are the same as the energies of a quantum harmonic oscillator of frequency $\omega$, but there is a difference between the concepts. A harmonic
+% Source PDF 108
+\origpage{90}%
+oscillator is a localized oscillator, whereas the electric and magnetic energy of an electromagnetic cavity mode is distributed throughout the interior of the cavity (Figure~4.2). For both problems the energy eigenvalues are integral multiples of $\hbar\omega$, and this is the reason for the similarity in the thermal physics of the two problems. The language used to describe an excitation is different: $s$ for the oscillator is called the quantum number, and $s$ for the quantized electromagnetic mode is called the number of photons in the mode.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig4-02}
+  \caption{Representation in one dimension of two electromagnetic modes $a$ and $b$, of frequency $\omega_a$ and $\omega_b$. The amplitude of the electromagnetic field is suggested in the figures for one photon and two photon occupancy of each mode.}\label{fig:4.2}
+\end{figure}
+
+We first calculate the thermal average of the number of photons in a mode, when these photons are in thermal equilibrium with a reservoir at a temperature $\tau$. The partition function (3.10) is the sum over the states (1):
+\[
+Z=\sum_{s=0}^{\infty}\exp(-s\hbar\omega/\tau).
+\tag{2}\]
+This sum is of the form $\sum x^s$, with $x\equiv\exp(-\hbar\omega/\tau)$. Because $x$ is smaller than 1, the infinite series may be summed and has the value $1/(1-x)$, whence
+\[
+Z=\frac{1}{1-\exp(-\hbar\omega/\tau)}.
+\tag{3}\]
+% Source PDF 109
+\origpage{91}%
+The probability that the system is in the state $s$ of energy $s\hbar\omega$ is given by the Boltzmann factor:
+\[
+P(s)=\frac{\exp(-s\hbar\omega/\tau)}{Z}.
+\tag{4}\]
+The thermal average value of $s$ is
+\[
+\av s=\sum_{s=0}^{\infty}sP(s)=Z^{-1}\sum s\exp(-s\hbar\omega/\tau).
+\tag{5}\]
+With $y\equiv\hbar\omega/\tau$, the summation on the right-hand side has the form:
+\begin{align*}
+\sum s\exp(-sy)&=-\frac{d}{dy}\sum\exp(-sy)\\
+&=-\frac{d}{dy}\left(\frac{1}{1-\exp(-y)}\right)=\frac{\exp(-y)}{[1-\exp(-y)]^2}.
+\end{align*}
+From (3) and (5) we find
+\[
+\av s=\frac{\exp(-y)}{1-\exp(-y)},
+\]
+or
+\[
+\boxed{\av s=\frac{1}{\exp(\hbar\omega/\tau)-1}.}
+\tag{6}\]
+This is the \textbf{Planck distribution function} for the thermal average number of photons (Figure~4.3) in a single mode of frequency $\omega$. Equally, it is the average number of phonons in the mode. The result applies to any kind of wave field with energy in the form of (1).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig4-03}
+  \caption{Planck distribution as a function of the reduced temperature $\tau/\hbar\omega$. Here $\av{s(\omega)}$ is the thermal average of the number of photons in the mode of frequency $\omega$. A plot of $\av{s(\omega)}+\half$ is also given, where $\half$ is the effective zero point occupancy of the mode; the dashed line is the classical asymptote. Note that we write $\av s+\half=\half\coth(\hbar\omega/2\tau)$.}\label{fig:4.3}
+\end{figure}
+
+\section{Planck Law and Stefan-Boltzmann Law}
+
+The thermal average energy in the mode is
+\[
+\av\eps=\av s\hbar\omega=\frac{\hbar\omega}{\exp(\hbar\omega/\tau)-1}.
+\tag{7}\]
+% Source PDF 110
+\origpage{92}%
+The high temperature limit $\tau\gg\hbar\omega$ is often called the classical limit. Here $\exp(\hbar\omega/\tau)$ may be approximated as $1+\hbar\omega/\tau+\cdots$, whence the classical average energy is
+\[
+\av\eps\simeq\tau.
+\tag{8}\]
+
+There is an infinite number of electromagnetic modes within any cavity. Each mode $n$ has its own frequency $\omega_n$. For radiation confined within a perfectly conducting cavity in the form of a cube of edge $L$, there is a set of modes of the form
+\begin{align*}
+E_x&=E_{x0}\sin\omega t\cos(n_x\pi x/L)\sin(n_y\pi y/L)\sin(n_z\pi z/L),\tag{9a}\\
+E_y&=E_{y0}\sin\omega t\sin(n_x\pi x/L)\cos(n_y\pi y/L)\sin(n_z\pi z/L),\tag{9b}\\
+E_z&=E_{z0}\sin\omega t\sin(n_x\pi x/L)\sin(n_y\pi y/L)\cos(n_z\pi z/L).\tag{9c}
+\end{align*}
+Here $E_x$, $E_y$ and $E_z$ are the three electric field components, and $E_{x0}$, $E_{y0}$ and $E_{z0}$ are the corresponding amplitudes. The three components are not independent, because the field must be divergence-free:
+\[
+\operatorname{div}\vect E=\pd{E_x}{x}+\pd{E_y}{y}+\pd{E_z}{z}=0.
+\tag{10}\]
+% Source PDF 111
+\origpage{93}%
+When we insert (9) into (10) and drop all common factors, we find the condition
+\[
+E_{x0}n_x+E_{y0}n_y+E_{z0}n_z=\vect E_0\cdot\vect n=0.
+\tag{11}\]
+This states that the field vectors must be perpendicular to the vector $\vect n$ with the components $n_x$, $n_y$ and $n_z$, so that the electromagnetic field in the cavity is a transversely polarized field. The polarization direction is defined as the direction of $\vect E_0$.
+
+For a given triplet $n_x$, $n_y$, $n_z$ we can choose two mutually perpendicular polarization directions, so that there are two distinct modes for each triplet $n_x$, $n_y$, $n_z$.
+
+On substitution of (9) in the wave equation
+\[
+c^2\left(\pdd{}{x}+\pdd{}{y}+\pdd{}{z}\right)E_z=\pdd{E_z}{t},
+\tag{12}\]
+with $c$ the velocity of light, we find
+\[
+c^2\pi^2(n_x{}^2+n_y{}^2+n_z{}^2)=\omega^2L^2.
+\tag{13}\]
+This determines the frequency $\omega$ of the mode in terms of the triplet of integers $n_x$, $n_y$, $n_z$. If we define
+\[
+n\equiv(n_x{}^2+n_y{}^2+n_z{}^2)^{1/2},
+\tag{14}\]
+then the frequencies are of the form
+\[
+\omega_n=n\pi c/L.
+\tag{15}\]
+
+The total energy of the photons in the cavity is, from (7),
+\[
+U=\sum_n\av{\eps_n}=\sum_n\frac{\hbar\omega_n}{\exp(\hbar\omega_n/\tau)-1}.
+\tag{16}\]
+The sum is over the triplet of integers $n_x$, $n_y$, $n_z$. Positive integers alone will describe all independent modes of the form (9). We replace the sum over $n_x$, $n_y$, $n_z$ by an integral over the volume element $dn_x\,dn_y\,dn_z$ in the space of the mode indices. That is, we set
+\[
+\sum_n(\cdots)=\tfrac18\int_0^\infty4\pi n^2\,dn(\cdots),
+\tag{17}\]
+% Source PDF 112
+\origpage{94}%
+where the factor $\tfrac18=(\half)^3$ arises because only the positive octant of the space is involved. We now multiply the sum or integral by a factor of 2 because there are two independent polarizations of the electromagnetic field (two independent sets of cavity modes). Thus
+\begin{align*}
+U&=\pi\int_0^\infty dn\,n^2\,\frac{\hbar\omega_n}{\exp(\hbar\omega_n/\tau)-1}\\
+&=(\pi^2\hbar c/L)\int_0^\infty dn\,n^3\,\frac{1}{\exp(\hbar cn\pi/L\tau)-1},\tag{18}
+\end{align*}
+with (15) for $\omega_n$. Standard practice is to transform the definite integral to one over a dimensionless variable. We set $x\equiv\pi\hbar cn/L\tau$, and (18) becomes
+\[
+U=(\pi^2\hbar c/L)(\tau L/\pi\hbar c)^4\int_0^\infty dx\,\frac{x^3}{\exp x-1}.
+\tag{19}\]
+The definite integral has the value $\pi^4/15$; it is found in good standard tables such as Dwight (cited in the general references). The energy per unit volume is
+\[
+\boxed{\frac UV=\frac{\pi^2}{15\hbar^3c^3}\,\tau^4,}
+\tag{20}\]
+with the volume $V=L^3$. The result that the radiant energy density is proportional to the fourth power of the temperature is known as the \textbf{Stefan-Boltzmann law of radiation}.
+
+For many applications of this theory we decompose (20) into the spectral density of the radiation. The spectral density is defined as the energy per unit volume per unit frequency range, and is denoted as $u_\omega$. We can find $u_\omega$ from (18) rewritten in terms of $\omega$:
+\[
+U/V=\int d\omega\,u_\omega=\frac{\hbar}{\pi^2c^3}\int d\omega\,\frac{\omega^3}{\exp(\hbar\omega/\tau)-1},
+\tag{21}\]
+so that the spectral density is
+\[
+\boxed{u_\omega=\frac{\hbar}{\pi^2c^3}\,\frac{\omega^3}{\exp(\hbar\omega/\tau)-1}.}
+\tag{22}\]
+% Source PDF 113
+\origpage{95}%
+This result is the \textbf{Planck radiation law}; it gives the frequency distribution of thermal radiation (Figure~4.4). Quantum theory began here.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig4-04}
+  \caption{Plot of $x^3/(e^x-1)$ with $x\equiv\hbar\omega/\tau$. This function is involved in the Planck radiation law for the spectral density $u_\omega$. The temperature of a black body may be found from the frequency $\omega_{\max}$ at which the radiant energy density is a maximum, per unit frequency range. This frequency is directly proportional to the temperature.}\label{fig:4.4}
+\end{figure}
+
+The entropy of the thermal photons can be found from the relation (3.34a) at constant volume: $d\sigma=dU/\tau$, whence from (20),
+\[
+d\sigma=\frac{4\pi^2V}{15\hbar^3c^3}\,\tau^2\,d\tau.
+\]
+Thus the entropy is
+\[
+\sigma(\tau)=(4\pi^2V/45)(\tau/\hbar c)^3.
+\tag{23}\]
+The constant of integration is zero, from (3.55) and the relation between $F$ and $\sigma$.
+% Source PDF 114
+\origpage{96}%
+A process carried out at constant photon entropy will have $V\tau^3=\text{constant}$.
+
+The measurement of high temperatures depends on the flux of radiant energy from a small hole in the wall of a cavity maintained at the temperature of interest. Such a hole is said to radiate as a black body---which means that the radiation emission is characteristic of a thermal equilibrium distribution. The energy flux density $J_U$ is defined as the rate of energy emission per unit area. The flux density is of the order of the energy contained in a column of unit area and length equal to the velocity of light times the unit of time. Thus,
+\[
+J_U=[cU(\tau)/V]\times(\text{geometrical factor}).
+\tag{24}\]
+The geometrical factor is equal to $\tfrac14$; the derivation is the subject of Problem~15. The final result for the radiant energy flux is
+\[
+J_U=\frac{cU(\tau)}{4V}=\frac{\pi^2\tau^4}{60\hbar^3c^2},
+\tag{25}\]
+by use of (20) for the energy density $U/V$. The result is often written as
+\[
+J_U=\sigma_BT^4;
+\tag{26}\]
+the \textbf{Stefan-Boltzmann constant}
+\[
+\sigma_B\equiv\pi^2\kB{}^4/60\hbar^3c^2
+\tag{26a}\]
+has the value $5.670\times10^{-8}\unit{W\,m^{-2}\,K^{-4}}$ or $5.670\times10^{-5}\unit{erg\,cm^{-2}\,s^{-1}\,K^{-4}}$. (Here $\sigma_B$ is not the entropy.) A body that radiates at this rate is said to radiate as a black body. A small hole in a cavity whose walls are in thermal equilibrium at temperature $T$ will radiate as a black body at the rate given in (26). The rate is independent of the physical constitution of the walls of the cavity and depends only on the temperature.
+
+\subsection{Emission and Absorption: Kirchhoff Law}
+
+The ability of a surface to emit radiation is proportional to the ability of the surface to absorb radiation. We demonstrate this relation, first for a black body or black surface and, second, for a surface with arbitrary properties. An object is defined to be black in a given frequency range if all electromagnetic radiation incident upon it in that range is absorbed. By this definition a hole in a cavity is black if the hole is small enough that radiation incident through the hole will
+% Source PDF 115
+\origpage{97}%
+reflect enough times from the cavity walls to be absorbed in the cavity with negligible loss back through the hole.
+
+The radiant energy flux density $J_U$ from a black surface at temperature $\tau$ is equal to the radiant energy flux density $J_U$ emitted from a small hole in a cavity at the same temperature. To prove this, let us close the hole with the black surface, hereafter called the object. In thermal equilibrium the thermal average energy flux from the black object to the interior of the cavity must be equal, but opposite, to the thermal average energy flux from the cavity to the black object.
+
+We prove the following: If a non-black object at temperature $\tau$ absorbs a fraction $a$ of the radiation incident upon it, the radiation flux emitted by the object will be $a$ times the radiation flux emitted by a black body at the same temperature. Let $a$ denote the \textbf{absorptivity} and $e$ the \textbf{emissivity}, where the emissivity is defined so that the radiation flux emitted by the object is $e$ times the flux emitted by a black body at the same temperature. The object must emit at the same rate as it absorbs if equilibrium is to be maintained. It follows that $a=e$. This is the \textbf{Kirchhoff law}. For the special case of a perfect reflector, $a$ is zero, whence $e$ is zero. A perfect reflector does not radiate.
+
+The arguments can be generalized to apply to the radiation at any frequency, as between $\omega$ and $\omega+d\omega$. We insert a filter between the object and the hole in the black body. Let the filter reflect perfectly outside this frequency range, and let it transmit perfectly within this range. The flux equality arguments now apply to the transmitted spectral band, so that $a(\omega)=e(\omega)$ for any surface in thermal equilibrium.
+
+\subsection{Estimation of Surface Temperature}
+
+One way to estimate the surface temperature of a hot body such as a star is from the frequency at which the maximum emission of radiant energy takes place (see Figure~4.4). What this frequency is depends on whether we look at the energy flux per unit frequency range or per unit wavelength range. For $u_\omega$, the energy density per unit frequency range, the maximum is given from the Planck law, Eq.~(22), as
+\[
+\frac{d}{dx}\left(\frac{x^3}{\exp x-1}\right)=0,
+\]
+or
+\[
+3-3\exp(-x)=x.
+\]
+% Source PDF 116
+\origpage{98}%
+This equation may be solved numerically. The root is
+\[
+\hbar\omega_{\max}/\kB T=x_{\max}\simeq2.82,
+\tag{27}\]
+as in Figure~4.4.
+
+\begin{example}[Cosmic Black Body Background Radiation]{Cosmic black body background radiation}
+A major recent discovery is that the universe accessible to us is filled with radiation approximately like that of a black body at 2.9\,K. The existence of this radiation (Figure~4.5) is important evidence for big bang cosmological models which assume that the universe is expanding and cooling with time. This radiation is left over from an early epoch when the universe was composed primarily of electrons and protons at a temperature of about 4000\,K. The plasma of electrons and protons interacted strongly with electromagnetic radiation at all important frequencies, so that the matter and the black body radiation were in thermal equilibrium. By the time the universe had cooled to 3000\,K, the matter was primarily in the form of atomic hydrogen. This interacts with black body radiation only at the frequencies of the hydrogen spectral lines. Most of the black body radiation energy thus was effectively decoupled from the matter. Thereafter the radiation evolved with time in a very simple way: the photon gas was cooled by expansion at constant entropy to a temperature of 2.9\,K. The photon gas will remain at constant entropy if the frequency of each mode is lowered during the expansion of the universe with the number of photons in each mode kept constant. We show in (58) below that the entropy is constant if the number of photons in each mode is constant---the occupancies determine the entropy.
+
+After the decoupling the evolution of matter into heavier atoms (which are organized into galaxies, stars, and dust clouds) was more complicated than before decoupling. Electromagnetic radiation, such as starlight, radiated by the matter since the decoupling is superimposed on the cosmic black body radiation.
+\end{example}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig4-05}
+  \caption{Experimental measurements of the spectrum of the cosmic black body radiation. Observations of the flux were made with microwave heterodyne receivers at frequencies below the peak, were deduced from optical measurements of the spectrum of interstellar CN molecules near the peak, and were measured with a balloon-borne infrared spectrometer at frequencies above the peak. Courtesy of P.~L. Richards.}\label{fig:4.5}
+\end{figure}
+
+\section{Electrical Noise}
+
+As an important example of the Planck law in one dimension, we consider the spontaneous thermal fluctuations in voltage across a resistor. These fluctuations, which are called noise, were discovered by J.~B. Johnson and explained by H.~Nyquist.\fn{H.~Nyquist, Phys. Rev. \textbf{32}, 110 (1928); a deeper discussion is given by C.~Kittel, \emph{Elementary statistical physics}, Wiley, 1958, Sections 27--30.} The characteristic property of Johnson noise is that the mean-square noise voltage is proportional to the value of the resistance $R$, as shown by Figure~4.6. We shall see that $\av{V^2}$ is also directly proportional to the
+% Source PDF 117
+\origpage{99}%
+temperature $\tau$ and the bandwidth $\Delta f$ of the circuit. (This section presumes a knowledge of electromagnetic wave propagation at the intermediate level.)
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig4-06}
+  \caption{Voltage squared versus resistance for various kinds of conductors, including electrolytes. After J.~B. Johnson.}\label{fig:4.6}
+\end{figure}
+
+The Nyquist theorem gives a quantitative expression for the thermal noise voltage generated by a resistor in thermal equilibrium. The theorem is therefore needed in any estimate of the limiting signal-to-noise ratio of an experimental
+% Source PDF 118
+\origpage{100}%
+apparatus. In the original form the Nyquist theorem states that the mean square voltage across a resistor of resistance $R$ in thermal equilibrium at temperature $\tau$ is given by
+\[
+\boxed{\av{V^2}=4R\tau\,\Delta f,}
+\tag{28}\]
+where $\Delta f$ is the frequency\fn{In this section the word frequency refers to cycles per unit time, and not to radians per unit time.} bandwidth within which the voltage fluctuations are measured; all frequency components outside the given range are ignored. We show below that the thermal noise power per unit frequency range delivered by a resistor to a matched load is $\tau$; the factor 4 enters where it does because in the circuit of Figure~4.7, the power delivered to an arbitrary resistive load $R'$ is
+\[
+\av{I^2}R'=\frac{\av{V^2}R'}{(R+R')^2},
+\tag{29}\]
+which at match ($R'=R$) is $\av{V^2}/4R$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig4-07}
+  \caption{Equivalent circuit for a resistance $R$ with a generator of thermal noise that delivers power to a load $R'$. The current
+  $\displaystyle I=\frac{V}{R+R'}$, so that the mean power dissipated in the load is
+  $\displaystyle\mathscr P=\av{I^2}R'=\frac{\av{V^2}R'}{(R'+R)^2}$, which is a maximum with respect to $R'$ when $R'=R$. In this condition the load is said to be matched to the power supply. At match, $\mathscr P=\av{V^2}/4R$. The filter enables us to limit the frequency bandwidth under consideration; that is, the bandwidth to which the mean square voltage fluctuation applies.}\label{fig:4.7}
+\end{figure}
+
+% Source PDF 119
+\origpage{101}%
+Consider as in Figure~4.8 a lossless transmission line of length $L$ and characteristic impedance $Z_c=R$ terminated at each end by a resistance $R$. Thus the line is matched at each end, in the sense that all energy traveling down the line will be absorbed without reflection in the appropriate resistance. The entire circuit is maintained at temperature $\tau$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig4-08}
+  \caption{Transmission line of length $L$ with matched terminations, as conceived for the derivation of the Nyquist theorem. The characteristic impedance $Z_c$ of the transmission line has the value $R$. According to the fundamental theorem of transmission lines, the terminal resistors are matched to the line when their resistance has the same value $R$.}\label{fig:4.8}
+\end{figure}
+
+A transmission line is essentially an electromagnetic system in one dimension. We follow the argument given above for the distribution of photons in thermal equilibrium, but now in a space of one dimension instead of three dimensions. The transmission line has two photon modes (one propagating in each direction) of frequency $2\pi f_n=2n\pi/L$ from (15), so that there are two modes in the frequency range
+\[
+\delta f=c'/L,
+\tag{30}\]
+where $c'$ is the propagation velocity on the line. Each mode has energy
+\[
+\frac{\hbar\omega}{\exp(\hbar\omega/\tau)-1}
+\tag{31}\]
+% Source PDF 120
+\origpage{102}%
+in equilibrium, according to the Planck distribution. We are usually concerned with circuits in the classical limit $\hbar\omega\ll\tau$ so that the thermal energy per mode is $\tau$. It follows that the energy on the line in the frequency range $\Delta f$ is
+\[
+2\tau\,\Delta f/\delta f=2\tau L\,\Delta f/c'.
+\tag{32}\]
+The rate at which energy comes off the line in one direction is
+\[
+\tau\,\Delta f.
+\tag{33}\]
+
+The power coming off the line at one end is all absorbed in the terminal impedance $R$ at that end; there are no reflections when the terminal impedance is matched to the line. In thermal equilibrium the load must emit energy to the line at the same rate, or else its temperature would rise. Thus the power input to the load is
+\[
+\mathscr P=\av{I^2}R=\tau\Delta f,
+\tag{34}\]
+but $V=2RI$, so that (28) is obtained. The result has been used in low temperature thermometry, in temperature regions (Figure~4.9) where it is more convenient to measure $\av{V^2}$ than $\tau$. Johnson noise is the noise across a resistor when no dc current is flowing. Additional noise (not discussed here) appears when a dc current flows.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig4-09}
+  \caption{Mean square noise voltage fluctuations observed experimentally from a 3\,$\mu\Omega$ resistor in the mixing chamber of a dilution refrigerator as a function of magnetic temperature indicated by a CMN powder thermometer. After R.~R. Giffard, R.~A. Webb, and J.~C. Wheatley, J.~Low Temp. Physics \textbf{6}, 533 (1972).}\label{fig:4.9}
+\end{figure}
+
+\section{Phonons in Solids: Debye Theory}
+
+\begin{epigraphs}
+So I decided to calculate the spectral distribution of the possible free vibrations for a continuous solid and to consider this distribution as a good enough approximation to the actual distribution. The sonic spectrum of a lattice must,
+% Source PDF 121
+\origpage{103}%
+of course, deviate from this as soon as the wavelength becomes comparable to the distances of the atoms.\,\ldots\ The only thing which had to be done was to adjust to the fact that every solid of finite dimensions contains a finite number of atoms and therefore has a finite number of free vibrations.\,\ldots\ At low enough temperatures, and in perfect analogy to the radiation law of Stefan-Boltzmann\,\ldots, the vibrational energy content of a solid will be proportional to $T^4$.
+\epiby{P. Debye}
+\end{epigraphs}
+
+\noindent
+The energy of an elastic wave in a solid is quantized just as the energy of an electromagnetic wave in a cavity is quantized. The quantum of energy of an elastic wave is called a \textbf{phonon}. The thermal average number of phonons in an elastic wave of frequency $\omega$ is given by the Planck distribution function, just as for photons:
+\[
+\av{s(\omega)}=\frac{1}{\exp(\hbar\omega/\tau)-1}.
+\tag{35}\]
+We assume that the frequency of an elastic wave is independent of the amplitude of the elastic strain. We want to find the energy and heat capacity of the elastic waves in solids. Several of the results obtained for photons may be carried over to phonons. The results are simple if we assume that the velocities of all elastic waves are equal---independent of frequency, direction of propagation, and direction of polarization. This assumption is not very accurate, but it helps
+% Source PDF 122
+\origpage{104}%
+account for the general trend of the observed results in many solids, with a minimum of computation.
+
+There are two important features of the experimental results: the heat capacity of a nonmetallic solid varies as $\tau^3$ at low temperatures, and at high temperatures the heat capacity is independent of the temperature. In metals there is an extra contribution from the conduction electrons, treated in Chapter~7.
+
+\subsection{Number of Phonon Modes}
+
+There is no limit to the number of possible electromagnetic modes in a cavity, but the number of elastic modes in a finite solid is bounded. If the solid consists of $N$ atoms, each with three degrees of freedom, the total number of modes is $3N$. An elastic wave has three possible polarizations, two transverse and one longitudinal, in contrast to the two possible polarizations of an electromagnetic wave. In a transverse elastic wave the displacement of the atoms is perpendicular to the propagation direction of the wave; in a longitudinal wave the displacement is parallel to the propagation direction. The sum of a quantity over all modes may be written as, including the factor 3,
+\[
+\sum_n(\cdots)=\tfrac38\int4\pi n^2\,dn(\cdots),
+\tag{36}\]
+by extension of (17). Here $n$ is defined in terms of the triplet of integers $n_x$, $n_y$, $n_z$, exactly as for photons. We want to find $n_{\max}$ such that the total number of elastic modes is equal to $3N$:
+\[
+\tfrac38\int_0^{n_{\max}}4\pi n^2\,dn=3N.
+\tag{37}\]
+In the photon problem there was no corresponding limitation on the total number of modes. It is customary to write $n_D$, after Debye, for $n_{\max}$. Then (37) becomes
+\[
+\half\pi n_D{}^3=3N;\qquad n_D=(6N/\pi)^{1/3}.
+\tag{38}\]
+The thermal energy of the phonons is, from (16),
+\[
+U=\sum\av{\eps_n}=\sum\av{s_n}\hbar\omega_n=\sum\frac{\hbar\omega_n}{\exp(\hbar\omega_n/\tau)-1},
+\tag{39}\]
+% Source PDF 123
+\origpage{105}%
+or, by (36) and (38),
+\[
+U=\frac{3\pi}{2}\int_0^{n_D}dn\,n^2\,\frac{\hbar\omega_n}{\exp(\hbar\omega_n/\tau)-1}.
+\tag{40}\]
+By analogy with the evaluation of (19), with the velocity of sound $v$ written in place of the velocity of light $c$,
+\[
+U=(3\pi^2\hbar v/2L)(\tau L/\pi\hbar v)^4\int_0^{x_D}dx\,\frac{x^3}{\exp x-1},
+\tag{41}\]
+where $x\equiv\pi\hbar vn/L\tau$. For $L^3$ we write the volume $V$. Here, with (38), the upper limit of integration is
+\[
+x_D=\pi\hbar vn_D/L\tau=\hbar v(6\pi^2N/V)^{1/3}/\tau,
+\tag{42}\]
+usually written as
+\[
+x_D=\theta/T=\kB\theta/\tau,
+\tag{43}\]
+where $\theta$ is called the \textbf{Debye temperature}:
+\[
+\theta=(\hbar v/\kB)(6\pi^2N/V)^{1/3}.
+\tag{44}\]
+
+The result (41) for the energy is of special interest at low temperatures such that $T\ll\theta$. Here the limit $x_D$ on the integral is much larger than unity, and $x_D$ may be replaced by infinity. We note from Figure~4.4 that there is little contribution to the integrand out beyond $x=10$. For the definite integral we have
+\[
+\int_0^\infty dx\,\frac{x^3}{\exp x-1}=\frac{\pi^4}{15},
+\tag{45}\]
+as earlier. Thus the energy in the low temperature limit is
+\[
+U(T)\simeq\frac{3\pi^4N\tau^4}{5(\kB\theta)^3}\simeq\frac{3\pi^4N\kB T^4}{5\theta^3},
+\tag{46}\]
+proportional to $T^4$. The heat capacity is, for $\tau\ll\kB\theta$ or $T\ll\theta$,
+\[
+C_V=\pdc U\tau V=\frac{12\pi^4N}{5}\left(\frac{\tau}{\kB\theta}\right)^3.
+\tag{47a}\]
+% Source PDF 124
+\origpage{106}%
+In conventional units,
+\[
+C_V=\pdc UTV=\frac{12\pi^4N\kB}{5}\left(\frac T\theta\right)^3.
+\tag{47b}\]
+This result is known as the \textbf{Debye $\bm{T^3}$ law}.\fn{P.~Debye, Annalen der Physik \textbf{39}, 789 (1912); M.~Born and T.~v.~K\'arm\'an, Physikalische Zeitschrift \textbf{13}, 297 (1912); \textbf{14}, 65 (1913).} Experimental results for argon are plotted in Figure~4.10. Representative experimental values of the Debye temperature are given in Table~4.1. The calculated variation of $C_V$ versus $T/\theta$ is plotted in Figure~4.11. The high temperature limit $T\gg\theta$ is the subject of Problem~11. Several related thermodynamic functions for a Debye solid are given in Table~4.2 and are plotted in Figure~4.12.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig4-10}
+  \caption{Low temperature heat capacity of solid argon, plotted against $T^3$ to show the excellent agreement with the Debye $T^3$ law. The value of $\theta$ from these data is 92\,K. Courtesy of L.~Finegold and N.~E. Phillips.}\label{fig:4.10}
+\end{figure}
+
+% Source PDF 125
+\origpage{107}%
+\begin{table}[htbp]
+  \caption{Debye temperature $\theta_0$ in K}\label{tab:4.1}
+  \centering\input{figures/tab4-01}
+
+  \medskip
+  {\footnotesize\textsc{note:} The subscript zero on the $\theta$ denotes the low temperature limit of the experimental values.\par}
+\end{table}
+
+% Source PDF 126
+\origpage{108}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig4-11}
+  \caption{Heat capacity $C_V$ of a solid, according to the Debye approximation. The vertical scale is in $\mathrm{J\,mol^{-1}\,K^{-1}}$. The horizontal scale is the temperature normalized to the Debye temperature $\theta$. The region of the $T^3$ law is below $0.1\theta$. The asymptotic value at high values of $T/\theta$ is $24.943\unit{J\,mol^{-1}\,K^{-1}}$.}\label{fig:4.11}
+\end{figure}
+
+\begin{table}[htbp]
+  \caption{Values of $C_V$, $S$, $U$, and $F$ on the Debye theory, in units $\mathrm{J\,mol^{-1}\,K^{-1}}$}\label{tab:4.2}
+  \centering\small
+  \begin{tabular}{l@{\hspace{3em}}l@{\hspace{3em}}r@{.}l@{\hspace{3em}}r@{.}l@{\hspace{3em}}r@{}l}
+  \toprule
+  $\theta/T$ & \multicolumn{1}{c@{\hspace{3em}}}{$C_V$} & \multicolumn{2}{c@{\hspace{3em}}}{$S=\kB\sigma$} & \multicolumn{2}{c@{\hspace{3em}}}{$U/\theta$} & \multicolumn{2}{c}{$F/\theta$}\\
+  \midrule
+  0 & 24.943 & \multicolumn{2}{c@{\hspace{3em}}}{$\infty$} & \multicolumn{2}{c@{\hspace{3em}}}{$\infty$} & &\\
+  0.1 & 24.93 & 90&70 & 240&2 & $-666$&.8\\
+  0.2 & 24.89 & 73&43 & 115&6 & $-251$&\\
+  0.3 & 24.83 & 63&34 & 74&2 & $-137$&\\
+  0.4 & 24.75 & 56&21 & 53&5 & $-87$&\\
+  0.5 & 24.63 & 50&70 & 41&16 & $-60$&.3\\
+  0.6 & 24.50 & 46&22 & 32&9 & $-44$&.1\\
+  0.7 & 24.34 & 42&46 & 27&1 & $-33$&.5\\
+  0.8 & 24.16 & 39&22 & 22&8 & $-26$&.2\\
+  0.9 & 23.96 & 36&38 & 19&5 & $-20$&.9\\
+  1.0 & 23.74 & 33&87 & 16&82 & $-17$&.05\\
+  1.5 & 22.35 & 24&49 & 9&1 & $-7$&.23\\
+  2 & 20.59 & 18&30 & 5&5 & $-3$&.64\\
+  3 & 16.53 & 10&71 & 2&36 & $-1$&.21\\
+  4 & 12.55 & 6&51 & 1&13 & $-0$&.49\\
+  5 & \phantom{0}9.20 & 4&08 & 0&58 & $-0$&.23\\
+  6 & \phantom{0}6.23 & 2&64 & 0&323 & $-0$&.118\\
+  7 & \phantom{0}4.76 & 1&77 & 0&187 & $-0$&.066\\
+  8 & \phantom{0}3.45 & 1&22 & 0&114 & $-0$&.039\\
+  9 & \phantom{0}2.53 & 0&874 & 0&073 & $-0$&.025\\
+  10 & \phantom{0}1.891 & 0&643 & 0&048 & $-0$&.016\\
+  15 & \phantom{0}0.576 & 0&192 & 0&0096 & $-0$&.0032\\
+  \bottomrule
+  \end{tabular}
+\end{table}
+
+% Source PDF 127
+\origpage{109}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig4-12}
+  \caption{Energy $U$ and free energy $F\equiv U-\tau\sigma$ of a solid, according to the Debye theory. The Debye temperature of the solid is $\theta$.}\label{fig:4.12}
+\end{figure}
+
+\section{Summary}
+
+\begin{summary}
+\item The Planck distribution function is
+\[
+\av s=\frac{1}{\exp(\hbar\omega/\tau)-1},
+\]
+for the thermal average number of photons in a cavity mode of frequency $\omega$.
+\item The Stefan-Boltzmann law is
+\[
+\frac UV=\frac{\pi^2}{15\hbar^3c^3}\,\tau^4,
+\]
+for the radiant energy density in a cavity at temperature $\tau$.
+% Source PDF 128
+\origpage{110}%
+\item The Planck radiation law is
+\[
+u_\omega=\frac{\hbar}{\pi^2c^3}\,\frac{\omega^3}{\exp(\hbar\omega/\tau)-1},
+\]
+for the radiation energy per unit volume per unit range of frequency.
+\item The flux density of radiant energy is $J_U=\sigma_BT^4$, where $\sigma_B$ is the Stefan-Boltzmann constant $\pi^2\kB{}^4/60\hbar^3c^2$.
+\item The Debye low temperature limit of the heat capacity of a dielectric solid is, in conventional units,
+\[
+C_V=\frac{12\pi^4N\kB}{5}\left(\frac T\theta\right)^3,
+\]
+where the Debye temperature
+\[
+\theta\equiv(\hbar v/\kB)(6\pi^2N/V)^{1/3}.
+\]
+\end{summary}
+
+\section{Problems}
+
+\problem[Number of Thermal Photons]{Number of thermal photons}
+Show that the number of photons $\sum\av{s_n}$ in equilibrium at temperature $\tau$ in a cavity of volume $V$ is
+\[
+N=2.404\pi^{-2}V(\tau/\hbar c)^3.
+\tag{48}\]
+From (23) the entropy is $\sigma=(4\pi^2V/45)(\tau/\hbar c)^3$, whence $\sigma/N\simeq3.602$. It is believed that the total number of photons in the universe is $10^8$ larger than the total number of nucleons (protons, neutrons). Because both entropies are of the order of the respective number of particles (see Eq.~3.76), the photons provide the dominant contribution to the entropy of the universe, although the particles dominate the total energy. We believe that the entropy of the photons is essentially constant, so that the entropy of the universe is approximately constant with time.
+
+\problem[Surface Temperature of the Sun]{Surface temperature of the Sun}
+The value of the total radiant energy flux density at the Earth from the Sun normal to the incident rays is called the \textbf{solar constant} of the Earth. The observed value integrated over all emission wavelengths and referred to the mean Earth-Sun distance is:
+\[
+\text{solar constant}=0.136\unit{J\,s^{-1}\,cm^{-2}}.
+\tag{49}\]
+% Source PDF 129
+\origpage{111}%
+(a) Show that the total rate of energy generation of the Sun is $4\times10^{26}\unit{J\,s^{-1}}$. (b) From this result and the Stefan-Boltzmann constant $\sigma_B=5.67\times10^{-12}\unit{J\,s^{-1}\,cm^{-2}\,K^{-4}}$, show that the effective temperature of the surface of the Sun treated as a black body is $T\cong6000$\,K. Take the distance of the Earth from the Sun as $1.5\times10^{13}$\,cm and the radius of the Sun as $7\times10^{10}$\,cm.
+
+\problem[Average Temperature of the Interior of the Sun]{Average temperature of the interior of the Sun}
+(a) Estimate by a dimensional argument or otherwise the order of magnitude of the gravitational self-energy of the Sun, with $M_\odot=2\times10^{33}$\,g and $R_\odot=7\times10^{10}$\,cm. The gravitational constant $G$ is $6.6\times10^{-8}\unit{dyne\,cm^2\,g^{-2}}$. The self-energy will be negative referred to atoms at rest at infinite separation. (b) Assume that the total thermal kinetic energy of the atoms in the Sun is equal to $-\half$ times the gravitational energy. This is the result of the virial theorem of mechanics. Estimate the average temperature of the Sun. Take the number of particles as $1\times10^{57}$. This estimate gives somewhat too low a temperature, because the density of the Sun is far from uniform. ``The range in central temperature for different stars, excluding only those composed of degenerate matter for which the law of perfect gases does not hold (white dwarfs) and those which have excessively small average densities (giants and supergiants), is between 1.5 and $3.0\times10^7$ degrees.'' (O.~Struve, B.~Lynds, and H.~Pillans, \emph{Elementary astronomy}, Oxford, 1959.)
+
+\problem[Age of the Sun]{Age of the Sun}
+Suppose $4\times10^{26}\unit{J\,s^{-1}}$ is the total rate at which the Sun radiates energy at the present time. (a) Find the total energy of the Sun available for radiation, on the rough assumptions that the energy source is the conversion of hydrogen (atomic weight 1.0078) to helium (atomic weight 4.0026) and that the reaction stops when 10 percent of the original hydrogen has been converted to helium. Use the Einstein relation $E=(\Delta M)c^2$. (b) Use (a) to estimate the life expectancy of the Sun. It is believed that the age of the universe is about $10\times10^9$ years. (A good discussion is given in the books by Peebles and by Weinberg, cited in the general references.)
+
+\problem[Surface Temperature of the Earth]{Surface temperature of the Earth}
+Calculate the temperature of the surface of the Earth on the assumption that as a black body in thermal equilibrium it reradiates as much thermal radiation as it receives from the Sun. Assume also that the surface of the Earth is at a constant temperature over the day-night cycle. Use $T_\odot=5800$\,K; $R_\odot=7\times10^{10}$\,cm; and the Earth-Sun distance of $1.5\times10^{13}$\,cm.
+
+\problem[Pressure of Thermal Radiation]{Pressure of thermal radiation}
+Show for a photon gas that:
+\[
+\text{(a)}\qquad\qquad p=-(\partial U/\partial V)_\sigma=-\sum_js_j\hbar(d\omega_j/dV),
+\tag{50}\]
+% Source PDF 130
+\origpage{112}%
+where $s_j$ is the number of photons in the mode $j$;
+\begin{gather*}
+\text{(b)}\qquad\qquad d\omega_j/dV=-\omega_j/3V;\tag{51}\\
+\text{(c)}\qquad\qquad p=U/3V.\tag{52}
+\end{gather*}
+Thus the radiation pressure is equal to $\tfrac13\times(\text{energy density})$.
+
+(d) Compare the pressure of thermal radiation with the kinetic pressure of a gas of H atoms at a concentration of $1\unit{mole\,cm^{-3}}$ characteristic of the Sun. At what temperature (roughly) are the two pressures equal? The average temperature of the Sun is believed to be near $2\times10^7$\,K. The concentration is highly nonuniform and rises to near $100\unit{mole\,cm^{-3}}$ at the center, where the kinetic pressure is considerably higher than the radiation pressure.
+
+\problem[Free Energy of a Photon Gas]{Free energy of a photon gas}
+(a) Show that the partition function of a photon gas is given by
+\[
+Z=\prod_n[1-\exp(-\hbar\omega_n/\tau)]^{-1},
+\tag{53}\]
+where the product is over the modes $n$. (b) The Helmholtz free energy is found directly from (53) as
+\[
+F=\tau\sum_n\log[1-\exp(-\hbar\omega_n/\tau)].
+\tag{54}\]
+Transform the sum to an integral; integrate by parts to find
+\[
+F=-\pi^2V\tau^4/45\hbar^3c^3.
+\tag{55}\]
+
+\problem[Heat Shields]{Heat shields}
+A black (nonreflective) plane at temperature $T_u$ is parallel to a black plane at temperature $T_l$. The net energy flux density in vacuum between the two planes is $J_U=\sigma_B(T_u{}^4-T_l{}^4)$, where $\sigma_B$ is the Stefan-Boltzmann constant used in (26). A third black plane is inserted between the other two and is allowed to come to a steady state temperature $T_m$. Find $T_m$ in terms of $T_u$ and $T_l$, and show that the net energy flux density is cut in half because of the presence of this plane. This is the principle of the heat shield and is widely used to reduce radiant heat transfer. \emph{Comment}: The result for $N$ independent heat shields floating in temperature between the planes $T_u$ and $T_l$ is that the net energy flux density is $J_U=\sigma_B(T_u{}^4-T_l{}^4)/(N+1)$.
+
+\problem[Photon Gas in One Dimension]{Photon gas in one dimension}
+Consider a transmission line of length $L$ on which electromagnetic waves satisfy the one-dimensional wave equation $v^2\partial^2E/\partial x^2=\partial^2E/\partial t^2$, where $E$ is an electric field component. Find the heat capacity of the photons on the line, when in thermal equilibrium at temperature
+% Source PDF 131
+\origpage{113}%
+$\tau$. The enumeration of modes proceeds in the usual way for one dimension: take the solutions as standing waves with zero amplitude at each end of the line.
+
+\problem[Heat Capacity of Intergalactic Space]{Heat capacity of intergalactic space}
+Intergalactic space is believed to be occupied by hydrogen atoms in a concentration $\approx1\unit{atom\,m^{-3}}$. The space is also occupied by thermal radiation at 2.9\,K, from the Primitive Fireball. Show that the ratio of the heat capacity of matter to that of radiation is $\sim10^{-9}$.
+
+\problem[Heat Capacity of Solids in High Temperature Limit]{Heat capacity of solids in high temperature limit}
+Show that in the limit $T\gg\theta$ the heat capacity of a solid goes towards the limit $C_V\to3N\kB$, in conventional units. To obtain higher accuracy when $T$ is only moderately larger than $\theta$, the heat capacity can be expanded as a power series in $1/T$, of the form
+\[
+C_V=3N\kB\times\left[1-\sum_na_n/T^n\right].
+\tag{56}\]
+Determine the first nonvanishing term in the sum. Check your result by inserting $T=\theta$ and comparing with Table~4.2.
+
+\problem[Heat Capacity of Photons and Phonons]{Heat capacity of photons and phonons}
+Consider a dielectric solid with a Debye temperature equal to 100\,K and with $10^{22}\unit{atoms\,cm^{-3}}$. Estimate the temperature at which the photon contribution to the heat capacity would be equal to the phonon contribution evaluated at 1\,K.
+
+\problem[Energy Fluctuations in a Solid at Low Temperatures]{Energy fluctuations in a solid at low temperatures}
+Consider a solid of $N$ atoms in the temperature region in which the Debye $T^3$ law is valid. The solid is in thermal contact with a heat reservoir. Use the results on energy fluctuations from Chapter~3 to show that the root mean square fractional energy fluctuation $\mathscr F$ is given by
+\[
+\mathscr F^2=\av{(\eps-\av\eps)^2}/\av\eps^2\approx\frac{0.07}{N}\left(\frac\theta T\right)^3.
+\tag{57}\]
+Suppose that $T=10^{-2}$\,K; $\theta=200$\,K; and $N\approx10^{15}$ for a particle 0.01\,cm on a side; then $\mathscr F\approx0.02$. At $10^{-5}$\,K the fractional fluctuation in energy is of the order of unity for a dielectric particle of volume $1\unit{cm^3}$.
+
+\problem[Heat Capacity of Liquid \He4 at Low Temperatures]{Heat capacity of liquid \He4 at low temperatures}
+The velocity of longitudinal sound waves in liquid \He4 at temperatures below 0.6\,K is $2.383\times10^4\unit{cm\,s^{-1}}$. There are no transverse sound waves in the liquid. The density is $0.145\unit{g\,cm^{-3}}$. (a) Calculate the Debye temperature. (b) Calculate the heat capacity per gram on the Debye theory and compare with the experimental value $C_V=0.0204\times T^3$, in $\mathrm{J\,g^{-1}\,K^{-1}}$. The $T^3$ dependence of the experimental
+% Source PDF 132
+\origpage{114}%
+value suggests that phonons are the most important excitations in liquid \He4 below 0.6\,K. Note that the experimental value has been expressed per gram of liquid. The experiments are due to J.~Wiebes, C.~G. Niels-Hakkenberg, and H.~C. Kramers, Physica \textbf{32}, 625 (1957).
+
+\problem[Angular Distribution of Radiant Energy Flux]{Angular distribution of radiant energy flux}
+(a) Show that the spectral density of the radiant energy flux that arrives in the solid angle $d\Omega$ is $cu_\omega\cos\theta\cdot d\Omega/4\pi$, where $\theta$ is the angle the normal to the unit area makes with the incident ray, and $u_\omega$ is the energy density per unit frequency range. (b) Show that the sum of this quantity over all incident rays is $\tfrac14cu_\omega$.
+
+\problem[Image of a Radiant Object]{Image of a radiant object}
+Let a lens image the hole in a cavity of area $A_H$ on a black object of area $A_O$. Use an equilibrium argument to relate the product $A_H\Omega_H$ to $A_O\Omega_O$ where $\Omega_H$ and $\Omega_O$ are the solid angles subtended by the lens as viewed from the hole and from the object. This general property of focusing systems is easily derived from geometrical optics. It is also true when diffraction is important. Make the approximation that all rays are nearly parallel (all axial angles small).
+
+\problem[Entropy and Occupancy]{Entropy and occupancy}
+We argued in this chapter that the entropy of the cosmic black body radiation has not changed with time because the number of photons in each mode has not changed with time, although the frequency of each mode has decreased as the wavelength has increased with the expansion of the universe. Establish the implied connection between entropy and occupancy of the modes, by showing that for one mode of frequency $\omega$ the entropy is a function of the photon occupancy $\av s$ only:
+\[
+\sigma=\av{s+1}\log\av{s+1}-\av s\log\av s.
+\tag{58}\]
+It is convenient to start from the partition function.
+
+\problem[Isentropic Expansion of Photon Gas]{Isentropic expansion of photon gas}
+Consider the gas of photons of the thermal equilibrium radiation in a cube of volume $V$ at temperature $\tau$. Let the cavity volume increase; the radiation pressure performs work during the expansion, and the temperature of the radiation will drop. From the result for the entropy we know that $\tau V^{1/3}$ is constant in such an expansion. (a) Assume that the temperature of the cosmic black-body radiation was decoupled from the temperature of the matter when both were at 3000\,K. What was the radius of the universe at that time, compared to now? If the radius has increased linearly with time, at what fraction of the present age of the universe did the decoupling take place? (b) Show that the work done by the photons during the expansion is
+\[
+W=(\pi^2/15\hbar^3c^3)V_i\tau_i{}^3(\tau_i-\tau_f).
+\]
+The subscripts $i$ and $f$ refer to the initial and final states.
+
+% Source PDF 133
+\origpage{115}%
+\problem[Reflective Heat Shield and Kirchhoff's Law]{Reflective heat shield and Kirchhoff's law}
+Consider a plane sheet of material of absorptivity $a$, emissivity $e$, and reflectivity $r=1-a$. Let the sheet be suspended between and parallel with two black sheets maintained at temperatures $\tau_u$ and $\tau_l$. Show that the net flux density of thermal radiation between the black sheets is $(1-r)$ times the flux density when the intermediate sheet is also black as in Problem~8, which means with $a=e=1$; $r=0$. Liquid helium dewars are often insulated by many, perhaps 100, layers of an aluminized Mylar film called Superinsulation.

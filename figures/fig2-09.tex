@@ -1,0 +1,30 @@
+\begin{tikzpicture}[font=\small]
+\pgfmathsetseed{963}
+\newcommand{\pair}[2]{\draw[BodyBlue] (-.85,#1-.85) rectangle (.85,#1+.85); \draw[->,semithick] (1.4,#1)--(2.05,#1); \node[right] at (4.8,#1) {#2};}
+\node[right] at (4.8,1.2) {\itshape Ways to increase the entropy};
+% add particles
+\pair{0}{Add particles} \draw[BodyBlue] (2.6,-.85) rectangle (4.3,.85);
+\foreach \i in {-1.5,...,1.5} \foreach \j in {-1.5,...,1.5} \fill ({.44*\i+.1*rand},{.44*\j+.1*rand}) circle (.035);
+\foreach \i in {-3,...,3} \foreach \j in {-3,...,3} \fill ({3.45+.24*\i+.06*rand},{.24*\j+.06*rand}) circle (.035);
+% add energy
+\pair{-2.3}{Add energy} \draw[BodyBlue] (2.6,-3.15) rectangle (4.3,-1.45);
+\begin{scope}[yshift=-2.3cm,vel/.style={{Circle[length=2pt,width=2pt]}-{Latex[length=1.1mm,width=.9mm]},thin}]
+\foreach \x/\y/\a in {-.6/.45/10,.1/.25/75,-.4/-.05/55,.55/0/180,-.65/-.55/30,.15/-.5/-15} \draw[vel] (\x,\y)--++(\a:.32);
+\foreach \x/\y/\a in {-.5/.5/-15,.05/.62/-20,-.3/.0/30,.35/.2/-120,-.6/-.6/50,.2/-.35/-45} \draw[vel] ($(3.45,0)+(\x,\y)$)--++(\a:.58);
+\node[font=\scriptsize] at (0,-1.02) {(Velocity vectors)};
+\end{scope}
+% increase the volume
+\pair{-4.7}{Increase the volume} \draw[BodyBlue] (2.35,-5.8) rectangle (4.55,-3.6);
+\foreach \i in {-1.5,...,1.5} \foreach \j in {-1.5,...,1.5} \fill ({.44*\i+.1*rand},{-4.7+.44*\j+.1*rand}) circle (.035)
+  ({3.45+.56*\i+.13*rand},{-4.7+.56*\j+.13*rand}) circle (.035);
+% decompose molecules
+\pair{-7.1}{Decompose molecules} \draw[BodyBlue] (2.6,-7.95) rectangle (4.3,-6.25);
+\foreach \x/\y/\a in {-.4/.45/0,.45/.5/100,.15/.05/0,-.45/-.2/60,.2/-.6/-80}
+  \draw (\x,-7.1+\y) circle (.08) ++(\a:.11) node[circle,fill,inner sep=.9pt] {};
+\foreach \x/\y in {-.45/.4,.4/.55,.05/-.1,-.5/-.5,.5/-.45} \draw ($(3.45,-7.1)+(\x,\y)$) circle (.08);
+\foreach \x/\y in {-.15/.6,.1/.2,.5/.15,-.45/0,-.1/-.62} \fill ($(3.45,-7.1)+(\x,\y)$) circle (.04);
+% polymer
+\pair{-9.3}{Let a linear polymer curl up} \draw[BodyBlue] (2.6,-10.15) rectangle (4.3,-8.45);
+\draw[second] (-.55,-9.3)--(.55,-9.3); \foreach \i in {-3,...,3} \draw[second] (.15*\i,-9.38)--(.15*\i,-9.22);
+\draw[second] (3.25,-9.15)--++(20:.2)--++(-10:.18)--++(-60:.18)--++(-150:.2)--++(-20:.22)--++(-90:.17)--++(-150:.18);
+\end{tikzpicture}

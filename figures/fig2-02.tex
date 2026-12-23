@@ -1,0 +1,8 @@
+\begin{tikzpicture}[x=.68cm,y=.74cm,font=\small]
+\foreach \l/\d [count=\r] in {a/1,b/7,c/6,d/10,e/9,f/2,g/4,h/3,i/5,j/8}{
+  \node at (.2,-\r) {$\l$};
+  \foreach \i in {1,...,10}{
+    \fill[Guide!22] ([shift={(-.3cm,-.29cm)}]\i,-\r) rectangle ([shift={(.3cm,.29cm)}]\i,-\r);
+    \ifnum\i=\d \draw[load arrow] ([yshift=.2cm]\i,-\r)--([yshift=-.2cm]\i,-\r);
+    \else \draw[load arrow,BodyBlue] ([yshift=-.2cm]\i,-\r)--([yshift=.2cm]\i,-\r);\fi}}
+\end{tikzpicture}

@@ -1,0 +1,5 @@
+\begin{tikzpicture}[font=\small]
+\draw[box body] (0,0) rectangle (4.8,4.8); \node at (2.4,2.4) {Reservoir};
+\foreach \k/\l in {0/{\eps_{\vect1}},1/{\eps_{\vect2}},2/{\cdots},3/{\eps_{\vect n}}} {\draw[second,fill=ForceRed!8] (5.4,4.2-1.2*\k) circle (.6); \node at (5.4,4.2-1.2*\k) {$\l$};
+  \draw[second,fill=ForceRed!8] (.6+1.2*\k,-.6) circle (.6); \node at (.6+1.2*\k,-.6) {$\cdots$};}
+\end{tikzpicture}

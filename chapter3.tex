@@ -1,0 +1,799 @@
+% Source PDF 73
+\chapter[Boltzmann Distribution and Helmholtz Free Energy]{Boltzmann Distribution and\\ Helmholtz Free Energy}
+\origpage{55}%
+\chaptertoc
+
+% Source PDF 74
+\origpage{56}%
+{\small\noindent\textit{Units:} Thermodynamic results can easily be translated from fundamental units to conventional units. The only quantity that will cause difficulty is the heat capacity, defined below in (17a) as $C(\text{fund.})\equiv\tau(\partial\sigma/\partial\tau)$ in fundamental units and as $C(\text{conv.})=T(\partial S/\partial T)$ in conventional units. These two quantities are not equal, for $C(\text{conv.})=\kB C(\text{fund.})$.\par}
+
+% Source PDF 75
+\origpage{57}%
+\begin{epigraphs}
+The laws of thermodynamics may easily be obtained from the principles of statistical mechanics, of which they are the incomplete expression.
+\epiby{Gibbs}
+We are able to distinguish in mechanical terms the thermal action of one system on another from that which we call mechanical in the narrower sense \ldots\ so as to specify cases of thermal action and cases of mechanical action.
+\epiby{Gibbs}
+\end{epigraphs}
+
+% Source PDF 76
+\origpage{58}%
+\chapterstart
+In this chapter we develop the principles that permit us to calculate the values of the physical properties of a system as a function of the temperature. We assume that the system $\sys$ of interest to us is in thermal equilibrium with a very large system $\res$, called the \textbf{reservoir}. The system and the reservoir will have a common temperature $\tau$ because they are in thermal contact.
+
+The total system $\res+\sys$ is a closed system, insulated from all external influences, as in Figure~3.1. The total energy $U_0=U_\res+U_\sys$ is constant. In particular, if the system is in a state of energy $\eps_s$, then $U_0-\eps_s$ is the energy of the reservoir.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig3-01}
+  \caption{Representation of a closed total system decomposed into a reservoir $\res$ in thermal contact with a system $\sys$.}\label{fig:3.1}
+\end{figure}
+
+\section{Boltzmann Factor}
+
+A central problem of thermal physics is to find the probability that the system $\sys$ will be in a specific quantum state $s$ of energy $\eps_s$. This probability is proportional to the Boltzmann factor.
+
+When we specify that $\sys$ should be in the state $s$, the number of accessible states of the total system is reduced to the number of accessible states of the reservoir $\res$, at the appropriate energy. That is, the number $g_{\res+\sys}$ of states
+% Source PDF 77
+\origpage{59}%
+accessible to $\res+\sys$ is
+\[
+g_\res\times1=g_\res,
+\tag{1}\]
+because for our present purposes we have specified the state of $\sys$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig3-02}
+  \caption{The change of entropy when the reservoir transfers energy $\eps$ to the system. The fractional effect of the transfer on the reservoir is small when the reservoir is large, because a large reservoir will have a high entropy.}\label{fig:3.2}
+\end{figure}
+
+If the system energy is $\eps_s$, the reservoir energy is $U_0-\eps_s$. The number of states accessible to the reservoir in this condition is $g_\res(U_0-\eps_s)$, as in Figure~3.2. The ratio of the probability that the system is in quantum state 1 at energy $\eps_1$ to the probability that the system is in quantum state 2 at energy $\eps_2$ is the ratio of the two multiplicities:
+\[
+\frac{P(\eps_1)}{P(\eps_2)}=\frac{\text{Multiplicity of $\res$ at energy }U_0-\eps_1}{\text{Multiplicity of $\res$ at energy }U_0-\eps_2}=\frac{g_\res(U_0-\eps_1)}{g_\res(U_0-\eps_2)}.
+\tag{2}\]
+This result is a direct consequence of what we have called the fundamental assumption. The two situations are shown in Figure~3.3. Although questions about the system depend on the constitution of the reservoir, we shall see that the dependence is only on the temperature of the reservoir.
+
+If the reservoirs are very large, the multiplicities are very, very large numbers. We write (2) in terms of the entropy of the reservoir:
+\[
+\frac{P(\eps_1)}{P(\eps_2)}=\frac{\exp[\sigma_\res(U_0-\eps_1)]}{\exp[\sigma_\res(U_0-\eps_2)]}=\exp[\sigma_\res(U_0-\eps_1)-\sigma_\res(U_0-\eps_2)].
+\tag{3}\]
+% Source PDF 78
+\origpage{60}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig3-03}
+  \caption{The system in (a), (b) is in quantum state 1, 2. The reservoir has $g_\res(U_0-\eps_1)$, $g_\res(U_0-\eps_2)$ accessible quantum states, in (a) and (b) respectively.}\label{fig:3.3}
+\end{figure}%
+With
+\[
+\Delta\sigma_\res\equiv\sigma_\res(U_0-\eps_1)-\sigma_\res(U_0-\eps_2),
+\tag{4}\]
+the probability ratio for the two states 1, 2 of the system is simply
+\[
+\frac{P(\eps_1)}{P(\eps_2)}=\exp(\Delta\sigma_\res).
+\tag{5}\]
+Let us expand the entropies in (4) in a Taylor series expansion about $\sigma_\res(U_0)$. The Taylor series expansion of $f(x)$ about $f(x_0)$ is
+\[
+f(x_0+a)=f(x_0)+a\left(\frac{df}{dx}\right)_{x=x_0}+\frac{1}{2!}a^2\left(\frac{d^2f}{dx^2}\right)_{x=x_0}+\cdots.
+\tag{6}\]
+Thus
+\[
+\begin{aligned}
+\sigma_\res(U_0-\eps)&=\sigma_\res(U_0)-\eps(\partial\sigma_\res/\partial U)_{V,N}+\cdots\\
+&=\sigma_\res(U_0)-\eps/\tau+\cdots,
+\end{aligned}
+\tag{7}\]
+where $1/\tau\equiv(\partial\sigma_\res/\partial U)_{V,N}$ gives the temperature. The partial derivative is taken
+% Source PDF 79
+\origpage{61}%
+at energy $U_0$. The higher order terms in the expansion vanish in the limit of an infinitely large reservoir.\fn{We expand $\sigma(U_0-\eps)$ and not $g(U_0-\eps)$ because the expansion of the latter quantity immediately gives convergence difficulties.}
+
+Therefore $\Delta\sigma_\res$ defined by (4) becomes
+\[
+\Delta\sigma_\res=-(\eps_1-\eps_2)/\tau.
+\tag{8}\]
+The final result of (5) and (8) is
+\[
+\boxed{\frac{P(\eps_1)}{P(\eps_2)}=\frac{\exp(-\eps_1/\tau)}{\exp(-\eps_2/\tau)}.}
+\tag{9}\]
+A term of the form $\exp(-\eps/\tau)$ is known as a \textbf{Boltzmann factor}. This result is of vast utility. It gives the ratio of the probability of finding the system in a single quantum state 1 to the probability of finding the system in a single quantum state 2.
+
+\subsection{Partition Function}
+
+It is helpful to consider the function
+\[
+Z(\tau)=\sum_s\exp(-\eps_s/\tau),
+\tag{10}\]
+called the \textbf{partition function}. The summation is over the Boltzmann factor $\exp(-\eps_s/\tau)$ for all states $s$ of the system. The partition function is the proportionality factor between the probability $P(\eps_s)$ and the Boltzmann factor $\exp(-\eps_s/\tau)$:
+\[
+P(\eps_s)=\frac{\exp(-\eps_s/\tau)}{Z}.
+\tag{11}\]
+We see that $\sum P(\eps_s)=Z/Z=1$: the sum of all probabilities is unity.
+
+The result (11) is one of the most useful results of statistical physics. The average energy of the system is $U=\av\eps=\sum\eps_sP(\eps_s)$, or
+\[
+U=\frac{\sum\eps_s\exp(-\eps_s/\tau)}{Z}=\tau^2(\partial\log Z/\partial\tau).
+\tag{12}\]
+% Source PDF 80
+\origpage{62}%
+The average energy refers to those states of a system that can exchange energy with a reservoir. The notation $\av{\cdots}$ denotes such an average value and is called the \textbf{thermal average} or \textbf{ensemble average}. In (12) the symbol $U$ is used for $\av\eps$ in conformity with common practice; $U$ will now refer to the system and not, as earlier, to the system + reservoir.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig3-04}
+  \caption{Energy and heat capacity of a two state system as functions of the temperature $\tau$. The energy is plotted in units of $\eps$.}\label{fig:3.4}
+\end{figure}
+
+\begin{example}[Energy and Heat Capacity of a Two State System]{Energy and heat capacity of a two state system}
+We treat a system of one particle with two states, one of energy 0 and one of energy $\eps$. The particle is in thermal contact with a reservoir at temperature $\tau$. We want to find the energy and the heat capacity of the system as a function of the temperature $\tau$. The partition function for the two states of the particle is
+\[
+Z=\exp(-0/\tau)+\exp(-\eps/\tau)=1+\exp(-\eps/\tau).
+\tag{13}\]
+The average energy is
+\[
+U\equiv\av\eps=\frac{\eps\exp(-\eps/\tau)}{Z}=\eps\frac{\exp(-\eps/\tau)}{1+\exp(-\eps/\tau)}.
+\tag{14}\]
+This function is plotted in Figure~3.4.
+
+If we shift the zero of energy and take the energies of the two states as $-\half\eps$ and $+\half\eps$, instead of as 0 and $\eps$, the results appear differently. We have
+\[
+Z=\exp(\eps/2\tau)+\exp(-\eps/2\tau)=2\cosh(\eps/2\tau),
+\tag{15}\]
+% Source PDF 81
+\origpage{63}%
+and
+\[
+\begin{aligned}
+\av\eps&=\frac{(-\half\eps)\exp(\eps/2\tau)+(\half\eps)\exp(-\eps/2\tau)}{Z}=-\eps\,\frac{\sinh(\eps/2\tau)}{2\cosh(\eps/2\tau)}\\
+&=-\half\eps\tanh(\eps/2\tau).
+\end{aligned}
+\tag{16}\]
+
+The \textbf{heat capacity} $C_V$ of a system at constant volume is defined as
+\[
+C_V\equiv\tau(\partial\sigma/\partial\tau)_V,
+\tag{17a}\]
+which by the thermodynamic identity (34a) derived below is equivalent to the alternate definition
+\[
+C_V\equiv(\partial U/\partial\tau)_V.
+\tag{17b}\]
+We hold $V$ constant because the values of the energy are calculated for a system at a specified volume. From (14) and (17b),
+\[
+C_V=\eps\,\frac{\partial}{\partial\tau}\,\frac{1}{\exp(\eps/\tau)+1}=\left(\frac\eps\tau\right)^2\frac{\exp(\eps/\tau)}{[\exp(\eps/\tau)+1]^2}.
+\tag{18a}\]
+The same result follows from (16).
+
+In conventional units $C_V$ is defined as $T(\partial S/\partial T)_V$ or $(\partial U/\partial T)_V$, whence
+\[
+\text{(conventional)}\qquad C_V=\kB\left(\frac{\eps}{\kB T}\right)^2\frac{\exp(\eps/\kB T)}{[\exp(\eps/\kB T)+1]^2}.
+\tag{18b}\]
+In fundamental units the heat capacity is dimensionless; in conventional units it has the dimensions of energy per kelvin. The \textbf{specific heat} is defined as the heat capacity per unit mass.
+
+The hump in the plot of heat capacity versus temperature in Figure~3.4 is called a Schottky anomaly. For $\tau\gg\eps$ the heat capacity (18a) becomes
+\[
+C_V\simeq(\eps/2\tau)^2.
+\tag{19}\]
+Notice that $C_V\propto\tau^{-2}$ in this high temperature limit. In the low temperature limit the temperature is small in comparison with the energy level spacing $\eps$. For $\tau\ll\eps$ we have
+\[
+C_V\simeq(\eps/\tau)^2\exp(-\eps/\tau).
+\tag{20}\]
+The exponential factor $\exp(-\eps/\tau)$ reduces $C_V$ rapidly as $\tau$ decreases, because $\exp(-1/x)\to0$ as $x\to0$.
+\end{example}
+
+% Source PDF 82
+\origpage{64}%
+\begin{definition}[Reversible Process]{Reversible process}
+A process is reversible if carried out in such a way that the system is always infinitesimally close to the equilibrium condition. For example, if the entropy is a function of the volume, any change of volume must be carried out so slowly that the entropy at any volume $V$ is closely equal to the equilibrium entropy $\sigma(V)$. Thus, the entropy is well defined at every stage of a reversible process, and by reversing the direction of the change the system will be returned to its initial condition. In reversible processes, the condition of the system is well defined at all times, in contrast to irreversible processes, where usually we will not know what is going on during the process. We cannot apply the mathematical methods of thermal physics to systems whose condition is undefined.
+
+A volume change that leaves the system in the same quantum state is an example of an isentropic reversible process. If the system always remains in the same state the entropy change will be zero between any two stages of the process, because the number of states in an ensemble (p.~\iref{31}{31}) of similar systems does not change. Any process in which the entropy change vanishes is an isentropic reversible process. But reversible processes are not limited to isentropic processes, and we shall have a special interest also in isothermal reversible processes.
+\end{definition}
+
+\section{Pressure}
+
+Consider a system in the quantum state $s$ of energy $\eps_s$. We assume $\eps_s$ to be a function of the volume of the system. The volume is decreased slowly from $V$ to $V-\Delta V$ by application of an external force. Let the volume change take place sufficiently slowly that the system remains in the same quantum state $s$ throughout the compression. The ``same'' state may be characterized by its quantum numbers (Figure~3.5) or by the number of zeros in the wavefunction.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig3-05}
+  \caption{Dependence of energy on volume, for the energy levels of a free particle confined to a cube. The curves are labeled by $n^2=n_x{}^2+n_y{}^2+n_z{}^2$, as in Figure~1.2. The multiplicities $g$ are also given. The volume change here is isotropic: a cube remains a cube. The energy range $\delta\eps$ of the states represented in an ensemble of systems will increase in a reversible compression, but we know from the discussion in Chapter~2 that the width of the energy range itself is of no practical importance. It is the change in the average energy that is important.}\label{fig:3.5}
+\end{figure}
+
+The energy of the state $s$ after the reversible volume change is
+\[
+\eps_s(V-\Delta V)=\eps_s(V)-(d\eps_s/dV)\Delta V+\cdots.
+\tag{21}\]
+Consider a pressure $p_s$ applied normal to all faces of a cube. The mechanical work done on the system by the pressure in a contraction (Figure~3.6) of the cube volume from $V$ to $V-\Delta V$ appears as the change of energy of the system:
+\[
+U(V-\Delta V)-U(V)=\Delta U=-(d\eps_s/dV)\Delta V.
+\tag{22}\]
+% Source PDF 83
+\origpage{65}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig3-06}
+  \caption{Volume change $-\Delta V$ in uniform compression of a cube.}\label{fig:3.6}
+\end{figure}%
+% Source PDF 84
+\origpage{66}%
+Here $U$ denotes the energy of the system. Let $A$ be the area of one face of the cube; then
+\[
+A(\Delta x+\Delta y+\Delta z)=\Delta V,
+\tag{23}\]
+if all increments $\Delta V$ and $\Delta x=\Delta y=\Delta z$ are taken as positive in the compression. The work done in the compression is
+\[
+\Delta U=p_sA(\Delta x+\Delta y+\Delta z)=p_s\Delta V,
+\tag{24}\]
+so that, on comparison with (22),
+\[
+p_s=-d\eps_s/dV
+\tag{25}\]
+is the pressure on a system in the state $s$.
+
+We average (25) over all states of the ensemble to obtain the average pressure $\av p$, usually written as $p$:
+\[
+\boxed{p=-\pdc UV\sigma,}
+\tag{26}\]
+where $U\equiv\av\eps$. The entropy $\sigma$ is held constant in the derivative because the number of states in the ensemble is unchanged in the reversible compression we have described. We have a collection of systems, each in some state, and each remains in this state in the compression.
+
+The result (26) corresponds to our mechanical picture of the pressure on a system that is maintained in some specific state. Appendix~D discusses the result more deeply. For applications we shall need also the later result (50) for the pressure on a system maintained at constant temperature.
+
+We look for other expressions for the pressure. The number of states and thus the entropy depend only on $U$ and on $V$, for a fixed number of particles, so that only the two variables $U$ and $V$ describe the system. The differential of the entropy is
+\[
+d\sigma(U,V)=\pdc\sigma UV\,dU+\pdc\sigma VU\,dV.
+\tag{27}\]
+This gives the differential change of the entropy for arbitrary independent differential changes $dU$ and $dV$. Assume now that we select $dU$ and $dV$ interdependently, in such a way that the two terms on the right-hand side of (27)
+% Source PDF 85
+\origpage{67}%
+cancel. The overall entropy change $d\sigma$ will be zero. If we denote these interdependent values of $dU$ and $dV$ by $(\delta U)_\sigma$ and $(\delta V)_\sigma$, the entropy change will be zero:
+\[
+0=\pdc\sigma UV(\delta U)_\sigma+\pdc\sigma VU(\delta V)_\sigma.
+\tag{28}\]
+After division by $(\delta V)_\sigma$,
+\[
+0=\pdc\sigma UV\frac{(\delta U)_\sigma}{(\delta V)_\sigma}+\pdc\sigma VU.
+\tag{29}\]
+But the ratio $(\delta U)_\sigma/(\delta V)_\sigma$ is the partial derivative of $U$ with respect to $V$ at constant $\sigma$:
+\[
+(\delta U)_\sigma/(\delta V)_\sigma\equiv(\partial U/\partial V)_\sigma.
+\tag{30}\]
+With this and the definition $1/\tau\equiv(\partial\sigma/\partial U)_V$, Eq.~(29) becomes
+\[
+\pdc UV\sigma=-\tau\pdc\sigma VU.
+\tag{31}\]
+By (26) the left-hand side of (31) is equal to $-p$, whence
+\[
+\boxed{p=\tau\pdc\sigma VU.}
+\tag{32}\]
+
+\subsection{Thermodynamic Identity}
+
+Consider again the differential (27) of the entropy; substitute the new result for the pressure and the definition of $\tau$ to obtain
+\[
+d\sigma=\frac1\tau\,dU+\frac p\tau\,dV,
+\tag{33}\]
+or
+\[
+\boxed{\tau d\sigma=dU+pdV.}
+\tag{34a}\]
+% Source PDF 86
+\origpage{68}%
+This useful relation will be called the \textbf{thermodynamic identity}. The form with $N$ variable will appear in (5.38). A simple transposition gives
+\[
+dU=\tau d\sigma-pdV,\qquad\text{or}\qquad dU=TdS-pdV.
+\tag{34b}\]
+If the actual process of change of state of the system is reversible, we can identify $\tau d\sigma$ as the heat added to the system and $-pdV$ as the work done on the system. The increase of energy is caused in part by mechanical work and in part by the transfer of heat. \textbf{Heat} is defined as the transfer of energy between two systems brought into thermal contact (Chapter~8).
+
+\section{Helmholtz Free Energy}
+
+The function
+\[
+\boxed{F\equiv U-\tau\sigma}
+\tag{35}\]
+is called the Helmholtz free energy. This function plays the part in thermal physics at constant temperature that the energy $U$ plays in ordinary mechanical processes, which are always understood to be at constant entropy, because no internal changes of state are allowed. The free energy tells us how to balance the conflicting demands of a system for minimum energy and maximum entropy. The Helmholtz free energy will be a minimum for a system $\sys$ in thermal contact with a reservoir $\res$, if the volume of the system is constant.
+
+We first show that $F$ is an extremum in equilibrium at constant $\tau$ and $V$. By definition, for infinitesimal reversible transfer from $\res$ to $\sys$,
+\[
+dF_\sys=dU_\sys-\tau d\sigma_\sys
+\tag{36}\]
+at constant temperature. But $1/\tau\equiv(\partial\sigma_\sys/\partial U_\sys)_V$, so that $dU_\sys=\tau d\sigma$ at constant volume. Therefore (36) becomes
+\[
+dF_\sys=0,
+\tag{37}\]
+which is the condition for $F$ to be an extremum with respect to all variations at constant volume and temperature. We like $F$ because we can calculate it from the energy eigenvalues $\eps_s$ of the system (see p.~\iref{72}{72}).
+
+% Source PDF 87
+\origpage{69}%
+\begin{comment}
+We can show that the extremum is a minimum. The total energy is $U=U_\res+U_\sys$. Then the total entropy is
+\[
+\begin{aligned}
+\sigma&=\sigma_\res+\sigma_\sys=\sigma_\res(U-U_\sys)+\sigma_\sys(U_\sys)\\
+&\simeq\sigma_\res(U)-U_\sys(\partial\sigma_\res/\partial U_\res)_{V,N}+\sigma_\sys(U_\sys).
+\end{aligned}
+\tag{38}\]
+We know that
+\[
+(\partial\sigma_\res/\partial U_\res)_{V,N}\equiv1/\tau,
+\tag{39}\]
+so that (38) becomes
+\[
+\sigma=\sigma_\res(U)-F_\sys/\tau,
+\tag{40}\]
+where $F_\sys=U_\sys-\tau\sigma_\sys$ is the free energy of the system. Now $\sigma_\res(U)$ is constant; and we recall that $\sigma=\sigma_\res+\sigma_\sys$ in equilibrium is a maximum with respect to $U_\sys$. It follows from (40) that $F_\sys$ must be a minimum with respect to $U_\sys$ when the system is in the most probable configuration. The free energy of the system at constant $\tau$, $V$ will increase for any departure from the equilibrium configuration.
+\end{comment}
+
+\begin{example}[Minimum Property of the Free Energy of a Paramagnetic System]{Minimum property of the free energy of a paramagnetic system}
+Consider the model system of Chapter~1, with $N_\up$ spins up and $N_\dn$ spins down. Let $N=N_\up+N_\dn$; the spin excess is $2s=N_\up-N_\dn$. The entropy in the Stirling approximation is found with the help of an approximate form of (1.31):
+\[
+\sigma(s)\simeq-\left(\frac12N+s\right)\log\left(\frac12+\frac sN\right)-\left(\frac12N-s\right)\log\left(\frac12-\frac sN\right).
+\tag{41}\]
+The energy in a magnetic field $B$ is $-2smB$, where $m$ is the magnetic moment of an elementary magnet. The free energy function (to be called the Landau function in Chapter~10) is $F_L(\tau,s,B)\equiv U(s,B)-\tau\sigma(s)$, or
+\[
+F_L(\tau,s,B)=-2smB+\left(\frac12N+s\right)\tau\log\left(\frac12+\frac sN\right)+\left(\frac12N-s\right)\tau\log\left(\frac12-\frac sN\right).
+\tag{42}\]
+At the minimum of $F_L(\tau,s,B)$ with respect to $s$, this function becomes equal to the equilibrium free energy $F(\tau,B)$. That is, $F_L(\tau,\av s,B)=F(\tau,B)$, because $\av s$ is a function of $\tau$ and $B$. The minimum of $F_L$ with respect to the spin excess occurs when
+\[
+(\partial F_L/\partial s)_{\tau,B}=0=-2mB+\tau\log\frac{N+2s}{N-2s}.
+\tag{43}\]
+% Source PDF 88
+\origpage{70}%
+Thus in the magnetic field $B$ the thermal equilibrium value of the spin excess $2s$ is given by
+\[
+\frac{N+\av{2s}}{N-\av{2s}}=\exp(2mB/\tau);\qquad\av{2s}=N\left(\frac{\exp(2mB/\tau)-1}{\exp(2mB/\tau)+1}\right),
+\tag{44}\]
+or, on dividing numerator and denominator by $\exp(mB/\tau)$,
+\[
+\av{2s}=N\tanh(mB/\tau).
+\tag{45}\]
+The magnetization $M$ is the magnetic moment per unit volume. If $n$ is the number of spins per unit volume, the magnetization in thermal equilibrium in the magnetic field is
+\[
+M=\av{2s}m/V=nm\tanh(mB/\tau).
+\tag{46}\]
+
+The free energy of the system in equilibrium can be obtained by substituting (45) in (42). It is easier, however, to obtain $F$ directly from the partition function for one magnet:
+\[
+Z=\exp(mB/\tau)+\exp(-mB/\tau)=2\cosh(mB/\tau).
+\tag{47}\]
+Now use the relation $F=-\tau\log Z$ as derived below. Multiply by $N$ to obtain the result for $N$ magnets. (The magnetization is derived more simply by the method of Problem~2.)
+\end{example}
+
+\subsection{Differential Relations}
+
+The differential of $F$ is
+\[
+dF=dU-\tau d\sigma-\sigma d\tau,
+\]
+or, with use of the thermodynamic identity (34a),
+\[
+dF=-\sigma d\tau-pdV,
+\tag{48}\]
+for which
+\[
+\boxed{\pdc F\tau V=-\sigma;\qquad\pdc FV\tau=-p.}
+\tag{49}\]
+These relations are widely used.
+
+The free energy $F$ in the result $p=-(\partial F/\partial V)_\tau$ acts as the effective energy for an \emph{isothermal} change of volume; contrast this result with (26). The result
+% Source PDF 89
+\origpage{71}%
+may be written as
+\[
+p=-\pdc UV\tau+\tau\pdc\sigma V\tau,
+\tag{50}\]
+by use of $F\equiv U-\tau\sigma$. The two terms on the right-hand side of (50) represent what we may call the energy pressure and the entropy pressure. The energy pressure $-(\partial U/\partial V)_\tau$ is dominant in most solids and the entropy pressure $\tau(\partial\sigma/\partial V)_\tau$ is dominant in gases and in elastic polymers such as rubber (Problem~10). The entropy contribution is testimony of the importance of the entropy: the naive feeling from simple mechanics that $-dU/dV$ must tell everything about the pressure is seriously incomplete for a process at constant temperature, because the entropy can change in response to the volume change even if the energy is independent of volume, as for an ideal gas at constant temperature.
+
+\begin{aside}[Maxwell Relation]{Maxwell relation}
+We can now derive one of a group of useful thermodynamic relations called Maxwell relations. Form the cross-derivatives $\partial^2F/\partial V\,\partial\tau$ and $\partial^2F/\partial\tau\,\partial V$, which must be equal to each other. It follows from (49) that
+\[
+(\partial\sigma/\partial V)_\tau=(\partial p/\partial\tau)_V,
+\tag{51}\]
+a relation that is not at all obvious. Other Maxwell relations will be derived later at appropriate points, by similar arguments. The methodology of obtaining thermodynamic relations is discussed by R.~Gilmore, J. Chem. Phys. \textbf{75}, 5964 (1981).
+\end{aside}
+
+\subsection{Calculation of \texorpdfstring{$F$ from $Z$}{F from Z}}
+
+Because $F\equiv U-\tau\sigma$ and $\sigma=-(\partial F/\partial\tau)_V$, we have the differential equation
+\[
+F=U+\tau(\partial F/\partial\tau)_V,\qquad\text{or}\qquad-\tau^2\partial(F/\tau)/\partial\tau=U.
+\tag{52}\]
+We show that this equation is satisfied by
+\[
+F/\tau=-\log Z,
+\tag{53}\]
+where $Z$ is the partition function. On substitution,
+\[
+\partial(F/\tau)/\partial\tau=-\partial\log Z/\partial\tau=-U/\tau^2
+\tag{54}\]
+% Source PDF 90
+\origpage{72}%
+by (12). This proves that
+\[
+\boxed{F=-\tau\log Z}
+\tag{55}\]
+satisfies the required differential equation (52).
+
+It would appear possible for $F/\tau$ to contain an additive constant $\alpha$ such that $F=-\tau\log Z+\alpha\tau$. However, the entropy must reduce to $\log g_0$ when the temperature is so low that only the $g_0$ coincident states at the lowest energy $\eps_0$ are occupied. In that limit $\log Z\to\log g_0-\eps_0/\tau$, so that $\sigma=-\partial F/\partial\tau\to\partial(\tau\log Z)/\partial\tau=\log g_0$ only if $\alpha=0$.
+
+We may write the result as
+\[
+Z=\exp(-F/\tau);
+\tag{56}\]
+and the Boltzmann factor (11) for the occupancy probability of a quantum state $s$ becomes
+\[
+P(\eps_s)=\frac{\exp(-\eps_s/\tau)}{Z}=\exp[(F-\eps_s)/\tau].
+\tag{57}\]
+
+\section{Ideal Gas: A First Look}
+
+\runin[One Atom in a Box]{One atom in a box}
+We calculate the partition function $Z_1$ of one atom of mass $M$ free to move in a cubical box of volume $V=L^3$. The orbitals of the free particle wave equation $-(\hbar^2/2M)\nabla^2\psi=\eps\psi$ are
+\[
+\psi(x,y,z)=A\sin(n_x\pi x/L)\sin(n_y\pi y/L)\sin(n_z\pi z/L),
+\tag{58}\]
+where $n_x$, $n_y$, $n_z$ are any positive integers, as in Chapter~1. Negative integers do not give independent orbitals, and a zero does not give a solution. The energy values are
+\[
+\eps_n=\frac{\hbar^2}{2M}\left(\frac\pi L\right)^2(n_x{}^2+n_y{}^2+n_z{}^2).
+\tag{59}\]
+We neglect the spin and all other structure of the atom, so that a state of the system is entirely specified by the values of $n_x$, $n_y$, $n_z$.
+
+% Source PDF 91
+\origpage{73}%
+The partition function is the sum over the states (59):
+\[
+Z_1=\sum_{n_x}\sum_{n_y}\sum_{n_z}\exp[-\hbar^2\pi^2(n_x{}^2+n_y{}^2+n_z{}^2)/2ML^2\tau].
+\tag{60}\]
+Provided the spacing of adjacent energy values is small in comparison with $\tau$, we may replace the summations by integrations:
+\[
+Z_1=\int_0^\infty dn_x\int_0^\infty dn_y\int_0^\infty dn_z\exp[-\alpha^2(n_x{}^2+n_y{}^2+n_z{}^2)].
+\tag{61}\]
+The notation $\alpha^2\equiv\hbar^2\pi^2/2ML^2\tau$ is introduced for convenience. The exponential may be written as the product of three factors
+\[
+\exp(-\alpha^2n_x{}^2)\exp(-\alpha^2n_y{}^2)\exp(-\alpha^2n_z{}^2),
+\]
+so that
+\[
+Z_1=\left(\int_0^\infty dn_x\exp(-\alpha^2n_x{}^2)\right)^3=(1/\alpha)^3\left(\int_0^\infty dx\exp(-x^2)\right)^3=\pi^{3/2}/8\alpha^3,
+\]
+whence
+\[
+Z_1=\frac{V}{(2\pi\hbar^2/M\tau)^{3/2}}=\nQ V=\nQ/n,
+\tag{62}\]
+in terms of the concentration $n=1/V$.
+
+Here
+\[
+\boxed{\nQ\equiv(M\tau/2\pi\hbar^2)^{3/2}}
+\tag{63}\]
+is called the \textbf{quantum concentration}. It is the concentration associated with one atom in a cube of side equal to the thermal average de Broglie wavelength, which is a length roughly equal to $\hbar/M\av v\sim\hbar/(M\tau)^{1/2}$. Here $\av v$ is a thermal average velocity. This concentration will keep turning up in the thermal physics of gases, in semiconductor theory, and in the theory of chemical reactions.
+
+For helium at atmospheric pressure at room temperature, $n\approx2.5\times10^{19}\unit{cm^{-3}}$ and $\nQ\approx0.8\times10^{25}\unit{cm^{-3}}$. Thus, $n/\nQ\approx3\times10^{-6}$, which is very
+% Source PDF 92
+\origpage{74}%
+small compared to unity, so that helium is very dilute under normal conditions. Whenever $n/\nQ\ll1$ we say that the gas is in the \textbf{classical regime}. An \textbf{ideal gas is defined as a gas of noninteracting atoms in the classical regime}.
+
+The thermal average energy of the atom in the box is, as in (12),
+\[
+U=\frac{\displaystyle\sum_n\eps_n\exp(-\eps_n/\tau)}{Z_1}=\tau^2(\partial\log Z_1/\partial\tau),
+\tag{64}\]
+because $Z_1{}^{-1}\exp(-\eps_n/\tau)$ is the probability the system is in the state $n$. From (62),
+\[
+\log Z_1=-\tfrac32\log(1/\tau)+\text{terms independent of }\tau,
+\]
+so that for an ideal gas of one atom
+\[
+\boxed{U=\tfrac32\tau.}
+\tag{65}\]
+If $\tau=\kB T$, where $\kB$ is the Boltzmann constant, then $U=\tfrac32\kB T$, the well-known result for the energy per atom of an ideal gas.
+
+The thermal average occupancy of a free particle orbital satisfies the inequality
+\[
+Z_1{}^{-1}\exp(-\eps_n/\tau)<Z_1{}^{-1}=n/\nQ,
+\]
+which sets an upper limit of $4\times10^{-6}$ for the occupancy of an orbital by a helium atom at standard concentration and temperature. For the classical regime to apply, this occupancy must be $\ll1$. We note that $\eps_n$ as defined by (59) is always positive for a free atom.
+
+\begin{example}[$N$ Atoms in a Box]{$\boldsymbol N$ atoms in a box}
+There follows now a tricky argument that we will use temporarily until we develop in Chapter~6 a powerful method to deal with the problem of many noninteracting identical atoms in a box. We first treat an ideal gas of $N$ atoms in a box, all atoms of different species or different isotopes. This is a simple extension of the one atom result. We then discuss the major correction factor that arises when all atoms are identical, of the same isotope of the same species.
+
+% Source PDF 93
+\origpage{75}%
+If we have one atom in each of $N$ distinct boxes (Figure~3.7), the partition function is the product of the separate one atom partition functions:
+\[
+Z_{N\text{ boxes}}=Z_1(1)\,Z_1(2)\cdots Z_1(N),
+\tag{66}\]
+because the product on the right-hand side includes every independent state of the $N$ boxes, such as the state of energy
+\[
+\eps_\alpha(1)+\eps_\beta(2)+\cdots\eps_\zeta(N),
+\tag{67}\]
+where $\alpha,\beta,\ldots\zeta$ denote the orbital indices of atoms in the successive boxes. The result (66) also gives the partition function of $N$ noninteracting atoms all of different species in a single box (Figure~3.8):
+\[
+Z_\alpha(\bullet)\,Z_\beta(\square)\,Z_\gamma(\ast)\cdots Z_\zeta(\triangle),
+\]
+this being the same problem because the energy eigenvalues are the same as for (67). If the masses of all these different atoms happened to be the same, the total partition function would be $Z_1{}^N$, where $Z_1$ is given by (62).
+
+When we consider the more common problem of $N$ identical particles in one box, we have to correct $Z_1{}^N$ because it overcounts the distinct states of the $N$ identical particle system. Particles of a single species are not distinguishable: electrons do not carry registration numbers. For two labeled particles $\bullet$ and $\ast$ in a single box, the state $\eps_\alpha(\bullet)+\eps_\beta(\ast)$ and the state $\eps_\alpha(\ast)+\eps_\beta(\bullet)$ are distinct states, and both combinations must be counted in the partition function. But for two identical particles the state of energy $\eps_\alpha+\eps_\beta$ is the identical state as $\eps_\beta+\eps_\alpha$, and only one entry is to be made in the state sum in the partition function.
+
+% Source PDF 94
+\origpage{76}%
+If the orbital indices are all different, each entry will occur $N!$ times in $Z_1{}^N$, whereas the entry should occur only once if the particles are identical. Thus, $Z_1{}^N$ overcounts the states by a factor of $N!$, and the correct partition function for $N$ identical particles is
+\[
+\boxed{Z_N=\frac{1}{N!}Z_1{}^N=\frac{1}{N!}(\nQ V)^N}
+\tag{68}\]
+in the classical regime. Here $\nQ=(M\tau/2\pi\hbar^2)^{3/2}$ from (63).
+
+There is a step in the argument where we assume that all $N$ occupied orbitals are always different orbitals. It is no simple matter to evaluate directly the error introduced by this approximation, but later we will confirm by another method the validity of (68) in the classical regime $n\ll\nQ$. The $N!$ factor changes the result for the entropy of the ideal gas. The entropy is an experimentally measurable quantity, and it has been confirmed that the $N!$ factor is correct in this low concentration limit.
+\end{example}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig3-07}
+  \caption{An $N$ particle system of free particles with one particle in each of $N$ boxes. The energy is $N$ times that for one particle in one box.}\label{fig:3.7}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig3-08}
+  \caption{Atoms of different species in a single box.}\label{fig:3.8}
+\end{figure}
+
+\runin{Energy}
+The energy of the ideal gas follows from the $N$ particle partition function by use of (12):
+\[
+U=\tau^2(\partial\log Z_N/\partial\tau)=\tfrac32N\tau,
+\tag{69}\]
+consistent with (65) for one particle. The free energy is
+\[
+F=-\tau\log Z_N=-\tau\log Z_1{}^N+\tau\log N!.
+\tag{70}\]
+With the earlier result $Z_1=\nQ V=(M\tau/2\pi\hbar^2)^{3/2}V$ and the Stirling approximation $\log N!\simeq N\log N-N$, we have
+\[
+F=-\tau N\log[(M\tau/2\pi\hbar^2)^{3/2}V]+\tau N\log N-\tau N.
+\tag{71}\]
+From the free energy we can calculate the entropy and the pressure of the ideal gas of $N$ atoms. The pressure follows from (49):
+\[
+p=-(\partial F/\partial V)_\tau=N\tau/V,
+\tag{72}\]
+or
+\[
+\boxed{pV=N\tau,}
+\tag{73}\]
+% Source PDF 95
+\origpage{77}%
+which is called the \textbf{ideal gas law}. In conventional units,
+\[
+pV=N\kB T.
+\tag{74}\]
+The entropy follows from (49):
+\[
+\sigma=-(\partial F/\partial\tau)_V=N\log[(M\tau/2\pi\hbar^2)^{3/2}V]+\tfrac32N-N\log N+N,
+\tag{75}\]
+or
+\[
+\boxed{\sigma=N[\log(\nQ/n)+\tfrac52],}
+\tag{76}\]
+with the concentration $n\equiv N/V$. This result is known as the \textbf{Sackur-Tetrode equation} for the entropy of a monatomic ideal gas. It agrees with experiment. The result involves $\hbar$ through the term $\nQ$, so even for the classical ideal gas the entropy involves a quantum concept. We shall derive these results again in Chapter~6 by a direct method that does not explicitly involve the $N!$ or identical particle argument. The energy (69) also follows from $U=F+\tau\sigma$; with use of (71) and (76) we have $U=\tfrac32N\tau$.
+
+\begin{example}[Equipartition of Energy]{Equipartition of energy}
+The energy $U=\tfrac32N\tau$ from (69) is ascribed to a contribution $\half\tau$ from each ``degree of freedom'' of each particle, where the number of degrees of freedom is the number of dimensions of the space in which the atoms move: 3 in this example. In the classical form of statistical mechanics, the partition function contains the kinetic energy of the particles in an integral over the momentum components $p_x$, $p_y$, $p_z$. For one free particle
+\[
+Z_1\propto\iiint\exp[-(p_x{}^2+p_y{}^2+p_z{}^2)/2M\tau]\,dp_x\,dp_y\,dp_z,
+\tag{77}\]
+a result similar to (61). The limits of integration are $\pm\infty$ for each component. The thermal average energy may be calculated by use of (12) and is equal to $\tfrac32\tau$.
+
+The result is generalized in the classical theory. Whenever the hamiltonian of the system is homogeneous of degree 2 in a canonical momentum component, the classical limit of the thermal average kinetic energy associated with that momentum will be $\half\tau$. Further, if the hamiltonian is homogeneous of degree 2 in a position coordinate component, the thermal average potential energy associated with that coordinate will also be $\half\tau$. The result thus
+% Source PDF 96
+\origpage{78}%
+applies to the harmonic oscillator in the classical limit. The quantum results for the harmonic oscillator and for the diatomic rotator are derived in Problems 3 and 6, respectively. At high temperatures the classical limits are attained, as in Figure~3.9.
+\end{example}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig3-09}
+  \caption{Heat capacity at constant volume of one molecule of H$_2$ in the gas phase. The vertical scale is in fundamental units; to obtain a value in conventional units, multiply by $\kB$. The contribution from the three translational degrees of freedom is $\tfrac32$; the contribution at high temperatures from the two rotational degrees of freedom is 1; and the contribution from the potential and kinetic energy of the vibrational motion in the high temperature limit is 1. The classical limits are attained when $\tau\gg$ relevant energy level separations.}\label{fig:3.9}
+\end{figure}
+
+\begin{example}[Entropy of Mixing]{Entropy of mixing}
+In Chapter~1 we calculated the number of possible arrangements of A and B in a solid made up of $N-t$ atoms A and $t$ atoms B. We found in (1.20) for the number of arrangements:
+\[
+g(N,t)=\frac{N!}{(N-t)!\,t!}.
+\tag{78}\]
+The entropy associated with these arrangements is
+\[
+\sigma(N,t)=\log g(N,t)=\log N!-\log(N-t)!-\log t!,
+\tag{79}\]
+and is plotted in Figure~3.10 for $N=20$. This contribution to the total entropy of an alloy
+% Source PDF 97
+\origpage{79}%
+system is called the \textbf{entropy of mixing}. The result (79) may be put in a more convenient form by use of the Stirling approximation:
+\begin{align*}
+\sigma(N,t)&\simeq N\log N-N-(N-t)\log(N-t)+N-t-t\log t+t\\
+&=N\log N-(N-t)\log(N-t)-t\log t\\
+&=-(N-t)\log(1-t/N)-t\log(t/N),
+\end{align*}
+or, with $x\equiv t/N$,
+\[
+\sigma(x)=-N[(1-x)\log(1-x)+x\log x].
+\tag{80}\]
+This result gives the entropy of mixing of an alloy $\mathrm A_{1-x}\mathrm B_x$ treated as a random (homogeneous) solid solution. The problem is developed in detail in Chapter~11.
+
+We ask: Is the homogeneous solid solution the equilibrium condition of a mixture of A and B atoms, or is the equilibrium a two-phase system, such as a mixture of crystallites of pure A and crystallites of pure B? The complete answer is the basis of much of the science of metallurgy: the answer will depend on the temperature and on the interatomic interaction energies $U_{\mathrm{AA}}$, $U_{\mathrm{BB}}$, and $U_{\mathrm{AB}}$. In the special case that the interaction energies between
+% Source PDF 98
+\origpage{80}%
+AA, BB, and AB neighbor pairs are all equal, the homogeneous solid solution will have a lower free energy than the corresponding mixture of crystallites of the pure elements. The free energy of the solid solution $\mathrm A_{1-x}\mathrm B_x$ is
+\[
+F=F_0-\tau\sigma(x)=F_0+N\tau[(1-x)\log(1-x)+x\log x],
+\tag{81}\]
+which we must compare with
+\[
+F=(1-x)F_0+xF_0=F_0
+\tag{82}\]
+for the mixture of A and B crystals in the proportion $(1-x)$ to $x$. The entropy of mixing is always positive---all entropies are positive---so that the solid solution has the lower free energy in this special case.
+
+There is a tendency for at least a very small proportion of any element B to dissolve in any other element A, even if a strong repulsive energy exists between a B atom and the surrounding A atoms. Let this repulsive energy be denoted by $U$, a positive quantity. If a very small proportion $x\ll1$ of B atoms is present, the total repulsive energy is $xNU$, where $xN$ is the number of B atoms. The mixing entropy (80) is approximately
+\[
+\sigma=-xN\log x
+\tag{83}\]
+in this limit, so that the free energy is
+\[
+F(x)=N(xU+\tau x\log x),
+\tag{84}\]
+which has a minimum when
+\[
+\partial F/\partial x=N(U+\tau\log x+\tau)=0,
+\tag{85}\]
+or
+\[
+x=\exp(-1)\exp(-U/\tau).
+\tag{86}\]
+This shows there is a natural impurity content in all crystals.
+\end{example}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig3-10}
+  \caption{Mixing entropy of a random binary alloy as a function of the proportions of the constituent atoms A and B. The curve plotted was calculated for a total of 20 atoms. We see that this entropy is a maximum when A and B are present in equal proportions ($x=0.5$), and the entropy is zero for pure A or pure B.}\label{fig:3.10}
+\end{figure}
+
+\section{Summary}
+\begin{summary}
+\item The factor
+\[
+P(\eps_s)=\exp(-\eps_s/\tau)/Z
+\]
+is the probability of finding a system in a state $s$ of energy $\eps_s$ when the system
+% Source PDF 99
+\origpage{81}%
+is in thermal contact with a large reservoir at temperature $\tau$. The number of particles in the system is assumed constant.
+\item The partition function is
+\[
+Z\equiv\sum_s\exp(-\eps_s/\tau).
+\]
+\item The pressure is given by
+\[
+p=-(\partial U/\partial V)_\sigma=\tau(\partial\sigma/\partial V)_U.
+\]
+\item The Helmholtz free energy is defined as $F\equiv U-\tau\sigma$. It is a minimum in equilibrium for a system held at constant $\tau$, $V$.
+\item $\sigma=-(\partial F/\partial\tau)_V;\qquad p=-(\partial F/\partial V)_\tau$.
+\item $F=-\tau\log Z$. This result is very useful in calculations of $F$ and of quantities such as $p$ and $\sigma$ derived from $F$.
+\item For an ideal monatomic gas of $N$ atoms of spin zero,
+\[
+Z_N=(\nQ V)^N/N!,
+\]
+if $n=N/V\ll\nQ$. The quantum concentration $\nQ\equiv(M\tau/2\pi\hbar^2)^{3/2}$. Further,
+\[
+pV=N\tau;\qquad\sigma=N[\log(\nQ/n)+\tfrac52];\qquad C_V=\tfrac32N.
+\]
+\item A process is reversible if the system remains infinitesimally close to the equilibrium state at all times during the process.
+\end{summary}
+
+\section{Problems}
+
+\problem[Free Energy of a Two State System]{Free energy of a two state system}
+(a) Find an expression for the free energy as a function of $\tau$ of a system with two states, one at energy 0 and one at energy $\eps$. (b) From the free energy, find expressions for the energy and entropy of the system. The entropy is plotted in Figure~3.11.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig3-11}
+  \caption{Entropy of a two-state system as a function of $\tau/\eps$. Notice that $\sigma(\tau)\to\log2$ as $\tau\to\infty$.}\label{fig:3.11}
+\end{figure}
+
+\problem[Magnetic Susceptibility]{Magnetic susceptibility}
+(a) Use the partition function to find an exact expression for the magnetization $M$ and the susceptibility $\chi\equiv dM/dB$ as a function of temperature and magnetic field for the model system of magnetic moments in a magnetic field. The result for the magnetization is $M=nm\tanh(mB/\tau)$, as derived in (46) by another method. Here $n$ is the particle
+% Source PDF 100
+\origpage{82}%
+concentration. The result is plotted in Figure~3.12. (b) Find the free energy and express the result as a function only of $\tau$ and the parameter $x\equiv M/nm$. (c) Show that the susceptibility is $\chi=nm^2/\tau$ in the limit $mB\ll\tau$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig3-12}
+  \caption{Plot of the total magnetic moment as a function of $mB/\tau$. Notice that at low $mB/\tau$ the moment is a linear function of $mB/\tau$, but at high $mB/\tau$ the moment tends to saturate.}\label{fig:3.12}
+\end{figure}
+
+\problem[Free Energy of a Harmonic Oscillator]{Free energy of a harmonic oscillator}
+A one-dimensional harmonic oscillator has an infinite series of equally spaced energy states, with $\eps_s=s\hbar\omega$, where
+% Source PDF 101
+\origpage{83}%
+$s$ is a positive integer or zero, and $\omega$ is the classical frequency of the oscillator. We have chosen the zero of energy at the state $s=0$. (a) Show that for a harmonic oscillator the free energy is
+\[
+F=\tau\log[1-\exp(-\hbar\omega/\tau)].
+\tag{87}\]
+Note that at high temperatures such that $\tau\gg\hbar\omega$ we may expand the argument of the logarithm to obtain $F\simeq\tau\log(\hbar\omega/\tau)$. (b) From (87) show that the entropy is
+\[
+\sigma=\frac{\hbar\omega/\tau}{\exp(\hbar\omega/\tau)-1}-\log[1-\exp(-\hbar\omega/\tau)].
+\tag{88}\]
+The entropy is shown in Figure~3.13 and the heat capacity in Figure~3.14.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig3-13}
+  \caption{Entropy versus temperature for harmonic oscillator of frequency $\omega$.}\label{fig:3.13}
+\end{figure}
+
+\problem[Energy Fluctuations]{Energy fluctuations}
+Consider a system of fixed volume in thermal contact with a reservoir. Show that the mean square fluctuation in the energy of the system is
+\[
+\av{(\eps-\av\eps)^2}=\tau^2(\partial U/\partial\tau)_V.
+\tag{89}\]
+Here $U$ is the conventional symbol for $\av\eps$. \emph{Hint}: Use the partition function $Z$ to relate $\partial U/\partial\tau$ to the mean square fluctuation. Also, multiply out the term $(\cdots)^2$. \emph{Note}: The temperature $\tau$ of a system is a quantity that by definition does
+% Source PDF 102
+\origpage{84}%
+not fluctuate in value when the system is in thermal contact with a reservoir. Any other attitude would be inconsistent with our definition of the temperature of a system. The energy of such a system may fluctuate, but the temperature does not. Some workers do not adhere to a rigorous definition of temperature. Thus Landau and Lifshitz give the result
+\[
+\av{(\Delta\tau)^2}=\tau^2/C_V,
+\tag{90}\]
+but this should be viewed as just another form of (89) with $\Delta\tau$ set equal to $\Delta U/C_V$. We know that $\Delta U=C_V\Delta\tau$, whence (90) becomes $\av{(\Delta U)^2}=\tau^2C_V$, which is our result (89).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig3-14}
+  \caption{Heat capacity versus temperature for harmonic oscillator of frequency $\omega$. The horizontal scale is in units of $\tau/\hbar\omega$, which is identical with $T/\theta_E$, where $\theta_E$ is called the \textbf{Einstein temperature}. In the high temperature limit $C_V\to\kB$, or 1 in fundamental units. This value is known as the classical value. At low temperatures $C_V$ decreases exponentially.}\label{fig:3.14}
+\end{figure}
+
+\problem[Overhauser Effect]{Overhauser effect}
+Suppose that by a suitable external mechanical or electrical arrangement one can add $\alpha\eps$ to the energy of the heat reservoir whenever the reservoir passes to the system the quantum of energy $\eps$. The net increase of energy of the reservoir is $(\alpha-1)\eps$. Here $\alpha$ is some numerical factor, positive or negative. Show that the effective Boltzmann factor for this abnormal system is given by
+\[
+P(\eps)\propto\exp[-(1-\alpha)\eps/\tau].
+\tag{91}\]
+This reasoning gives the statistical basis of the Overhauser effect whereby the nuclear polarization in a magnetic field can be enhanced above the thermal equilibrium polarization. Such a condition requires the active supply of energy to the system from an external source. The system is not in equilibrium, but is said to be in a steady state. Cf.\ A.~W. Overhauser, Phys. Rev. \textbf{92}, 411 (1953).
+
+\problem[Rotation of Diatomic Molecules]{Rotation of diatomic molecules}
+In our first look at the ideal gas we considered only the translational energy of the particles. But molecules can rotate,
+% Source PDF 103
+\origpage{85}%
+with kinetic energy. The rotational motion is quantized; and the energy levels of a diatomic molecule are of the form
+\[
+\eps(j)=j(j+1)\eps_0
+\tag{92}\]
+where $j$ is any positive integer including zero: $j=0,1,2,\ldots$. The multiplicity of each rotational level is $g(j)=2j+1$. (a) Find the partition function $Z_R(\tau)$ for the rotational states of one molecule. Remember that $Z$ is a sum over all states, not over all levels---this makes a difference. (b) Evaluate $Z_R(\tau)$ approximately for $\tau\gg\eps_0$, by converting the sum to an integral. (c) Do the same for $\tau\ll\eps_0$, by truncating the sum after the second term. (d) Give expressions for the energy $U$ and the heat capacity $C$, as functions of $\tau$, in both limits. Observe that the rotational contribution to the heat capacity of a diatomic molecule approaches 1 (or, in conventional units, $\kB$) when $\tau\gg\eps_0$. (e) Sketch the behavior of $U(\tau)$ and $C(\tau)$, showing the limiting behaviors for $\tau\to\infty$ and $\tau\to0$.
+
+\problem[Zipper Problem]{Zipper problem}
+A zipper has $N$ links; each link has a state in which it is closed with energy 0 and a state in which it is open with energy $\eps$. We require, however, that the zipper can only unzip from the left end, and that the link number $s$ can only open if all links to the left ($1,2,\ldots,s-1$) are already open. (a) Show that the partition function can be summed in the form
+\[
+Z=\frac{1-\exp[-(N+1)\eps/\tau]}{1-\exp(-\eps/\tau)}.
+\tag{93}\]
+(b) In the limit $\eps\gg\tau$, find the average number of open links. The model is a very simplified model of the unwinding of two-stranded DNA molecules---see C.~Kittel, Amer. J. Physics \textbf{37}, 917 (1969).
+
+\problem[Quantum Concentration]{Quantum concentration}
+Consider one particle confined to a cube of side $L$; the concentration in effect is $n=1/L^3$. Find the kinetic energy of the particle when in the ground orbital. There will be a value of the concentration for which this zero-point quantum kinetic energy is equal to the temperature $\tau$. (At this concentration the occupancy of the lowest orbital is of the order of unity; the lowest orbital always has a higher occupancy than any other orbital.) Show that the concentration $n_0$ thus defined is equal to the quantum concentration $\nQ$ defined by (63), within a factor of the order of unity.
+
+\problem[Partition Function for Two Systems]{Partition function for two systems}
+Show that the partition function $Z(1+2)$ of two independent systems 1 and 2 in thermal contact at a common temperature $\tau$ is equal to the product of the partition functions of the separate systems:
+\[
+Z(1+2)=Z(1)Z(2).
+\tag{94}\]
+
+% Source PDF 104
+\origpage{86}%
+\problem[Elasticity of Polymers]{Elasticity of polymers}
+The thermodynamic identity for a one-dimensional system is
+\[
+\tau d\sigma=dU-fdl
+\tag{95}\]
+when $f$ is the external force exerted on the line and $dl$ is the extension of the line. By analogy with (32) we form the derivative to find
+\[
+-\frac f\tau=\pdc\sigma lU.
+\tag{96}\]
+The direction of the force is opposite to the conventional direction of the pressure.
+
+We consider a polymeric chain of $N$ links each of length $\rho$, with each link equally likely to be directed to the right and to the left. (a) Show that the number of arrangements that give a head-to-tail length of $l=2|s|\rho$ is
+\[
+g(N,-s)+g(N,s)=\frac{2N!}{(\half N+s)!\,(\half N-s)!}.
+\tag{97}\]
+(b) For $|s|\ll N$ show that
+\[
+\sigma(l)=\log[2g(N,0)]-l^2/2N\rho^2.
+\tag{98}\]
+(c) Show that the force at extension $l$ is
+\[
+f=l\tau/N\rho^2.
+\tag{99}\]
+The force is proportional to the temperature. The force arises because the polymer wants to curl up: the entropy is higher in a random coil than in an uncoiled configuration. Warming a rubber band makes it contract; warming a steel wire makes it expand. The theory of rubber elasticity is discussed by H.~M. James and E.~Guth, Journal of Chemical Physics \textbf{11}, 455 (1943); Journal of Polymer Science \textbf{4}, 153 (1949); see also L.~R.~G. Treloar, \emph{Physics of rubber elasticity}, Oxford, 1958.
+
+\problem[One-Dimensional Gas]{One-dimensional gas}
+Consider an ideal gas of $N$ particles, each of mass $M$, confined to a one-dimensional line of length $L$. Find the entropy at temperature $\tau$. The particles have spin zero.

@@ -1,0 +1,9 @@
+\begin{tikzpicture}[font=\footnotesize,x=.6cm,y=.028cm]
+\draw (-7.5,0) rectangle (7.5,272);
+\foreach \s/\g in {-5/1,-4/10,-3/45,-2/120,-1/210,0/252,1/210,2/120,3/45,4/10,5/1}{
+  \draw[BodyBlue,line width=.8pt,fill=BodyBlue!7] (\s-.5,0) rectangle (\s+.5,\g);
+  \node[above,inner sep=2pt] at (\s,\g) {\g};
+  \pgfmathtruncatemacro\t{2*\s}
+  \node[below] at (\s,0) {$\t$};}
+\node at (0,-26) {Spin excess $2s$};
+\end{tikzpicture}
