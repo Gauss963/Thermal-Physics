@@ -1,5 +1,5 @@
 % Kittel & Kroemer, THERMAL PHYSICS (Second edition)
-% LaTeX transcription, Chapters 1--12. Compile with: latexmk -xelatex main.tex  (or: tectonic main.tex)
+% LaTeX transcription, complete text. Compile with: latexmk -xelatex main.tex  (or: tectonic main.tex)
 \documentclass[11pt,a4paper,twoside,openany]{book}
 
 \usepackage[T1]{fontenc}
@@ -169,6 +169,7 @@
 \newcommand{\origpage}[1]{\hypertarget{original.#1}{}}
 % Page numbers of the original edition; click to open the corresponding text.
 \newcommand{\iref}[2]{\hyperlink{original.#1}{#2}}
+\providecommand{\lambdabar}{{\mkern1mu\mathchar'26\mkern-10mu\lambda}} % reduced wavelength
 \DeclareMathOperator{\csch}{csch}
 \DeclareMathOperator{\sech}{sech}
 
@@ -235,7 +236,6 @@
 \input{chapter5}
 \input{chapter6}
 \input{chapter7}
-% Not yet transcribed:
 \input{chapter8}
 \input{chapter9}
 \input{chapter10}
@@ -244,13 +244,13 @@
 \input{chapter13}
 \input{chapter14}
 \input{chapter15}
-%\appendix
-%\input{appendixA}
-%\input{appendixB}
-%\input{appendixC}
-%\input{appendixD}
-%\input{appendixE}
-%\backmatter
-%\input{index}
+
+% ================= Appendices =================
+\input{appendix}
+
+% ================= Back matter =================
+\backmatter
+\input{index}
+\input{endpapers}
 
 \end{document}

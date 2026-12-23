@@ -1,0 +1,15 @@
+% Appendices: "Appendix A" instead of "Chapter 1" in the headings and running heads
+\stopcontents[chapters] % end the contents list of Chapter 15
+\appendix
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries}
+  {\Large Appendix \thechapter}
+  {1.5ex}
+  {\LARGE}
+  [\vspace{.6ex}{\titlerule[1.2pt]}]
+\renewcommand{\chaptermark}[1]{\markboth{Appendix \thechapter: #1}{Appendix \thechapter: #1}}
+\input{appendixA}
+\input{appendixB}
+\input{appendixC}
+\input{appendixD}
+\input{appendixE}

@@ -1,0 +1,202 @@
+% Source PDF 463
+\chapter{Temperature Scales}
+\origpage{445}%
+
+\section{Definition of the Kelvin Scale}
+
+Numerical values of temperature\fn{We appreciate the assistance of Norman E. Phillips in the preparation of this appendix.}$^{,}$\fn{The ultimate survey of the state of development of precise temperature measurements is the proceedings of an international symposium taking place every few years under the title \emph{Temperature, its measurement and control in science and industry}. The proceedings are published under the same title Vol.~1. C.~O. Fairchild, editor; Reinhold, 1940. This volume is largely obsolete. Vol.~2: E.~C. Wolfe, editor; Reinhold, 1955. Although no longer reflecting the state of the art, this volume is still useful for its thorough introductory discussions of principles of various methods of temperature measurements, not all of which are repeated in the later volumes. Vol.~3 (3 parts): C.~M. Herzfeld, editor; Reinhold, 1962. Perhaps the most useful volume because of its introductory discussion of principles of various methods of temperature measurements. Vol.~4 (3 parts): H.~H. Plumb, editor; Instrument Society of America, Pittsburgh, 1972. Most useful for representing the state of the art of various methods of temperature measurements; contains less introductory review material than Vol.~3.} are not expressed in practice in terms of the fundamental temperature $\tau$, whose unit is the unit of energy, but on the (absolute) thermodynamic temperature scale $T$, the \textbf{Kelvin scale}, whose unit is the kelvin, symbol K. The kelvin was defined in 1954 by international agreement as the fraction $1/273.16$ of the temperature $T_t$ of the triple point of pure water. Hence, by this definition, $T_t\equiv273.16\unit{K}$, exactly. This temperature is $0.01\unit{K}$ above the atmospheric-pressure freezing point of water (the ice point), $T_0=273.15\unit{K}$. The triple point is more easily and accurately reproducible than the ice point. The triple point establishes itself automatically in any clean evacuated vessel that is partially backfilled with pure water and cooled until part but not all of the water is frozen, leading to an equilibrium between solid ice, liquid water, and the water vapor above the ice-water mixture.
+
+The \textbf{Celsius temperature scale} $t$ is defined in terms of the Kelvin scale, by
+\[
+t\equiv T-273.15\unit{K}.
+\tag{1}\]
+Temperatures on this scale are expressed in degrees Celsius, symbol $^\circ$C. Temperature differences have the same value on both Kelvin and Celsius scales.
+
+The conversion factor $\kB$ between the fundamental temperature $\tau$ and the Kelvin temperature,
+\[
+\tau=\kB T,
+\tag{2}\]
+% Source PDF 464
+\origpage{446}%
+is called the \textbf{Boltzmann constant}. Its numerical value must be determined experimentally; the best current value\fn{E.~R. Cohen and B.~N. Taylor, J. Phys. Chem. Reference Data \textbf{2}, No.~4 (1973).} is
+\[
+\kB=(1.380662\pm0.000044)\times10^{-16}\unit{erg\,K^{-1}}.
+\tag{3}\]
+
+The value of the Boltzmann constant is determined with the aid of certain model systems whose structures are sufficiently simple that one can calculate the energy distribution of the quantum states, and from it the entropy as a function of the energy, $\sigma=\sigma(U)$. The fundamental temperature as a function of the energy is $\tau(U)=(\partial\sigma/\partial U)^{-1}$. Examples of model systems used in the determination of $\kB$ are the following:
+
+\runin{(a) Ideal gas}
+In the limit of low particle concentration all gases behave as ideal gases, satisfying $pV=N\kB T$. One obtains $\kB$ by measuring the $pV$ product of a known amount of gas at a known kelvin temperature $T$, extrapolated to vanishing pressure. The determination of the number of particles $N$ invariably involves the Avogadro constant $N_A$, independently known.
+
+\runin{(b) Black body radiation}
+We can obtain $\kB$ by fitting the measured spectral distribution of a black body of known Kelvin temperature $T$ to the Planck radiation law (Chapter~4). Because this law involves $\tau$ through the ratio $\hbar\omega/\tau=\hbar\omega/\kB T$, this determination requires the independent knowledge of Planck's constant.
+
+\runin{(c) Spin paramagnetism}
+In the limit of vanishing interaction the magnetic moment $M$ of a system of $N$ spins in a magnetic field $B$, at temperature $\tau$, is given by Eq.~(3.46). Various paramagnetic salts, such as cerous magnesium nitrate (CMN) are good approximations to noninteracting spin systems if the temperature is not too low. By fitting measured values of $M$ as a function of $B/T$ to (3.46) we can determine the ratio $m/\kB$, where $m$ is the intrinsic magnetic moment of the electron, known independently. Usually only the low-field portion is used, in which case the number of spins must also be known, which involves again $N_A$. Precision results require correction for weak residual spin interactions, similar to corrections for particle interactions in a gas.
+
+The $\kB$ value given in (3) is a weighted average of several determinations. With an uncertainty of about 32 parts per million, it is one of the least accurately known fundamental constants. Most of this uncertainty is due to the difficulty of the measurements and to the nonideality of the systems used for these measurements. About 5 parts per million are due to the limited accuracy with which $\hbar$ and $N_A$ are known.
+
+% Source PDF 465
+\origpage{447}%
+When expressing temperature as conventional Kelvin temperature $T$ rather than fundamental temperature $\tau$, it is customary to absorb the Boltzmann constant into the definition of a conventional entropy $S$,
+\[
+S\equiv\kB\sigma.
+\tag{4}\]
+The relation $\dbar Q=\tau d\sigma$ between reversible heat transfer and entropy transfer then becomes
+\[
+\dbar Q=TdS.
+\tag{5}\]
+
+\section{Primary and Secondary Thermometers}
+
+Any accurately measurable physical property $X$ whose value is an accurately known function of the temperature, $X=X(T)$, may be used as a thermometric parameter to measure the temperature of the system possessing the property $X$ and of any system in thermal equilibrium with it. Used in this way, the system with the property $X$ is a thermometer. The principles underlying the most commonly used thermometers are listed in Tables~B.1 and~B.2. The thermometers listed in Table~B.2 are called secondary thermometers, defined as thermometers whose temperature dependence $X(T)$ must be calibrated empirically, by comparison with another thermometer whose calibration is already known. The calibration of all secondary thermometers must ultimately be traceable to a primary thermometer. But once calibrated, secondary thermometers are easier to use and are more reproducible than the primary thermometers available at the same temperature.
+
+Any calculable model system that can be used to determine the value of the Boltzmann constant $\kB$ can be used as a primary thermometer, and the three model systems discussed above are the most important primary thermometers (Table~B.1).
+
+The precision and accuracy of thermometers vary greatly. Precision is expressed by the variation $\Delta T$ observed when the same temperature is measured at different times with the same instrument. Accuracy is expressed by the uncertainty $\Delta T$ with which the thermometer reproduces the true Kelvin scale. Secondary thermometers based on electrical resistance measurements may achieve a precision of 1 part in $10^5$. The precision of thermometers based on mechanical pressure measurements is much poorer, particularly at low pressures. For example, helium vapor pressure thermometers at the lower end of their useful range have a precision of about 1 part in $10^3$. The accuracy of secondary thermometers is limited by the accuracy of the primary thermometers
+% Source PDF 466
+\origpage{448}%
+% Source PDF 467
+\origpage{449}%
+used to calibrate them. The accuracy of primary thermometers is limited by their relatively poor precision and by residual variations between different thermometers. As a rough estimate, the present-day accuracy of primary thermometers is about 1 part in $10^4$ above $100\unit{K}$, about 1 part in $10^3$ around $1\unit{K}$, and about 1 part in $10^2$ near $0.01\unit{K}$.
+
+\begin{table}[htbp]
+  \caption{Principles of the most important primary thermometers}\label{tab:B.1}
+  \centering\footnotesize\setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}ll@{\hspace{.8em}}lll@{}}
+  \toprule
+  & & & Typical & Temperature\\
+  Model system and & Defining & & working & range used\\
+  property utilized & equation & & substances & [K]\\
+  \midrule
+  Ideal gas\\
+  \quad a)\enspace Static pressure at constant volume & $pV=N\tau$; & (3.73) & \He4, $\mathrm{N_2}$ & 4--1400\\
+  \quad b)\enspace Speed of sound & $v_s=(\gamma\tau/M)^{1/2}$; & (15.43) & \He3, \He4 & 2--20\\
+  Magnetic susceptibility of noninteracting\\
+  spin system & $\chi=nm^2/\tau$; & (3.46)* & &\\
+  \quad a)\enspace Electronic spins & & & CMN$^\dagger$ & 0.001--4\\
+  \quad b)\enspace Nuclear spins & & & Metals: Cu, Tl, Pt & $<0.001$--0.05\\
+  Black body radiation & $u_\omega\propto\dfrac{(\hbar\omega/\tau)^3}{\exp(\hbar\omega/\tau)-1}$; & (4.22) & & $>1300$\\
+  \bottomrule
+  \end{tabular}
+
+  \smallskip
+  \begin{minipage}{.97\linewidth}\footnotesize
+  \textsc{Note}: The column ``Defining equation'' indicates which equation underlies the basic idea, plus text reference. In practice, corrections for various nonidealities may be needed. The temperature ranges quoted are the ranges used in practice for primary thermometry, including those temperatures at which the principle is used mainly to establish a desirable overlap with other methods. Some of the principles can actually be used over much wider ranges.\\
+  * Obtained from (3.46) by differentiation for low fields: $\mu_M\approx nm^2B/\tau$, $\chi=(\partial M/\partial B)_\tau$\\
+  $^\dagger$ Cerous magnesium nitrate, and diluted CMN in lanthanum magnesium nitrate.
+  \end{minipage}
+\end{table}
+
+\begin{table}[htbp]
+  \caption{Principles of the most important secondary thermometers}\label{tab:B.2}
+  \centering\small
+  \begin{tabular}{l@{\hspace{3em}}c}
+  \toprule
+  & Useful range\\
+  Physical property & in K\\
+  \midrule
+  Thermoelectric voltage of thermocouples* & 400--1400\\
+  Thermal expansion of liquid in glass & 200--400\\
+  Electrical resistance\\
+  \quad metals* & 14--700\\
+  \quad semiconductors (germanium)$^\dagger$ & 0.05--77\\
+  \quad commercial carbon resistors$^\dagger$ & 0.05--20\\
+  Vapor pressure of liquefied gas\\
+  \quad\He4 & 1--5.2\\
+  \quad\He3 & 0.3--3.2\\
+  \bottomrule
+  \end{tabular}
+
+  \smallskip
+  \begin{minipage}{.72\linewidth}\footnotesize
+  \textsc{Note}: The temperature ranges are approximate ranges of wide utility, not ultimate limits.\\
+  * Used as interpolating instrument in the IPTS.\\
+  $^\dagger$ Widely used as cryogenic laboratory thermometer; each specimen must be individually calibrated to deliver usable accuracy.
+  \end{minipage}
+\end{table}
+
+\section{Thermodynamic Thermometry}
+
+It is possible to perform primary thermometry without relying on the theoretically known properties of simple model systems, by somehow utilizing the relation (5). We give three examples.
+
+\runin{(a) Carnot cycle}
+Consider a Carnot cycle operating between a known temperature $T_1$ and the unknown temperature $T_2$. Because of entropy conservation the heat transfers at the two temperatures satisfy $Q_1/T_1=Q_2/T_2$. The unknown temperature can be determined by measuring the ratio of the two heat transfers. The method is not very practical.
+
+\runin{(b) Magnetic calorimetry}
+Suppose a paramagnetic substance is initially at a known temperature $T_1$, in a magnetic field $B_1$. Let the substance be cooled by isentropic demagnetization to the unknown temperature $T_2$. If now a known
+% Source PDF 468
+\origpage{450}%
+small amount $\dbar Q$ of heat is added to the substance, its entropy is raised by $dS=\dbar Q/T_2$. The substance is then isentropically re-magnetized, and the magnetic field $B_2$ is determined at which the temperature has returned exactly to $T_1$. The field $B_2$ will be found slightly different than $B_1$: $B_2=B_1+dB$. Entropy conservation requires
+\[
+dS=\dbar Q/T_2=S(T_1,B_2)-S(T_1,B_1)=(\partial S/\partial B)_TdB.
+\tag{6}\]
+From the thermodynamic identity for the Helmholtz free energy for a magnetizable substance,
+\[
+dF=-SdT-MdB,
+\tag{7}\]
+one obtains, by the usual cross-differentiation, the Maxwell relation
+\[
+(\partial S/\partial B)_T=(\partial M/\partial T)_B.
+\tag{8}\]
+We insert (8) into (6) to find the expression for the unknown temperature:
+\[
+T_2=(\dbar Q/dB)(\partial M/\partial T)_B.
+\tag{9}\]
+The quantities $\dbar Q$ at $T=T_2$ and $dB$ at $T=T_1$ are known, and the temperature derivative of $M$ at $T=T_1$ and $B=B_1$ is easily measured. The method makes no assumptions about the ideality of the paramagnetic substance, and it has therefore been used extensively at low temperatures.
+
+\runin{(c) Clausius-Clapeyron thermometry}
+The melting temperature $T_m$ of a substance varies with pressure $p$ according to the Clausius-Clapeyron equation of Chapter~10:
+\[
+dT_m/dp=T_m\,\Delta V/\Delta H,
+\tag{10}\]
+where $\Delta V$ is the volume change during melting, and $\Delta H$ the latent heat of fusion. If both quantities have been measured as functions of pressure, (10) can be integrated:
+\[
+T_2/T_1=\exp\int_{p_1}^{p_2}(\Delta V/\Delta H)dp.
+\tag{11}\]
+If $T_1$ and $p_1$ are known, a measurement of the pressure $p_2$ at which the unknown temperature $T_2$ is the equilibrium melting temperature permits calculation of
+% Source PDF 469
+\origpage{451}%
+$T_2$ from (11). By utilization of the strong temperature dependence of the solidification pressure of liquid \He3, the method has been used as an alternative to magnetic thermometry at low temperatures.
+
+\section{International Practical Temperature Scale (IPTS)}
+
+Many known phase equilibrium temperatures can be reproduced far more precisely than the accuracy with which their exact location on the Kelvin scale can be determined by primary thermometry. To facilitate practical thermometry, a number of easily reproducible phase equilibrium temperatures have been determined as accurately as possible and have been assigned best values to define an International Practical Temperature Scale (IPTS). On the IPTS the selected equilibrium points are treated as if their temperatures were known to be exactly equal to their assigned values. Intermediate temperatures are determined by a precisely specified interpolation procedure that is chosen to reproduce the true Kelvin scale as accurately as possible. The present version of the scale is IPTS68, adopted in 1968 by international agreement, covering temperatures from the triple point of hydrogen ($13.81\unit{K}$) upward.\fn{See, for example, \emph{American Institute of Physics handbook}, 3rd ed., McGraw-Hill, 1972; Section 4: Heat, M.~W. Zemansky, editor. Contains complete original references.\label{fn:aip}} Table~B.3 gives the assigned temperatures for IPTS68.
+
+In the range between $13.81\unit{K}$ and $903.89\unit{K}$, which is the melting point of antimony, a platinum resistance thermometer is used as the interpolating instrument. In the range from $903.89\unit{K}$ to $1337.58\unit{K}$, the melting point of gold, a platinum-platinum/rhodium thermocouple is used. Above $1337.58\unit{K}$ black body radiation is used.
+
+Below $13.81\unit{K}$ no precisely defined procedure has been agreed. In the range between $5.2\unit{K}$ and $13.81\unit{K}$ various scales based on the vapor pressure of hydrogen are in practical use. Below $5.21\unit{K}$, the critical point of \He4, down to about $0.3\unit{K}$, the 1958 and 1962 helium scales$^{\ref{fn:aip}}$ are widely used as de facto extensions of IPTS68. The 1958 \He4 scale relates the vapor pressure of \He4 to the temperature $T$; the 1962 \He3 scale uses the vapor pressure of \He3.
+
+As the accuracy of primary temperature measurements improves, errors in practical scales such as IPTS become uncovered, leading eventually to revision of the practical scales. Table~B.3 lists some errors now believed to exist in IPTS68.
+
+% Source PDF 470
+\origpage{452}%
+\begin{table}[htbp]
+  \caption{Assigned temperatures of the International Practical Temperature Scale of 1968}\label{tab:B.3}
+  \centering\small
+  \begin{tabular}{llr@{}lc}
+  \toprule
+  \multicolumn{2}{c}{Equilibrium point} & \multicolumn{2}{c}{$T_{68}$,} & $T_{68}-T$,\\
+  Substance & Type & \multicolumn{2}{c}{in K} & in K\\
+  \midrule
+  hydrogen & $t$ & 13&.81 &\\
+  hydrogen & $b$ (250 torr) & 17&.042 &\\
+  hydrogen & $b$ & 20&.28 &\\
+  neon & $b$ & 27&.402 &\\
+  oxygen & $t$ & 54&.361 &\\
+  oxygen & $b$ & 90&.188 &\\
+  water & $t$ & 273&.16 & exact\\
+  water & $b$ & 373&.15 & 0.025\\
+  tin & $f$ & 505&.1181 & 0.044\\
+  zinc & $f$ & 692&.43 & 0.066\\
+  silver & $f$ & 1235&.08 &\\
+  gold & $f$ & 1337&.58 &\\
+  \bottomrule
+  \end{tabular}
+
+  \smallskip
+  \begin{minipage}{.75\linewidth}\footnotesize
+  \textsc{Note}: Except for the triple points and the $17.042\unit{K}$ point, all equilibria are those at a pressure of one standard atmosphere, $p_0=101,325\unit{N\,m^{-2}}$ ($=760$ torr). The $17.042\unit{K}$ point is the boiling point of hydrogen at 250 torr. The notations $t$, $b$, and $f$ in the second column refer to triple points, boiling points, and freezing points.* The last column contains estimates of errors known to exist, from Physics Today \textbf{29}, No.~12, p.~19 (Dec.\ 1976).\\
+  * All data from the \emph{American Institute of Physics handbook}, 3rd ed., McGraw-Hill, 1972; Section 4: Heat, M.~W. Zemansky, editor.
+  \end{minipage}
+\end{table}

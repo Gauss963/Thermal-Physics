@@ -1,0 +1,463 @@
+% Source PDF 441
+\chapter{Propagation}
+\origpage{423}%
+\chaptertoc
+
+% Source PDF 442
+\origpage{424}%
+\chapterstart
+The purpose of this terminal chapter is to bring within the compass of the text the most important problems in the propagation of heat and the propagation of sound, both classical subjects that are part of an education in thermal physics.
+
+\section{Heat Conduction Equation}
+
+Consider first the derivation of the diffusion equation, which is found from the Fick law (14.19) for the particle flux density:
+\[
+\vect J_n=-D_n\operatorname{grad}n,
+\tag{1}\]
+where $D_n$ is the particle diffusivity and $n$ the particle concentration. The equation of continuity,
+\[
+\pd nt+\operatorname{div}\vect J_n=0,
+\tag{2}\]
+assures that the number of particles is conserved. Because $\operatorname{div}\operatorname{grad}\equiv\nabla^2$, substitution of (1) in (2) gives
+\[
+\pd nt=D_n\nabla^2n.
+\tag{3}\]
+This partial differential equation describes the time-dependent diffusion of the particle concentration $n$.
+
+The thermal conductivity equation is derived similarly. By (14.27--14.30) we have in a homogeneous medium
+\[
+\vect J_u=-K\operatorname{grad}\tau.
+\tag{4}\]
+The equation of continuity for the energy density is
+\[
+\hat C\pd\tau t+\operatorname{div}\vect J_u=0,
+\tag{5}\]
+% Source PDF 443
+\origpage{425}%
+where $\hat C$ is the heat capacity per unit volume. We combine (4) and (5) to obtain the heat conduction equation
+\[
+\pd\tau t=D_\tau\nabla^2\tau;\qquad D_\tau\equiv K/\hat C.
+\tag{6}\]
+This equation describes the time-dependent diffusion of the temperature. The equation is of the form of the particle diffusion equation (3). The quantity $D_\tau$ is called the thermal diffusivity; for a gas it is approximately equal to the particle diffusivity, as in (14.23).
+
+\begin{comment}
+The eddy current equation of electromagnetic theory\fn{See, for example, W.~R. Smythe, \emph{Static and dynamic electricity}, McGraw-Hill, 3rd ed., 1968, p.~369. This book has an unusually full treatment of eddy current problems.} has the same form as (3) and (6). If $B$ is the magnetic field intensity, then
+\[
+\pd Bt=D_B\nabla^2B.
+\tag{7}\]
+The constant $D_B$ may be called the magnetic diffusivity and in SI is equal to $1/\sigma\mu$; in CGS, $D_B=c^2/4\pi\sigma\mu$. It has the dimensions $(\text{length})^2\,(\text{time})^{-1}$ and is directly proportional to the $(\text{skin depth})^2$ times the frequency. When we have solved one equation, say (3), we have solved three problems.
+\end{comment}
+
+\subsection{Dispersion Relation, \texorpdfstring{$\omega$ Versus $\vect k$}{omega Versus k}}
+
+We look for solutions of the diffusivity equation
+\[
+D\nabla^2\theta=\partial\theta/\partial t
+\tag{8}\]
+that have the wavelike form
+\[
+\theta=\theta_0\exp[i(\vect k\cdot\vect r-\omega t)],
+\tag{9}\]
+with $\omega$ as the angular frequency and $\vect k$ as the wavevector. Plane wave analysis is an excellent approach to this problem, even though it will turn out that the diffusion waves or heat waves are so highly damped that they are hardly waves
+% Source PDF 444
+\origpage{426}%
+at all. Substitute (9) in (8) to obtain the relation between $k$ and $\omega$:
+\[
+Dk^2=i\omega.
+\tag{10}\]
+A relation $\omega(\vect k)$ for a plane wave is called a \textbf{dispersion relation}.
+
+\subsection{Penetration of Temperature Oscillation}
+
+Consider the variation of temperature in the semi-infinite medium $z>0$ when the temperature of the plane $z=0$ is varied periodically with time as
+\[
+\theta(0,t)=\theta_0\cos\omega t,
+\tag{11}\]
+which is the real part of $\theta_0\exp(-i\omega t)$, for real $\theta_0$. Then in the medium $z>0$ the temperature is
+\[
+\begin{aligned}
+\theta(z,t)&=\theta_0\operatorname{Re}\{\exp[i(kz-\omega t)]\}\\
+&=\theta_0\operatorname{Re}\{\exp[i^{3/2}(\omega/D)^{1/2}z-i\omega t]\},
+\end{aligned}
+\tag{12}\]
+where Re denotes real part and $i^{3/2}=(i-1)/\sqrt2$. Thus, with $\delta\equiv(2D/\omega)^{1/2}$,
+\[
+\begin{aligned}
+\theta(z,t)&=\theta_0\operatorname{Re}\{\exp(-z/\delta)\exp[i(z/\delta)-i\omega t]\}\\
+&=\theta_0\exp(-z/\delta)\cos(\omega t-z/\delta).
+\end{aligned}
+\tag{13}\]
+
+The quantity $\delta=(2D/\omega)^{1/2}$ has the dimensions of a length and represents the characteristic penetration depth of the temperature variation: at this depth the amplitude of the oscillations of $\theta$ is reduced by $e^{-1}$. The characteristic depth is called the skin depth if we are dealing with the eddy current equation. The wave is highly damped in the medium---the wave amplitude decreases by $e^{-1}$ in a distance equal to a wavelength/$2\pi$.
+
+If the thermal diffusivity of soil is taken as $D\approx1\times10^{-3}\unit{cm^2\,s^{-1}}$, then the penetration depth of the diurnal cycle of heating of the ground by the sun and cooling of the ground by the night sky ($\omega=0.73\times10^{-4}\unit{s^{-1}}$) is
+\[
+L(\text{diurnal})=(2D/\omega)^{1/2}\approx5\unit{cm}.
+\]
+For the annual cycle,
+\[
+L(\text{annual})\approx1\unit{m}.
+\]
+% Source PDF 445
+\origpage{427}%
+A layer of $10\unit{cm}$ of earth on top of a cellar will tend to average out day/night variations of surface temperature, but the summer/winter variation at the top of the cellar requires several meters of earth. Actual values of the thermal diffusivity are sensitive to the composition and condition of the soil or rock. Notice that a figure of merit for cellar construction involves the thermal diffusivity, and not the conductivity alone.
+
+\subsection{Development of a Pulse}
+
+In addition to the wavelike solutions of the form (9), the diffusion equation has several other useful forms of solutions. We confirm by insertion in (8) that
+\[
+\theta(x,t)=(4\pi Dt)^{-1/2}\exp(-x^2/4Dt)
+\tag{14}\]
+is a solution. The proportionality factor has been chosen so that
+\[
+\int_{-\infty}^{+\infty}\theta(x,t)dx=1.
+\tag{15}\]
+The solution (14) corresponds to the time development of a pulse which at $t=0$ has the form of a Dirac delta function $\delta(x)$, sharply localized at $x=0$, and zero elsewhere.
+
+The pulse might be a temperature pulse, as when a pulsed laser or pulsed electron beam heats a surface briefly. Let $Q$ be the quantity of heat deposited on the surface, per unit area. The temperature distribution is then given by
+\[
+\theta(x,t)=(2Q/\hat C_V)(4\pi Dt)^{-1/2}\exp(-x^2/4Dt),
+\tag{16}\]
+where $\hat C_V$ is the heat capacity per unit volume of the material. The function is plotted in Figure~15.1. The factor 2 arises because all heat is assumed to flow inwards from the surface, while for the solution (14) symmetrical flow was assumed. Another example of the application of (14) is the diffusion of impurities deposited on the surface of a semiconductor, to form a $p$--$n$ junction inside the semiconductor.
+
+The pulse spreads out with increasing time. The mean square value of $x$ is given by
+\[
+\av{x^2}=\int x^2\theta(x,t)dx\bigg/\int\theta(x,t)dx=2Dt,
+\tag{17}\]
+after evaluating the Gaussian integrals. The root mean square value is
+\[
+x_{\mathrm{rms}}(t)=\av{x^2}^{1/2}=(2Dt)^{1/2}.
+\tag{18}\]
+
+% Source PDF 446
+\origpage{428}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig15-01}
+  \caption{Plot of spread of temperature pulse with time, for $4\pi D=1$, from Eq.~(16). At $t=0$ the pulse is a delta function.}\label{fig:15.1}
+\end{figure}
+
+\begin{comment}
+This result shows that the width of the distribution increases as $t^{1/2}$, which is a general characteristic of diffusion and random walk problems in one dimension. It is quite unlike the motion of a wave pulse in a nondispersive medium, which is a medium for which $\omega=vk$, where $v$ is the constant velocity. The connection with Brownian motion or the random walk problem follows if we let $t_0$ be the duration of each step of a random walk; then $t=Nt_0$, where $N$ is the number of steps. It follows that
+\[
+x_{\mathrm{rms}}(t)=(2Dt_0)^{1/2}N^{1/2},
+\tag{19}\]
+so that the rms displacement is proportional to the square root of the number of steps. This is the result observed in studies of the Brownian motion, the random motion of suspensions of small particles in liquids.
+\end{comment}
+
+% Source PDF 447
+\subsection{Diffusion with a Fixed Boundary Condition at \texorpdfstring{$x=0$}{x = 0}}
+\origpage{429}%
+
+If a solution of (8) is differentiated or integrated with respect to any of its independent variables, the result may again be a solution. An important example is obtained by integrating (14) with respect to $x$:
+\[
+\begin{aligned}
+\theta(x,t)&=(4\pi Dt)^{-\frac12}\int_0^xdx'\exp(-x'^2/4Dt)\\
+&=\frac{1}{\sqrt\pi}\int_0^uds\exp(-s^2)=\half\operatorname{erf}u,
+\end{aligned}
+\tag{20}\]
+where $u\equiv x/(4Dt)^{1/2}$. Here we have introduced the \textbf{error function} defined by
+\[
+\operatorname{erf}u\equiv\frac{2}{\sqrt\pi}\int_0^uds\exp(-s^2).
+\tag{21}\]
+Tables of the error function are readily available. The error function has the properties
+\[
+\operatorname{erf}(0)=0;\qquad\lim_{x\to\infty}\operatorname{erf}(x)=1.
+\tag{22}\]
+Of particular practical interest is the diffusion of heat or of particles into an infinite solid from a surface at $x=0$, with the fixed boundary condition $\theta=\theta_0$ at $x=0$ and $\theta=0$ at $x=\infty$. (For $t<0$ we assume $\theta=0$ everywhere.) The solution is
+\[
+\theta(x,t)=\theta_0[1-\operatorname{erf}(x/(4Dt)^{1/2})].
+\tag{23}\]
+Again we see that the distance at which $\theta(x,t)$ reaches a specified value is proportional to $(4Dt)^{1/2}$. The application of this solution to the diffusion of impurities into a semiconductor is discussed in a problem.
+
+\subsection{Time-Independent Distribution}
+
+Let us look at a solution of (8) that is independent of the time. The diffusivity equation reduces to the Laplace equation
+\[
+\nabla^2\theta=0.
+\tag{24}\]
+Consider a semi-infinite medium bounded by the plane $z=0$ and extending along the positive $z$ axis. Let the temperature vary sinusoidally in the boundary plane:
+\[
+\theta(x,y,0)=\theta_0\sin kx.
+\tag{25}\]
+% Source PDF 448
+\origpage{430}%
+The solution of (24) in the medium is
+\[
+\theta(x,y,z)=\theta_0\sin kx\exp(-kz).
+\tag{26}\]
+The temperature variation is damped exponentially with the distance from the boundary plane. The temperature distribution in the time-independent problem must be maintained by constant heat sources on the boundary plane $z=0$.
+
+\section{Propagation of Sound Waves in Gases}
+
+Results developed earlier in this book can be applied to the study of sound waves in gases. Thermal effects are important in this problem. Let $\delta p(x,t)$ denote the pressure associated with the sound wave; the form of the wave may be written as
+\[
+\delta p=\delta p_0\exp[i(kx-\omega t)],
+\tag{27}\]
+where $k$ is the wavevector and $\omega$ is the angular frequency. The wave propagates in the $x$ direction.
+
+We suppose the equation of state is that of an ideal gas:
+\[
+pV=N\tau,\qquad\text{or}\qquad p=\rho\tau/M,
+\tag{28}\]
+where $\rho=NM/V$ is the mass density, and $M$ is the mass of a molecule. The force equation referred to unit volume is
+\[
+\rho\pd ut=-\pd px=-\frac\tau M\pd\rho x-\frac\rho M\pd\tau x.
+\tag{29}\]
+Here $u$ is the $x$ component of the velocity of a volume element. The motion is subject to the equation of continuity
+\[
+\partial\rho/\partial t+\operatorname{div}(\rho\vect v)=0,
+\tag{30}\]
+or, in one dimension,
+\[
+\partial\rho/\partial t+\partial(\rho u)/\partial x=0.
+\tag{31}\]
+
+The thermodynamic identity is
+\[
+dU+pdV=\tau d\sigma,
+\tag{32a}\]
+% Source PDF 449
+\origpage{431}%
+which can also be written
+\[
+\frac{dU}{V}+p\frac{dV}{V}=\tau\frac{d\sigma}{V}.
+\tag{32b}\]
+If we assume (pending discussion below) that there is no entropy exchange during the passage of a sound wave, Eq.~(32b) becomes
+\[
+\hat C_V(\partial\tau/\partial t)+(p/V)(\partial V/\partial t)=0,
+\tag{33}\]
+where $\hat C_V$ is the heat capacity at constant volume, per unit volume. We can rewrite the second term in terms of $\partial\rho/\partial t$ because $\rho=NM/V$ and $(1/V)(\partial V/\partial t)=-(1/\rho)(\partial\rho/\partial t)$. Now the thermodynamic identity appears as
+\[
+\hat C_V(\partial\tau/\partial t)-(p/\rho)(\partial\rho/\partial t)=0.
+\tag{34}\]
+
+Let us define the fractional deviations $s$, $\theta$ by
+\[
+\rho=\rho_0(1+s);\qquad\tau=\tau_0(1+\theta),
+\tag{35}\]
+where $\rho_0$, $\tau_0$ are the density and temperature in the absence of the sound wave. We assume that $u$, $s$, $\theta$ have the form of a traveling wave: $\exp[i(kx-\omega t)]$. The three equations (29), (31), (34) that govern the motion now become
+\[
+-i\omega\rho u+ik[(\tau\rho_0/M)s+(\rho\tau_0/M)\theta]=0;
+\tag{36}\]
+\[
+-i\omega\rho_0s+ik(\rho_0us+\rho u)=0;
+\tag{37}\]
+\[
+-i\omega\tau_0\hat C_V\theta+i\omega(p/\rho)\rho_0s=0.
+\tag{38}\]
+We assume that at sufficiently small wave amplitudes it is a good approximation to neglect in these equations terms in the squares and cross products of $u$, $s$, and $\theta$. For example, $\rho u=\rho_0(1+s)u$ becomes $\rho_0u$ if the cross product $su$ is neglected. The equations thus reduce to, with the subscripts dropped from $\rho$ and $\tau$,
+\[
+\omega u-(k\tau/M)s-(k\tau/M)\theta=0;
+\tag{39}\]
+\[
+\omega s-ku=0;
+\tag{40}\]
+\[
+\tau\hat C_V\theta-ps=0;\qquad\text{or}\quad\hat C_V\theta-ns=0,
+\tag{41}\]
+% Source PDF 450
+\origpage{432}%
+where $n$ is the concentration. These equations have a solution only if
+\[
+\omega=(\gamma\tau/M)^{1/2}k,
+\tag{42}\]
+where $\gamma=(\hat C_V+n)/\hat C_V=\hat C_p/\hat C_V$ in our units. The velocity of sound is
+\[
+\boxed{v_s=\partial\omega/\partial k=(\gamma\tau/M)^{1/2}.}
+\tag{43}\]
+This result applies to monatomic gases from the lowest frequencies up to high frequencies limited only by the requirement that the acoustic wavelength should be much larger than the mean free path of the atoms. This requirement is the criterion for the applicability of the hydrodynamic approach embodied in the force equation (29).
+
+\subsection{Thermal Relaxation}
+
+With polyatomic gases (43) is valid at low frequencies, but as the frequency is increased there is a transition frequency region above which the velocity of sound increases. The transition region between low frequency and high frequency propagation is associated with relaxation effects.
+
+Thermal relaxation describes the establishment of thermal equilibrium in a system. Energy dissipation results when all parts of a system are not at the same temperature; the dissipation is strongest when the period of the heating and cooling half-cycle in the sound wave is comparable with the time required for heat exchange between the different degrees of freedom of the system. In polyatomic gases under standard conditions there are time delays of the order of $10^{-5}\unit{s}$ in the transfer of energy between the internal vibrational states of a molecule and the external translation states.
+
+Let the heat capacity $C_1$ and temperature $\tau_1=\tau_0(1+\theta_1)$ refer to the internal states, while $C_V$ and $\tau=\tau_0(1+\theta)$ refer to the translational states. Then (34) becomes
+\[
+C_1(\partial\tau_1/\partial t)+C_V(\partial\tau/\partial t)-(p/\rho)(\partial\rho/\partial t)=0,
+\tag{44}\]
+or, in place of (38),
+\[
+-i\omega\tau_0C_1\theta_1-i\omega\tau_0C_V\theta+i\omega(p/\rho)\rho_0s=0.
+\tag{45}\]
+Suppose that the transfer of energy between the internal and external states has the characteristic time delay $t_0$ such that
+\[
+\partial\tau_1/\partial t=-(\tau-\tau_1)/t_0,
+\tag{46}\]
+% Source PDF 451
+\origpage{433}%
+or
+\[
+i\omega\theta_1=(\theta-\theta_1)/t_0.
+\tag{47}\]
+Here $t_0$ is called the \textbf{relaxation time}. There will be separate relaxation times for the rotational-translational transfer and the vibrational-translational transfer.
+
+We combine (39), (40), (45) and (47) to obtain the dispersion relation
+\[
+k^2=\omega^2(M/\tau)\frac{C_V+C_1+i\omega t_0C_V}{C_p+C_1+i\omega t_0C_p},
+\tag{48}\]
+where $C_V$, $C_p$ refer to the translational states alone. In the low frequency limit $\omega t_0\ll1$ and
+\[
+k^2=\omega^2(M/\tau)\frac{C_V+C_1}{C_p+C_1}=\omega^2(M/\gamma_0\tau),
+\tag{49}\]
+where $\gamma_0$ is the low frequency limit of the total heat capacity ratio $(C_p+C_1)/(C_V+C_1)$. The low frequency limit of the velocity of sound is
+\[
+v_s(0)=(\gamma_0\tau/M)^{1/2}.
+\tag{50}\]
+In the high frequency limit $\omega t_0\gg1$ and
+\[
+k^2=\omega^2(M/\tau)(C_V/C_p)=\omega^2(M/\gamma_\infty\tau).
+\tag{51}\]
+Here $\gamma_\infty$ refers only to the translational states; at high frequencies the internal states are not excited by the sound wave. The high frequency limit of the velocity of sound is
+\[
+v_s(\infty)=(\gamma_\infty\tau/M)^{1/2}.
+\tag{52}\]
+Values of $\gamma_0$ are given in Table~15.1; if no internal states at all are excited, $\gamma_\infty=\tfrac53$.
+
+The wave is attenuated when $k$ is complex; the imaginary part of $k$ gives the pressure attenuation coefficient $\alpha$. From (48) it is found that the maximum absorption per wavelength occurs when $\omega=2\pi/t_0$ and is given approximately by
+\[
+(\alpha\lambda)_{\max}\simeq\frac\pi2\cdot\frac{C_p-C_V}{C_p}\cdot\frac{C_1}{C_V+C_1}.
+\tag{53}\]
+% Source PDF 452
+\origpage{434}%
+For $\mathrm{CO_2}$ gas at the relaxation frequency of $20\unit{kHz}$ under standard conditions the intensity is observed to decrease by $1/e$ in about 4 wavelengths---a massive absorption, in agreement with theory.
+
+\begin{table}[htbp]
+  \caption{Ratio $C_p/C_V=\gamma$ for gases}\label{tab:15.1}
+  \centering\small
+  \begin{tabular}{l@{\hspace{3em}}r@{\hspace{4em}}c}
+  \toprule
+  Gas & \multicolumn{1}{c@{\hspace{4em}}}{Temperature, $^\circ$C} & $\gamma$\\
+  \midrule
+  Air & 17\hspace*{2em} & 1.403\\
+  $\mathrm{H_2O}$ & 100\hspace*{2em} & 1.324\\
+  $\mathrm{H_2}$ & 15\hspace*{2em} & 1.410\\
+  $\mathrm{O_2}$ & $-181$\hspace*{2em} & 1.450\\
+  & 15\hspace*{2em} & 1.401\\
+  & 200\hspace*{2em} & 1.396\\
+  & 2000\hspace*{2em} & 1.303\\
+  $\mathrm{CO_2}$ & 15\hspace*{2em} & 1.304\\
+  Ar & 15\hspace*{2em} & 1.668\\
+  He & $-180$\hspace*{2em} & 1.660\\
+  \bottomrule
+  \end{tabular}
+
+  \smallskip
+  \begin{minipage}{.72\linewidth}\footnotesize
+  \textsc{Note}: For a monatomic ideal gas, $C_p/C_V=5/3=1.667$, as for Ar and He. For a diatomic gas at a temperature high enough to excite the rotational motion, $C_p/C_V=7/5=1.40$, as for $\mathrm{O_2}$ and $\mathrm{H_2}$ at room temperature; at temperatures sufficiently high to excite also the vibrational motion, $C_p/C_V=9/7=1.286$, as for $\mathrm{O_2}$ at $2000\degC$. The values given are of $\gamma_0$, applicable to static processes and to sound waves in the limit of low frequencies. For very high frequency sound waves only the translational motion is excited and $\gamma_\infty=5/3$ is applicable.
+  \end{minipage}
+\end{table}
+
+\begin{example}[Heat Transfer in a Sound Wave]{Heat transfer in a sound wave}
+Equation (33) expresses the isentropic assumption: the equation neglects the thermal conductivity which gives rise to some transfer of thermal energy within the sound wave between successive warm and cool half cycles. The assumption that $d\sigma=0$ must be modified to take account of heat flow. The heat conduction equation (6) may be written as
+\[
+K\,\partial^2\tau/\partial x^2=\tau\,\partial\hat\sigma/\partial t,
+\tag{54}\]
+where $\hat\sigma$ is the entropy density. Then (34) becomes
+\[
+\hat C_V(\partial\tau/\partial t)-(p/\rho)(\partial\rho/\partial t)=K(\partial^2\tau/\partial x^2),
+\]
+or
+\[
+-i\omega\tau\hat C_V\theta+i\omega ps=-K\tau k^2\theta.
+\tag{55}\]
+% Source PDF 453
+\origpage{435}%
+When we use this in place of (41), the dispersion relation $\omega(k)$ becomes
+\[
+k^2=\omega^2(M/\tau)\left(\frac{\hat C_V+iWk^2}{\hat C_p+iWk^2}\right),
+\tag{56}\]
+with $W\equiv K/\omega$. At low frequencies $Wk^2$ is much smaller than $\hat C_V$, so that the sound velocity is equal to the isentropic result $v_s=(\gamma_0\tau/M)^{1/2}$, as before. The condition $Wk^2\ll\hat C_V$ is essentially the condition $l\ll\lambda$, where $l$ is the molecular mean free path and $\lambda$ is the wavelength of the sound wave. The attenuation of the pressure oscillation is given by the imaginary part of the wavevector $k$ and is denoted by $\alpha$. The result from (56) in the low frequency region $Wk^2\ll\hat C_V$ is that
+\[
+\alpha=(\gamma_0-1)\rho K\omega^2/2v_s{}^3\hat C_p,
+\tag{57}\]
+where $\hat C_p$ refers to unit volume.
+\end{example}
+
+\section{Summary}
+
+\begin{summary}
+\item The heat conduction equation is the partial differential equation that follows when the phenomenological transport equation (here the Fourier law) is combined with the equation of continuity. We obtain
+\[
+\pd\tau t=D_\tau\nabla^2\tau;\qquad D_\tau\equiv K/\hat C.
+\]
+\item The time-dependent diffusion equation and the eddy current equation have the same form, so that their solutions may be translated from the solutions of the heat conduction equation, these being often more familiar in the literature.
+\item Frequently it is useful to construct solutions in the form of superpositions of plane waves of the form
+\[
+\theta=\theta_0\exp[i(\vect k\cdot\vect r-\omega t)].
+\]
+The differential equation then gives the relation between $\omega$ and $\vect k$, called the dispersion relation of the problem.
+\item The propagation of sound waves in gases depends on the rate of exchange of energy between the translational, rotational, and vibrational motions of a molecule. A low frequency sound wave is described by isentropic, and not isothermal, parameters---a result that seems paradoxical at first sight.
+\end{summary}
+
+% Source PDF 454
+\Needspace{8\baselineskip}
+\section{Problems}
+\origpage{436}%
+
+\problem[Fourier Analysis of Pulse]{Fourier analysis of pulse}
+Consider a distribution that at the initial time $t=0$ has the form of a Dirac delta function $\delta(x)$. A delta function can be represented by a Fourier integral:
+\[
+\theta(x,0)=\delta(x)=\frac{1}{2\pi}\int_{-\infty}^\infty dk\exp(ikx).
+\tag{58}\]
+At later times the pulse becomes
+\[
+\theta(x,t)=\frac{1}{2\pi}\int_{-\infty}^\infty dk\exp[i(kx-\omega t)],
+\tag{59}\]
+or, by use of (10),
+\[
+\theta(x,t)=\frac{1}{2\pi}\int_{-\infty}^\infty dk\exp(ikx-Dk^2t).
+\tag{60}\]
+Evaluate the integral to obtain the result (14). The method can be extended to describe the time development of any distribution given at $t=0$. If the distribution is $f(x,0)$, then by the definition of the delta function
+\[
+f(x,0)=\int dx'\,f(x',0)\delta(x-x').
+\tag{61}\]
+The time development of $\delta(x-x')$ is
+\[
+\theta(x-x',t)=(4\pi Dt)^{-\frac12}\exp[-(x-x')^2/4Dt],
+\tag{62}\]
+by (14). Thus at time $t$ the distribution $f(x,0)$ has evolved to
+\[
+f(x,t)=(4\pi Dt)^{-\frac12}\int dx'\,f(x',0)\exp[-(x-x')^2/4Dt].
+\tag{63}\]
+This is a powerful general solution.
+
+\problem[Diffusion in Two and Three Dimensions]{Diffusion in two and three dimensions}
+(a) Show that the diffusion equation in two dimensions admits the solution
+\[
+\theta_2(t)=(C_2/t)\exp(-r^2/4Dt)
+\tag{64}\]
+and in three dimensions
+\[
+\theta_3(t)=(C_3/t^{3/2})\exp(-r^2/4Dt).
+\tag{65}\]
+% Source PDF 455
+\origpage{437}%
+(b) Evaluate the constants $C_2$ and $C_3$. These solutions are analogous to (14) and describe the evolution of a delta function at $t=0$.
+
+\problem[Temperature Variations in Soil]{Temperature variations in soil}
+Consider a hypothetical climate in which both the daily and the annual variations of the temperature are purely sinusoidal, with amplitudes $\theta_d=10\degC$. The mean annual temperature $\theta_0=10\degC$. Take the thermal diffusivity of the soil to be $1\times10^{-3}\unit{cm^2\,s^{-1}}$. What is the minimum depth at which water pipes should be buried in this climate?
+
+\problem[Cooling of a Slab]{Cooling of a slab}
+Suppose a hot slab of thickness $2a$ and initial uniform temperature $\theta_1$ is suddenly immersed into water of temperature $\theta_0<\theta_1$, thereby reducing the temperature at the surface of the slab abruptly to $\theta_0$ and keeping it there. Expand the temperature in the slab in a Fourier series. After some time all but the longest wavelength Fourier component of the temperature will have decayed, and then the temperature distribution becomes sinusoidal. After what time will the temperature difference between the center of the slab and its surface decay to 0.01 of the initial difference $\theta_1-\theta_0$?
+
+\problem[\texorpdfstring{$p$--$n$}{p-n} Junction: Diffusion from a Fixed Surface Concentration]{$\boldsymbol{p}$--$\boldsymbol{n}$ junction: diffusion from a fixed surface concentration}
+Suppose a silicon crystal is $p$-type doped with a concentration of $n_a=10^{16}\unit{cm^{-3}}$ of boron atoms. If the crystal slab is heated in an atmosphere containing phosphorus atoms, the latter will diffuse as donors with a concentration $n_d(x)$ into the semiconductor. They will form a $p$--$n$ junction at that depth at which $n_a=n_d$. Assume that the diffusion conditions are such that the phosphorus concentration at the surface is maintained at $n_d(0)=10^{17}\unit{cm^{-3}}$. Take the diffusion coefficient of donors to be $D=10^{-13}\unit{cm^2\,s^{-1}}$. What is the value of the constant $C$ in the equation $x=Ct^{1/2}$, where $x$ is the depth of the $p$--$n$ junction and $t$ is the time?
+
+\problem[Heat Diffusion with Internal Sources]{Heat diffusion with internal sources}
+When internal heat sources are present, the continuity equation (5) must be modified to read
+\[
+\hat C\pd\tau t+\operatorname{div}\vect J_u=g_u,
+\tag{66}\]
+where $g_u$ is the heat generation rate per unit volume. Examples include Joule heat generated in a wire; heat from the radioactive decay of trace elements inside the Earth or the Moon. Give an expression for the temperature rise at the center of (a) a cylindrical wire and (b) the spherical Earth, on the assumption that $g_u$ is independent of position and is constant with time.
+
+\problem[Critical Size of Nuclear Reactor]{Critical size of nuclear reactor}
+Extend the considerations of the preceding problem to particle diffusion, and assume that there is a net particle generation rate $g_n$ that is proportional to the local particle concentration, $g_n=n/t_0$, where $t_0$ is a characteristic time constant. Such behavior describes the neutron generation in a nuclear reactor. The value of $t_0$ depends on the concentration of ${}^{235}$U
+% Source PDF 456
+\origpage{438}%
+nuclei; if no surface losses took place, the neutron concentration would grow as $\exp(t/t_0)$. Consider a reactor in the shape of a cube of volume $L^3$ and assume that surface losses pin the neutron surface concentration at zero. Show that Eq.~(3), if augmented by a generation term $g_n=n/t_0$, has solutions of the form
+\[
+n(x,y,z,t)\propto\exp(t/t_1)\cos(k_xx)\cos(k_yy)\cos(k_zz),
+\tag{67}\]
+where $k_xL$, $k_yL$ and $k_zL$ are integer multiples of $\pi$. Give the functional dependence of the net time constant $t_1$ on $k_x$, $k_y$, $k_z$ and $t_0$, and show that for at least one of the solutions of the form (67) the neutron concentration grows with time if $L$ exceeds a critical value $L_{\mathrm{crit}}$. Express $L_{\mathrm{crit}}$ as a function of $D_n$ and $t_0$. In actual nuclear reactors this increase is ultimately halted because the neutron generation rate $g_n$ decreases with increasing temperature.

@@ -1,0 +1,189 @@
+% Source PDF 457
+\chapter{Some Integrals Containing Exponentials}
+\origpage{439}%
+
+\section{The Gauss Integral}
+
+Let
+\[
+I_0=\int_{-\infty}^{+\infty}\exp(-x^2)\,dx=2\int_0^\infty\exp(-x^2)\,dx.
+\tag{1}\]
+The following trick is used to evaluate $I_0$. Write (1) in terms of a different integration variable:
+\[
+I_0=\int_{-\infty}^{+\infty}\exp(-y^2)\,dy.
+\tag{2}\]
+Multiply (1) and (2) and convert the result to a double integral:
+\[
+I_0{}^2=\int_{-\infty}^{+\infty}\exp(-x^2)\,dx\int_{-\infty}^{+\infty}\exp(-y^2)\,dy=\int_{-\infty}^{+\infty}\int_{-\infty}^{+\infty}\exp-(x^2+y^2)\,dx\,dy.
+\tag{3}\]
+This is an integral over the entire $x$--$y$ plane. Convert to polar coordinates $r$ and $\varphi$, as shown in Figure~A.1. Then, $x^2+y^2=r^2$, and the area element $dA=dx\,dy$ becomes $dA=rdr\,d\varphi$:
+\[
+I_0{}^2=\int_0^{2\pi}\left[\int_0^\infty\exp(-r^2)\,rdr\right]d\varphi=2\pi\int_0^\infty\exp(-r^2)\,rdr.
+\]
+
+Because of $d[\exp(-r^2)]=-2\exp(-r^2)rdr$, the integral over $r$ is elementary:
+\[
+I_0{}^2=-\pi\int d[\exp(-r^2)]=-\Big[\pi\exp(-r^2)\Big]_{r=0}^{r=\infty}=\pi.
+\]
+Thus
+\[
+\boxed{I_0=\int_{-\infty}^{+\infty}\exp(-x^2)\,dx=2\int_0^\infty\exp(-x^2)\,dx=\pi^{1/2}.}
+\tag{4}\]
+
+% Source PDF 458
+\origpage{440}%
+\begin{figure}[htbp]
+  \centering\input{figures/figA-01}
+  \caption{The area element $dA=rdrd\varphi$.}\label{fig:A.1}
+\end{figure}
+
+\section{Generalized Gauss Integrals, and Gamma Function Integrals}
+
+Integrals of the form
+\[
+I_m=2\int_0^\infty x^m\exp(-x^2)\,dx,\qquad(m>-1),
+\tag{5}\]
+where $m$ need not be an integer, may be reduced to the widely tabulated gamma function $\Gamma(z)$, by the substitutions $x^2=y$, $2dx=y^{-\frac12}\,dy$:
+\[
+I_m=\int_0^\infty y^ne^{-y}\,dy=\Gamma(n+1),\qquad n=(m-1)/2.
+\tag{6}\]
+The integral in (6) may be viewed as the definition of $\Gamma(z)$ for noninteger positive values of $z$.
+
+The gamma function satisfies the recursion relation
+\[
+\Gamma(n+1)=n\Gamma(n).
+\tag{7}\]
+It is easily obtained for $n>0$ from (6) by integration by parts, and it is used to extend the definition (6) of $\Gamma(z)$ to negative values of $z$. By using (7) repeatedly it is always possible to reduce $\Gamma(z)$ for arbitrary argument to a value in the interval $0<z\le1$.
+
+% Source PDF 459
+\origpage{441}%
+For $m=0$, $n=-\half$; from (4):
+\[
+I_0=\int_0^\infty y^{-\frac12}e^{-y}\,dy=\Gamma(\half)=\pi^{1/2}.
+\tag{8}\]
+If $m$ is an even integer, $m=2l>0$, $n$ is a half-integer, and $n=l-\half$, then we find by repeated application of (7), with the aid of (8), that
+\[
+\begin{aligned}
+I_{2l}&=2\int_0^\infty x^{2l}\exp(-x^2)\,dx=\int_0^\infty y^{l-\frac12}e^{-y}\,dy\\
+&=\Gamma(l+\half)=(l-\half)\times(l-\tfrac32)\times\cdots\times\tfrac32\times\half\times\pi^{1/2}.
+\end{aligned}
+\tag{9}\]
+
+For $m=1$, $n=0$:
+\[
+I_1=2\int_0^\infty x\exp(-x^2)\,dx=\int_0^\infty e^{-y}\,dy=\Gamma(1)=1.
+\tag{10}\]
+If $m$ is an odd integer, $m=2l+1\ge1$, $n$ is an integer, $n=l\ge0$, and we find similarly, with the aid of (10),
+\[
+\begin{aligned}
+I_{2l+1}&=2\int_0^\infty x^{2l+1}\exp(-x^2)\,dx=\int_0^\infty y^le^{-y}\,dy\\
+&=\Gamma(l+1)=l\times(l-1)\times\cdots\times2\times1=l!
+\end{aligned}
+\tag{11}\]
+
+The gamma function for positive integer argument is simply the factorial of the integer preceding the argument.
+
+\section{The Stirling Approximation}
+
+For large values of $n$, $n!$ can be approximated by
+\[
+\boxed{n!\simeq(2\pi n)^{1/2}n^n\exp\left[-n+\frac{1}{12n}+0\left(\frac{1}{n^2}\right)\right]}
+\tag{12a}\]
+or
+\[
+\log n!\simeq\half\log2\pi+(n+\half)\log n-n+\frac{1}{12n}+0\left(\frac{1}{n^2}\right).
+\tag{12b}\]
+Here the term $1/12n$ is the first term of an expansion by powers of $1/n$, and $0(1/n^2)$ stands for omitted higher order terms in this expansion, of order $1/n^2$
+% Source PDF 460
+\origpage{442}%
+or higher. In practice, even the term $1/12n$ is usually omitted. Its principal role is to check on the accuracy of the approximation. If the effect of the $1/12n$-correction introduces only a change below the desired accuracy, the entire expression has the desired accuracy.
+
+To derive (12) we write, in accordance with (11),
+\[
+n!=\int_0^\infty x^ne^{-x}\,dx=\int_0^\infty\exp[f(x)]dx,
+\tag{13}\]
+where
+\[
+f(x)=n\log x-x.
+\tag{14}\]
+We make the substitution
+\[
+x=n+yn^{\frac12}=n(1+yn^{-\frac12}),\qquad dx=n^{\frac12}\,dy.
+\tag{15}\]
+Then
+\[
+f(x)=n\log n-n+g(y),
+\tag{16}\]
+where
+\[
+g(y)=n[\log(1+yn^{-\frac12})-yn^{-\frac12}].
+\tag{17}\]
+With these,
+\[
+\exp[f(x)]=n^ne^{-n}\exp[g(y)],
+\tag{18}\]
+\[
+n!=n^{1/2}n^ne^{-n}\int_{-n^{1/2}}^\infty\exp[g(y)]dy.
+\tag{19}\]
+The function $g(y)$ has its maximum at $y=0$: $g(0)=0$. Using the Taylor expansion of the logarithm,
+\[
+\log(1+s)=s-\half s^2+\tfrac13s^3-\tfrac14s^4+\cdots,
+\tag{20}\]
+with $s=(y^2/n)^{1/2}$, we expand $g(y)$:
+\[
+\begin{aligned}
+g(y)&=n\left[-\frac12\frac{y^2}{n}+\frac13\left(\frac{y^2}{n}\right)^{3/2}-\cdots\right]\\
+&=-\half y^2+0(s^3).
+\end{aligned}
+\tag{21}\]
+% Source PDF 461
+\origpage{443}%
+In the limit $n\to\infty$, $s\to0$, and all but the first term in (21) vanish, and the integral in (19) becomes
+\[
+\int_{-n^{1/2}}^\infty\exp[g(y)]dy=\int_{-\infty}^{+\infty}\exp(-y^2/2)dy=(2\pi)^{1/2},
+\tag{22}\]
+with the aid of (4). If (22) is inserted into (19) the result is identical to (12a) except for the correction term $1/12n$. Its derivation is a bit tedious. We work with $\log n!$ and write
+\[
+\log n!=\half\log2\pi+(n+\half)\log n-n+\frac An+0\left(\frac{1}{n^2}\right).
+\tag{23a}\]
+If we replace $n$ by $n-1$,
+\[
+\begin{aligned}
+\log(n-1)!={}&\half\log2\pi+(n-\half)\log(n-1)-(n-1)\\
+&+\frac{A}{n-1}+0\left(\frac{1}{n^2}\right).
+\end{aligned}
+\tag{23b}\]
+We subtract (23b) from (23a):
+\[
+\begin{aligned}
+\log n!-\log(n-1)!&=\log\frac{n!}{(n-1)!}=\log n\\
+&=(n+\half)\log n-(n-\half)\log(n-1)-1\\
+&\quad+\frac An-\frac{A}{n-1}+0\left(\frac{1}{n^3}\right),
+\end{aligned}
+\tag{24}\]
+where all omitted terms are now at least of order $1/n^3$. The two terms in $A$ can be combined:
+\[
+\frac An-\frac{A}{n-1}=-\frac{A}{n(n-1)}=-\frac{A}{n^2}+0\left(\frac{1}{n^3}\right).
+\tag{25}\]
+If this is inserted into (24), we find
+\[
+\frac{A}{n^2}=(n-\half)\log\frac{n}{n-1}-1+0\left(\frac{1}{n^3}\right).
+\tag{26}\]
+% Source PDF 462
+\origpage{444}%
+For large $n$ the logarithm may be expanded according to (20), with $s=-1/n$:
+\[
+\log\frac{n}{n-1}=-\log\left(1-\frac1n\right)=\frac1n+\frac{1}{2n^2}+\frac{1}{3n^3}+0\left(\frac{1}{n^4}\right)
+\tag{27}\]
+\[
+\begin{aligned}
+(n-\half)\log\frac{n}{n-1}&=1+\frac{1}{2n}-\frac{1}{2n}+\frac{1}{3n^2}-\frac{1}{4n^2}+0\left(\frac{1}{n^3}\right)\\
+&=1+\frac{1}{12n^2}+0\left(\frac{1}{n^3}\right).
+\end{aligned}
+\tag{28}\]
+If this is inserted in (26) we see that $A=1/12$.
+
+We are often interested not in $n!$ but only in $\log n!$, and only to an accuracy such that the relative error between an approximate value of $\log n!$ and the true value decreases with increasing $n$. Such an approximation is obtained by neglecting all terms in (12b) that increase less rapidly than linearly with $n$:
+\[
+\boxed{\log n!\simeq n\log n-n.}
+\tag{29}\]
