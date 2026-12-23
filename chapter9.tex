@@ -1,0 +1,373 @@
+% Source PDF 279
+\chapter{Gibbs Free Energy and Chemical Reactions}
+\origpage{261}%
+\chaptertoc
+
+% Source PDF 280
+\section{Gibbs Free Energy}
+\origpage{262}%
+
+The Helmholtz free energy $F$ introduced in Chapter~3 describes a system at constant volume and temperature. But many experiments, and in particular many chemical reactions, are performed at constant pressure, often one atmosphere. It is useful to introduce another function to treat the equilibrium configuration at constant pressure and temperature. As in Chapter~8, we define the \textbf{Gibbs free energy} $G$ as
+\[
+\boxed{G\equiv U-\tau\sigma+pV.}
+\tag{1}\]
+Chemists often call this the free energy, and physicists often call it the thermodynamic potential.
+
+The most important property of the Gibbs free energy is that it is a minimum for a system $\sys$ in equilibrium at constant pressure when in thermal contact with a reservoir $\res$. The differential of $G$ is
+\[
+dG=dU-\tau d\sigma-\sigma d\tau+pdV+Vdp.
+\]
+Consider a system (Figure~9.1) in thermal contact with a heat reservoir $\res_1$ at temperature $\tau$ and in mechanical contact with a pressure reservoir $\res_2$ that maintains the pressure $p$, but cannot exchange heat. Now $d\tau=0$ and $dp=0$, so that the differential $dG$ of the system in the equilibrium configuration becomes
+\[
+dG_\sys=dU_\sys-\tau d\sigma_\sys+pdV_\sys.
+\tag{2}\]
+The thermodynamic identity (5.39) is
+\[
+\tau d\sigma_\sys=dU_\sys-\mu dN_\sys+pdV_\sys,
+\tag{3}\]
+so that (2) becomes $dG_\sys=\mu dN_\sys$. But $dN_\sys=0$, whence
+\[
+\boxed{dG_\sys=0,}
+\tag{4}\]
+% Source PDF 281
+\origpage{263}%
+which is the condition for $G_\sys$ to be an extremum with respect to system variations at constant pressure, temperature, and particle number. These are, therefore, the natural variables for $G(N,\tau,p)$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig9-01}
+  \caption{A system in thermal equilibrium with a heat reservoir and in mechanical equilibrium with a barystat or pressure reservoir which maintains a constant pressure on the system. The barystat is thermally insulated.}\label{fig:9.1}
+\end{figure}
+
+That the extremum of $G_\sys$ must be a minimum, rather than a maximum, follows directly from the minus sign associated with the entropy in (1): Any irreversible change taking place entirely within $\sys$ will increase $\sigma$ and thus decrease $G_\sys$.
+
+With (2),
+\[
+\boxed{dG=\mu dN-\sigma d\tau+Vdp.}
+\tag{5}\]
+The differential (5) may be written as
+\[
+dG=\pdc GN{\tau,p}dN+\pdc G\tau{N,p}d\tau+\pdc Gp{N,\tau}dp.
+\tag{6}\]
+Comparison of (5) and (6) gives the relations
+\[
+(\partial G/\partial N)_{\tau,p}=\mu;
+\tag{7}\]
+\[
+(\partial G/\partial\tau)_{N,p}=-\sigma;
+\tag{8}\]
+% Source PDF 282
+\origpage{264}%
+\[
+(\partial G/\partial p)_{N,\tau}=V.
+\tag{9}\]
+Three Maxwell relations may be obtained from these by cross-differentiation; see Problem~1.
+
+In the Gibbs free energy $G\equiv U-\tau\sigma+pV$ the variables $\tau$ and $p$ are \textbf{intensive quantities}: they do not change value when two identical systems are put together. But $U$, $\sigma$, $V$, and $G$ are linear in the number of particles $N$: their value doubles when two identical systems are put together, apart from interface effects. We say that $U$, $\sigma$, $V$, $N$ and $G$ are \textbf{extensive quantities}. Assume that only one particle species is present. If $G$ is directly proportional to $N$, we must be able to write
+\[
+G=N\varphi(p,\tau),
+\tag{10}\]
+where $\varphi$ is independent of $N$ because it is a function only of the intensive quantities $p$ and $\tau$. If two identical volumes of gas at equal pressure and temperature, each with $\half N$ molecules, are put together, the Gibbs free energy
+\[
+G=\half N\varphi(p,\tau)+\half N\varphi(p,\tau)=N\varphi(p,\tau)
+\]
+does not change in the process. It follows from this argument that
+\[
+(\partial G/\partial N)_{p,\tau}=\varphi(p,\tau).
+\tag{11}\]
+We saw in (7) that
+\[
+(\partial G/\partial N)_{p,\tau}=\mu,
+\tag{12}\]
+so that $\varphi$ must be identical with $\mu$, and (10) becomes
+\[
+\boxed{G(N,p,\tau)=N\mu(p,\tau).}
+\tag{13}\]
+Thus the chemical potential for a single-component system is equal to the Gibbs free energy per particle, $G/N$. For $G$ for an ideal gas, see (21) below.
+
+If more than one chemical species is present, (13) is replaced by a sum over all species:
+\[
+G=\sum_jN_j\mu_j.
+\tag{14}\]
+% Source PDF 283
+\origpage{265}%
+The thermodynamic identity becomes
+\[
+\tau d\sigma=dU+pdV-\sum\mu_jdN_j;
+\tag{15}\]
+and (5) becomes
+\[
+dG=\sum\mu_jdN_j-\sigma d\tau+Vdp.
+\tag{16}\]
+We shall develop the theory of chemical equilibria by exploiting the property that $G=\sum N_j\mu_j$ is a minimum with respect to changes in the distribution of reacting molecules at constant $\tau$, $p$. No new atoms come into the system in a reaction; the atoms that are present redistribute themselves from one molecular species to another molecular species.
+
+\begin{example}[Comparison of \texorpdfstring{$G$ with $F$}{G with F}]{Comparison of G with F}
+Let us see what is different about the two relations
+\[
+(\partial F/\partial N)_{\tau,V}=\mu(N,\tau,V)
+\tag{17}\]
+and
+\[
+(\partial G/\partial N)_{\tau,p}=\mu(\tau,p).
+\tag{18}\]
+We found in (6.18) that for an ideal gas
+\[
+\mu(N,\tau,V)=\tau\log(N/V\nQ),
+\tag{19}\]
+so that $\mu(N,\tau,V)$ is not independent of $N$ and therefore we cannot write $F=N\mu(\tau,V)$ as the integral of (17).
+
+That is, $F$ is not directly proportional to $N$ if the system is kept at constant volume as the number of particles is increased. Instead, from (6.24),
+\[
+F(\tau,V,N)=N\tau[\log(N/V\nQ)-1].
+\tag{20}\]
+But the Gibbs free energy for the ideal gas is
+\[
+\begin{aligned}
+G(\tau,p,N)&=F+pV=N\tau[\log(p/\tau\nQ)-1]+N\tau\\
+&=N\tau\log(p/\tau\nQ),
+\end{aligned}
+\tag{21}\]
+by use of the ideal gas law in the form $N/V=p/\tau$. We readily identify in (21) the chemical potential as
+\[
+\mu(\tau,p)=\tau\log(p/\tau\nQ),
+\tag{22}\]
+% Source PDF 284
+\origpage{266}%
+by reference to the result $G=N\mu(\tau,p)$. We see that $N$ appears unavoidably in $\mu(\tau,V)$ in (19), but not in $\mu(\tau,p)$ in (22). The chemical potential is the Gibbs free energy per particle, but it is not the Helmholtz free energy per particle. Of course, we are free to write $\mu$ as either (19) or (22), as is convenient.
+\end{example}
+
+\section{Equilibrium in Reactions}
+
+We may write the equation of a chemical reaction as
+\[
+\nu_1\mathrm A_1+\nu_2\mathrm A_2+\cdots+\nu_l\mathrm A_l=0,
+\tag{23}\]
+or
+\[
+\sum_j\nu_j\mathrm A_j=0,
+\tag{24}\]
+where the $\mathrm A_j$ denote the chemical species, and the $\nu_j$ are the coefficients of the species in the reaction equation. Here $\nu$ is the Greek letter nu. For the reaction $\mathrm{H_2+Cl_2=2HCl}$ we have
+\[
+\mathrm A_1=\mathrm{H_2};\quad\mathrm A_2=\mathrm{Cl_2};\quad\mathrm A_3=\mathrm{HCl};\quad\nu_1=1;\quad\nu_2=1;\quad\nu_3=-2.
+\tag{25}\]
+
+The discussion of chemical equilibria is usually presented for reactions under conditions of constant pressure and temperature. In equilibrium the Gibbs free energy is a minimum with respect to changes in the proportions of the reactants. The differential of $G$ is
+\[
+dG=\sum_j\mu_jdN_j-\sigma d\tau+Vdp.
+\tag{26}\]
+Here $\mu_j$ is the chemical potential of species $j$, as defined by $\mu_j\equiv(\partial G/\partial N_j)_{\tau,p}$. At constant pressure $dp=0$ and at constant temperature $d\tau=0$; then (26) reduces to
+\[
+dG=\sum_j\mu_jdN_j.
+\tag{27}\]
+The change in the Gibbs free energy in a reaction depends on the chemical potentials of the reactants. In equilibrium $G$ is an extremum and $dG$ must be zero.
+
+% Source PDF 285
+\origpage{267}%
+The change $dN_j$ in the number of molecules of species $j$ is proportional to the coefficient $\nu_j$ in the chemical equation $\sum\nu_j\mathrm A_j=0$. We may write $dN_j$ in the form
+\[
+dN_j=\nu_jd\hat N,
+\tag{28}\]
+where $d\hat N$ indicates how many times the reaction (24) takes place. The change $dG$ in (27) becomes
+\[
+dG=\Bigl(\sum_j\nu_j\mu_j\Bigr)d\hat N.
+\tag{29}\]
+In equilibrium $dG=0$, so that
+\[
+\boxed{\sum_j\nu_j\mu_j=0.}
+\tag{30}\]
+This is the condition for equilibrium in a transformation of matter at constant pressure and temperature.\fn{But the result is more general: once equilibrium is reached, the reaction does not proceed further, and there is no further change in the thermal average values of the concentrations. The volume at equilibrium will be known, so that the condition (30) applies as well when $V$ and $\tau$ are specified as when $p$ and $\tau$ are specified.}
+
+\subsection{Equilibrium for Ideal Gases}
+
+We obtain a simple and useful form of the general equilibrium condition $\sum\nu_j\mu_j=0$ when we assume that each of the constituents acts as an ideal gas. We utilize (6.48) to write the chemical potential of species $j$ as
+\[
+\mu_j=\tau(\log n_j-\log c_j),
+\tag{31}\]
+where $n_j$ is the concentration of species $j$ and
+\[
+c_j\equiv n_{Qj}Z_j(\text{int}),
+\tag{32}\]
+which depends on the temperature but not on the concentration. Here $Z_j(\text{int})$ is the internal partition function, (6.44). Then (30) can be rearranged as
+\[
+\sum_j\nu_j\log n_j=\sum_j\nu_j\log c_j,
+\tag{33a}\]
+% Source PDF 286
+\origpage{268}%
+or as
+\[
+\sum_j\log n_j{}^{\nu_j}=\sum_j\log c_j{}^{\nu_j}.
+\tag{33b}\]
+The left-hand side can be rewritten as
+\[
+\sum_j\log n_j{}^{\nu_j}=\log\prod_jn_j{}^{\nu_j},
+\tag{33c}\]
+and the right-hand side can be expressed as
+\[
+\log\prod_jc_j{}^{\nu_j}\equiv\log K(\tau).
+\tag{33d}\]
+Here $K(\tau)$, called the \textbf{equilibrium constant}, is a function only of the temperature. With (32) we have
+\[
+K(\tau)\equiv\prod_jn_{Qj}{}^{\nu_j}\exp[-\nu_jF_j(\text{int})/\tau],
+\tag{34}\]
+because the internal free energy is $F_j(\text{int})=-\tau\log Z_j(\text{int})$. From (33c,d) and (34) we have
+\[
+\prod_jn_j{}^{\nu_j}=K(\tau),
+\tag{35}\]
+known as the \textbf{law of mass action}. The result says that the indicated product of the concentrations of the reactants is a function of the temperature alone. A change in the concentration of any one reactant will force a change in the equilibrium concentration of one or more of the other reactants.
+
+To calculate the equilibrium constant $K(\tau)$ in (34), it is essential to choose in a consistent way the zero of the internal energy of each reactant. We need consistency here because the value of each partition function $Z_j(\text{int})$ depends on our choice of the zero of the energy eigenstates. The different zeros for the different reactants must be related to give properly the energy or free energy difference in the reaction. It is not difficult to arrange this, but it does not happen without a conscious effort on our part. For a dissociation reaction such as $\mathrm{H_2\rightleftarrows2H}$, the simplest procedure is to choose the zero of the internal energy of each composite particle (here the $\mathrm{H_2}$ molecule) to coincide with the energy of the dissociated particles (here 2H) at rest. Accordingly, we place the energy of the ground state of the composite particle at $-E_B$, where $E_B$ is the energy
+% Source PDF 287
+\origpage{269}%
+required in the reaction to dissociate the composite particle into its constituents and is taken to be positive.
+
+\begin{example}[Equilibrium of Atomic and Molecular Hydrogen]{Equilibrium of atomic and molecular hydrogen}
+The statement of the law of mass action for the reaction $\mathrm{H_2=2H}$ or $\mathrm{H_2-2H=0}$ for the dissociation of molecular hydrogen into atomic hydrogen is
+\[
+[\mathrm{H_2}][\mathrm H]^{-2}=\frac{[\mathrm{H_2}]}{[\mathrm H]^2}=K(\tau).
+\tag{36}\]
+Here $[\mathrm{H_2}]$ denotes the concentration of molecular hydrogen, and $[\mathrm H]$ the concentration of atomic hydrogen. It follows that
+\[
+\frac{[\mathrm H]}{[\mathrm{H_2}]}=\frac{1}{[\mathrm{H_2}]^{1/2}K^{1/2}};
+\tag{37}\]
+that is, the relative concentration of atomic hydrogen at a given temperature is inversely proportional to the square root of the concentration of molecular hydrogen. The equilibrium constant $K$ is given by
+\[
+\log K=\log\nQ(\mathrm{H_2})-2\log\nQ(\mathrm H)-F(\mathrm{H_2})/\tau,
+\tag{38}\]
+in terms of the internal free energy of $\mathrm{H_2}$, per molecule. Spin factors are absorbed in $F(\mathrm{H_2})$. Here the zero of energy is taken for an H atom at rest. The more tightly bound is $\mathrm{H_2}$, the more negative is $F(\mathrm{H_2})$, and the higher is $K$, leading to a higher proportion of $\mathrm{H_2}$ in the mixture. The energy to dissociate $\mathrm{H_2}$ is $4.476\unit{eV}$ per molecule, at absolute zero.
+
+It may be said that the dissociation of molecular hydrogen into atomic hydrogen is an example of entropy dissociation: The gain in entropy associated with the decomposition of $\mathrm{H_2}$ into two independent particles compensates the loss in binding energy. It is believed that most of the hydrogen in intergalactic space is present as H and not $\mathrm{H_2}$: The reaction equilibrium is thrown in the direction of H by the low values of the concentration of $\mathrm{H_2}$. Hydrogen is very dilute in intergalactic space.
+\end{example}
+
+\begin{example}[pH and the Ionization of Water]{pH and the ionization of water}
+In liquid water the ionization process
+\[
+\mathrm{H_2O\leftrightarrow H^++OH^-}
+\tag{39}\]
+proceeds to a slight extent. At room temperature the reaction equilibrium is described approximately by the concentration product
+\[
+[\mathrm{H^+}][\mathrm{OH^-}]=10^{-14}\unit{mol^2\,l^{-2}},
+\tag{40}\]
+% Source PDF 288
+\origpage{270}%
+where the ionic concentrations are given in moles per liter. In pure water $[\mathrm{H^+}]=[\mathrm{OH^-}]=10^{-7}\unit{mol\,l^{-1}}$. An acid is said to act as a proton donor. The concentration of $\mathrm{H^+}$ ions is increased by adding an acid to the water and the concentration of $\mathrm{OH^-}$ ions will decrease as required to maintain the product $[\mathrm{H^+}][\mathrm{OH^-}]$ constant. Similarly, the concentration of $\mathrm{OH^-}$ ions can be increased by adding a base to the water, and the $\mathrm{H^+}$ concentration will decrease accordingly. The physical state of water is more complicated than the equation of the ionization process suggests---the $\mathrm{H^+}$ ions are not bare protons, but are associated with groups\fn{The dominant species present is most likely $\mathrm{H^+\cdot4H_2O}$, a complex of 4 water molecules surrounding one proton. A review is given by M. Eigen and L. De Maeyer, Proc. Roy. Soc. (London) \textbf{A247}, 505 (1958).} of $\mathrm{H_2O}$ molecules. This does not significantly affect the validity of the reaction equation.
+
+It is often convenient to express the acidity or alkalinity of a solution in terms of the pH, defined as
+\[
+\boxed{\mathrm{pH}\equiv-\log_{10}[\mathrm{H^+}].}
+\tag{41}\]
+The pH of a solution is the negative of the logarithm base ten of the hydrogen ion concentration in moles per liter of solution. The pH of pure water is 7 because $[\mathrm{H^+}]=10^{-7}\unit{mol\,l^{-1}}$. The strongest acidic solutions have pH near 0 or even negative; an apple may have $\mathrm{pH}\sim3$. Human blood plasma has a pH of 7.3 to 7.5; it is slightly basic.
+\end{example}
+
+\begin{example}[Kinetic Model of Mass Action]{Kinetic model of mass action}
+Suppose that atoms A and B combine to form a molecule AB. We suppose that AB is formed in a biatomic collision of A and B. Let $n_{\mathrm A}$, $n_{\mathrm B}$, $n_{\mathrm{AB}}$ denote the concentrations of A, B, and AB respectively. The rate of change of $n_{\mathrm{AB}}$ is
+\[
+dn_{\mathrm{AB}}/dt=Cn_{\mathrm A}n_{\mathrm B}-Dn_{\mathrm{AB}},
+\tag{42}\]
+where the rate constant $C$ describes the formation of AB in a collision of A with B, and the rate constant $D$ describes the reverse process, the thermal decay of AB into its component atoms A and B. In thermal equilibrium the concentrations of all constituents are constant, so that $dn_{\mathrm{AB}}/dt=0$ and
+\[
+Cn_{\mathrm A}n_{\mathrm B}=Dn_{\mathrm{AB}};\qquad n_{\mathrm A}n_{\mathrm B}/n_{\mathrm{AB}}=D/C,
+\tag{43}\]
+a function of temperature only. This result is consistent with the law of mass action that we derived earlier by standard thermodynamics.
+
+Suppose AB is not formed principally by the bimolecular collision of A and B, but is formed by some catalytic process such as
+\[
+\mathrm{A+E\leftrightarrow AE;\qquad AE+B\leftrightarrow AB+E.}
+\tag{44}\]
+% Source PDF 289
+\origpage{271}%
+Here E is the catalyst which is returned to its original state at the end of the second step. So long as the intermediate product AE is so short lived that no significant quantity of A is tied up as AE, the ratio $n_{\mathrm A}n_{\mathrm B}/n_{\mathrm{AB}}$ in equilibrium must be the same as if AB were formed in the direct process $\mathrm{A+B\leftrightarrow AB}$ treated above. No matter by what route the reaction actually proceeds, the equilibrium must be the same. The rates, however, may differ.
+
+The equality in equilibrium of the direct and inverse reaction rates is called the \textbf{principle of detailed balance}.
+\end{example}
+
+\begin{comment}[: Reaction rates.]
+The law of mass action expresses the condition satisfied by the concentrations once a reaction has gone to equilibrium. It tells us nothing about how fast the reaction proceeds. A reaction $\mathrm{A+B=C}$ may evolve energy $\Delta H$ as it proceeds, but before the reaction can occur A and B may have to negotiate a potential barrier, as in Figure~9.2. The barrier height is called the activation energy. Only molecules on the high energy end of their energy distribution will be able to react; others will not be able to get over the potential hill. A catalyst speeds up a reaction by offering an alternate reaction path with a lower energy of activation, but it does not change the equilibrium concentrations.
+\end{comment}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig9-02}
+  \caption{The quantity $\Delta H$ measures the energy evolved in the reaction and determines the equilibrium concentration ratio $[\mathrm A][\mathrm B]/[\mathrm C]$. The activation energy is the height of the potential barrier to be negotiated before the reaction can proceed, and it determines the rate at which the reaction takes place.}\label{fig:9.2}
+\end{figure}
+
+% Source PDF 290
+\section{Summary}
+\origpage{272}%
+
+\begin{summary}
+\item The Gibbs free energy
+\[
+G\equiv U-\tau\sigma+pV
+\]
+is a minimum in thermal equilibrium at constant temperature and pressure.
+\item $(\partial G/\partial\tau)_{N,p}=-\sigma;\qquad(\partial G/\partial p)_{N,\tau}=V;\qquad(\partial G/\partial N)_{\tau,p}=\mu.$
+\item $G(\tau,p,N)=N\mu(\tau,p)$
+\item The law of mass action for a chemical reaction is that
+\[
+\prod n_j{}^{\nu_j}=K(\tau),
+\]
+a function of the temperature alone.
+\end{summary}
+
+\section{Problems}
+
+\problem[Thermal Expansion Near Absolute Zero]{Thermal expansion near absolute zero}
+(a) Prove the three Maxwell relations
+\begin{align*}
+(\partial V/\partial\tau)_p&=-(\partial\sigma/\partial p)_\tau,\tag{45a}\\
+(\partial V/\partial N)_p&=+(\partial\mu/\partial p)_N,\tag{45b}\\
+(\partial\mu/\partial\tau)_N&=-(\partial\sigma/\partial N)_\tau.\tag{45c}
+\end{align*}
+Strictly speaking, (45a) should be written
+\[
+(\partial V/\partial\tau)_{p,N}=-(\partial\sigma/\partial p)_{\tau,N},
+\]
+and two subscripts should appear similarly in (45b) and (45c). It is common to omit those subscripts that occur on both sides of these equalities. (b) Show with the help of (45a) and the third law of thermodynamics that the volume coefficient of thermal expansion
+\[
+\alpha=\frac1V\pdc V\tau p
+\tag{46}\]
+approaches zero as $\tau\to0$.
+
+% Source PDF 291
+\origpage{273}%
+\problem[Thermal Ionization of Hydrogen]{Thermal ionization of hydrogen}
+Consider the formation of atomic hydrogen in the reaction $\mathrm{e+H^+\leftrightharpoons H}$, where e is an electron, as the adsorption of an electron on a proton $\mathrm{H^+}$. (a) Show that the equilibrium concentrations of the reactants satisfy the relation
+\[
+[\mathrm e][\mathrm{H^+}]/[\mathrm H]\cong\nQ\exp(-I/\tau),
+\tag{47}\]
+where $I$ is the energy required to ionize atomic hydrogen, and $\nQ\equiv(m\tau/2\pi\hbar^2)^{3/2}$ refers to the electron. Neglect the spins of the particles; this assumption does not affect the final result. The result is known as the Saha equation. If all the electrons and protons arise from the ionization of hydrogen atoms, then the concentration of protons is equal to that of the electrons, and the electron concentration is given by
+\[
+[\mathrm e]=[\mathrm H]^{1/2}\nQ{}^{1/2}\exp(-I/2\tau).
+\tag{48}\]
+A similar problem arises in semiconductor physics in connection with the thermal ionization of impurity atoms that are donors of electrons.
+
+Notice that:
+\begin{enumerate}[label=(\arabic*)]
+\item The exponent involves $\half I$ and not $I$, which shows that this is not a simple ``Boltzmann factor'' problem. Here $I$ is the ionization energy.
+\item The electron concentration is proportional to the square root of the hydrogen atom concentration.
+\item If we add excess electrons to the system, then the concentration of protons will decrease.
+\end{enumerate}
+
+(b) Let $[\mathrm{H(exc)}]$ denote the equilibrium concentration of H atoms in the first excited electronic state, which is $\tfrac34I$ above the ground state. Compare $[\mathrm{H(exc)}]$ with $[\mathrm e]$ for conditions at the surface of the Sun, with $[\mathrm H]\simeq10^{23}\unit{cm^{-3}}$ and $T\simeq5000\unit{K}$.
+
+\problem[Ionization of Donor Impurities in Semiconductors]{Ionization of donor impurities in semiconductors}
+A pentavalent impurity (called a donor) introduced in place of a tetravalent silicon atom in crystalline silicon acts like a hydrogen atom in free space, but with $e^2/\epsilon$ playing the role of $e^2$ and an effective mass $m^*$ playing the role of the electron mass $m$ in the description of the ionization energy and radius of the ground state of the impurity atom, and also for the free electron. For silicon the dielectric constant $\epsilon=11.7$ and, approximately, $m^*=0.3\,m$. If there are $10^{17}$ donors per $\mathrm{cm^3}$, estimate the concentration of conduction electrons at $100\unit{K}$.
+
+\problem[Biopolymer Growth]{Biopolymer growth}
+Consider the chemical equilibrium of a solution of linear polymers made up of identical units. The basic reaction step is $\text{monomer}+N\text{mer}=(N+1)\text{mer}$. Let $K_N$ denote the equilibrium constant for
+% Source PDF 292
+\origpage{274}%
+this reaction. (a) Show from the law of mass action that the concentrations $[\cdots]$ satisfy
+\[
+[N+1]=[1]^{N+1}/K_1K_2K_3\cdots K_N
+\tag{49}\]
+(b) Show from the theory of reactions that for ideal gas conditions (an ideal solution):
+\[
+K_N=\frac{\nQ(N)\nQ(1)}{\nQ(N+1)}\exp[(F_{N+1}-F_N-F_1)/\tau].
+\tag{50}\]
+Here
+\[
+\nQ(N)=(2\pi\hbar^2/M_N\tau)^{-3/2},
+\tag{51}\]
+where $M_N$ is the mass of the $N$mer molecule, and $F_N$ is the free energy of one $N$mer molecule. (c) Assume $N\gg1$, so that $\nQ(N)\simeq\nQ(N+1)$. Find the concentration ratio $[N+1]/[N]$ at room temperature if there is zero free energy change in the basic reaction step; that is, if $\Delta F=F_{N+1}-F_N-F_1=0$. Assume $[1]=10^{20}\unit{cm^{-3}}$, as for amino acid molecules in a bacterial cell. The molecular weight of the monomer is 200. (d) Show that for the reaction to go in the direction of long molecules we need $\Delta F<-0.4\unit{eV}$, approximately. This condition is not satisfied in Nature, but an ingenious pathway is followed that simulates the condition. An elementary discussion is given by C. Kittel, Am. J. Phys. \textbf{40}, 60 (1972).
+
+\problem[Particle-Antiparticle Equilibrium]{Particle-antiparticle equilibrium}
+(a) Find a quantitative expression for the thermal equilibrium concentration $n=n^+=n^-$ in the particle-antiparticle reaction $\mathrm{A^++A^-=0}$. The reactants may be electrons and positrons; protons and antiprotons; or electrons and holes in a semiconductor. Let the mass of either particle be $M$; neglect the spins of the particles. The minimum energy release when $\mathrm{A^+}$ combines with $\mathrm{A^-}$ is $\Delta$. Take the zero of the energy scale as the energy with no particles present. (b) Estimate $n$ in $\mathrm{cm^{-3}}$ for an electron (or a hole) in a semiconductor $T=300\unit{K}$ with a $\Delta$ such that $\Delta/\tau=20$. The hole is viewed as the antiparticle to the electron. Assume that the electron concentration is equal to the hole concentration; assume also that the particles are in the classical regime. (c) Correct the result of (a) to let each particle have a spin of $\half$. Particles that have antiparticles are usually fermions with spins of $\half$.

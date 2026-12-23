@@ -1,11 +1,11 @@
 \begin{tikzpicture}[font=\small]
 \draw[box body] (0,0) rectangle (2.4,2.4); \draw[box body] (6.4,0) rectangle (8.8,2.4);
 \foreach \y in {1.05,1.4} \draw[profile] (2.4,\y)--(6.4,\y); \fill[BodyBlue!7] (2.38,1.07) rectangle (6.42,1.38);
-\draw[profile,fill=white] (4.4,1.2) circle (.8); \draw[->,thick] (4.15,.85) arc[start angle=235,end angle=-55,radius=.45];
-\draw[-{Implies[length=3mm]},double distance=2.5pt,ForceRed] (4.4,3.1)--(4.4,2.05); \node[above] at (4.4,3.1) {$dW$};
+\draw[profile,fill=white] (4.4,1.2) circle (.68); \draw[->,thick] (4.17,.88) arc[start angle=235,end angle=-55,radius=.4];
+\draw[-{Implies[length=3mm]},double distance=2.5pt,ForceRed] (4.4,3.1)--(4.4,1.92); \node[above] at (4.4,3.1) {$dW$};
 \draw[->] (2.6,1.225)--(3.4,1.225); \draw[->] (5.4,1.225)--(6.2,1.225);
 \node at (1.2,1.25) {$U_1,\tau,V_1,N_1$}; \node at (7.6,1.25) {$U_2,\tau,V_2,N_2$}; \node[left] at (0,1.25) {$\sys_1$}; \node[right] at (8.8,1.25) {$\sys_2$};
-\node[below,align=center,inner sep=2pt] at (3.0,1.0) {$dN$}; \node[below,align=center,inner sep=2pt] at (5.8,1.0) {$dN$};
+\node[below,align=center,inner sep=2pt,font=\footnotesize] at (3.12,1.0) {$dN$}; \node[below,align=center,inner sep=2pt,font=\footnotesize] at (5.68,1.0) {$dN$};
 \draw[profile] (-.8,0)--(9.6,0); \node[below] at (4.4,0) {Reservoir};
 \draw[<->,ForceRed,line width=1.2pt] (1.2,-.4)--(1.2,.4); \draw[<->,ForceRed,line width=1.2pt] (7.6,-.4)--(7.6,.4);
 \node (e) at (4.4,-.8) {Energy exchanges}; \draw (1.25,-.35)--(e.west) (7.55,-.35)--(e.east);
