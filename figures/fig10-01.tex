@@ -1,0 +1,14 @@
+\begin{tikzpicture}[font=\small]
+\draw[->] (0,0)--(8.2,0) node[below] {$V$}; \draw[->] (0,0)--(0,4.4) node[left] {$p$};
+\draw[profile,line width=1.1pt] (1.7,4.1) to[out=272,in=112] (2.25,1.4)--(5.9,1.4) to[out=325,in=165] (8.0,.32);
+\draw[<->] (1.35,4.0) to[out=272,in=112] node[midway,sloped,fill=white,inner sep=1pt] {Liquid} (1.95,1.4);
+\draw[<->] (2.25,1.7)--(5.9,1.7) node[midway,fill=white] {Liquid $+$ gas}; \draw (2.25,1.55)--(2.25,1.85) (5.9,1.55)--(5.9,1.85);
+\draw[<->] (5.8,1.12) to[out=325,in=165] node[midway,sloped,fill=white,inner sep=1pt] {Gas} (7.95,.08);
+\node[right,align=left] at (1.85,3.75) {Curve taken at\\ constant temperature};
+\foreach \x/\l/\g/\n in {.5/.45/.45/Liquid,3.3/.45/1.5/{Liquid $+$ gas},6.1/0/2.45/Gas}{
+\begin{scope}[shift={(\x,-4.2)}]
+\fill[FieldTeal!25] (0,0) rectangle (1.5,\l); \draw[profile] (0,3)--(0,0)--(1.5,0)--(1.5,3); \fill[Guide!75] (.03,\g) rectangle (1.47,\g+.22) (.68,\g+.2) rectangle (.82,\g+.85); \node[below] at (.75,-.05) {\n};
+\end{scope}}
+\begin{scope}[shift={(3.3,-4.2)}] \draw[FieldTeal] (0,.45)--(1.5,.45); \foreach \i in {0,...,27} \fill[ForceRed] ({.12+mod(\i*.47,1.26)},{.56+mod(\i*.29,.88)}) circle (.5pt); \end{scope}
+\begin{scope}[shift={(6.1,-4.2)}] \foreach \i in {0,...,59} \fill[ForceRed] ({.12+mod(\i*.47,1.26)},{.1+mod(\i*.311,2.25)}) circle (.5pt); \end{scope}
+\end{tikzpicture}

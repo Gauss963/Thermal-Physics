@@ -1,0 +1,6 @@
+\begin{tikzpicture}\begin{axis}[book,width=7.4cm,height=9.4cm,xmin=0,xmax=2,ymin=-.4,ymax=1,xtick={0,.5,1,1.5,2},xticklabels={},ytick={-.4,-.2,...,1.01},yticklabels={$-0.4$,$-0.2$,0,0.2,0.4,0.6,0.8,1.0},grid=major,ylabel={$\dfrac{\Delta G}{(\Delta G)_c}$},ylabel style={rotate=-90},clip=false]
+\addplot[curve,domain=0:1.5775,samples=70] {3*x^2-2*x^3}; \draw[thin] (axis cs:0,0)--(axis cs:2,0); \draw[construction] (axis cs:1,0)--(axis cs:1,1);
+\node[below,fill=white,inner sep=1.5pt,font=\footnotesize] at (axis cs:.5,-.015) {0.5}; \node[below,fill=white,inner sep=1.5pt,font=\footnotesize] at (axis cs:1,-.015) {1.0}; \node[below,fill=white,inner sep=1.5pt,font=\footnotesize] at (axis cs:1.58,-.015) {1.5}; \node[below,fill=white,inner sep=1.5pt,font=\footnotesize] at (axis cs:2,-.015) {2.0};  \node[fill=white,inner sep=1pt] at (axis cs:1.26,-.13) {$R/R_c\longrightarrow$};
+\node[fill=white,align=center,inner sep=1pt,font=\footnotesize] at (axis cs:.7,.24) {Condensation\\ nuclei\\ evaporate};
+\draw[->] (axis cs:1.1,1.08)--(axis cs:1.05,1.08)--(axis cs:1.005,1.01); \node[right,align=left] at (axis cs:1.09,1.1) {Critical barrier for growth\\ of condensation nuclei};
+\end{axis}\end{tikzpicture}

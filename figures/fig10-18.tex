@@ -1,0 +1,6 @@
+\begin{tikzpicture}\begin{axis}[book,width=7.4cm,height=7.7cm,xmin=0,xmax=307,ymin=-127,ymax=191,xtick=\empty,extra x ticks={51,102,153,204,255},extra x tick labels={},ytick={0},yticklabels={0},ylabel={Landau free energy},clip=false]
+\draw[thin] (axis cs:0,0)--(axis cs:307,0); \draw (axis cs:51,0)--(axis cs:51,5); \draw (axis cs:102,0)--(axis cs:102,5); \draw (axis cs:153,0)--(axis cs:153,5); \draw (axis cs:204,0)--(axis cs:204,5); \draw (axis cs:255,0)--(axis cs:255,5); 
+\addplot[curve,domain=0:253] {0.001950*x^2+.262*x}; \addplot[curve,domain=0:281] {0.001950*x^2}; \addplot[curve,domain=0:303] {0.001950*(x^2-220*x)}; \addplot[curve2,dash dot,line width=.7pt,domain=0:296] {-0.001950*220*x};
+\draw[load arrow] (axis cs:0,20)--(axis cs:0,2); \draw[load arrow] (axis cs:110,-6)--(axis cs:110,-23); \node[left] at (axis cs:0,185) {$F_L$}; \node[below] at (axis cs:265,-10) {$\xi^2\longrightarrow$};
+\node[left] at (axis cs:232,175) {$\tau>\tau_0$}; \node[left] at (axis cs:275,158) {$\tau_0$}; \node[above] at (axis cs:245,22) {$\tau<\tau_0$};
+\end{axis}\end{tikzpicture}

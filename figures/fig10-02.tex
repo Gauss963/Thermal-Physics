@@ -1,0 +1,7 @@
+\begin{tikzpicture}\begin{axis}[book,width=6.6cm,height=9cm,xmin=-100,xmax=400,ymin=0,ymax=250,xtick={-100,0,...,400},ytick={0,50,...,250},xlabel={Temperature, in $^\circ$C},ylabel={Pressure, in atm}]
+\addplot[curve] coordinates {(0,0)(0,250)};
+\addplot[curve,smooth] coordinates {(60,.2)(100,1)(125,2.3)(150,4.7)(175,8.8)(200,15.3)(225,25.2)(250,39.3)(275,58.7)(300,84.8)(325,119)(350,163.2)(374,217.7)};
+\draw (axis cs:350,217.7)--(axis cs:394,217.7) (axis cs:374,190)--(axis cs:374,232); \node[left] at (axis cs:352,217.7) {$p_c$}; \node[below] at (axis cs:374,190) {$T_c$};
+\draw[<-] (axis cs:4,169)--(axis cs:40,177) node[right] {$\mu_s=\mu_l$}; \draw[<-] (axis cs:343,155)--(axis cs:300,162) node[left] {$\mu_l=\mu_g$};
+\node[align=center,font=\footnotesize,inner sep=0pt] at (axis cs:-50,128) {Solid\\[1ex] $\mu_s<\mu_l$}; \node[align=center] at (axis cs:145,128) {Liquid\\[1ex] $\mu_l<\mu_g$; $\mu_l<\mu_s$}; \node[align=center] at (axis cs:352,64) {Gas\\[.6ex] $\mu_g<\mu_l$};
+\end{axis}\end{tikzpicture}

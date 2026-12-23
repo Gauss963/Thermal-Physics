@@ -1,0 +1,8 @@
+\begin{tikzpicture}\begin{axis}[book,name=a,width=9cm,height=6.2cm,xmin=0,xmax=100,ymin=0,ymax=350,xtick={0,10,...,100},ytick={0,50,...,350},grid=major,xlabel={Atomic percent lead},ylabel={Temperature, $^\circ$C},clip=false]
+\addplot[curve,smooth] coordinates {(0,232)(8,212)(17,195)(26.1,183)}; \addplot[curve,smooth] coordinates {(26.1,183)(31,201)(40,225)(50,245)(60,262)(70,278)(80,294)(90,311)(100,327)};
+\addplot[curve2] coordinates {(1.45,183)(71,183)}; \addplot[curve] coordinates {(0,232)(1.45,183)(.2,0)}; \addplot[curve,smooth] coordinates {(100,327)(94,315)(89,297)(83,269)(78,240)(71,183)}; \addplot[curve,smooth] coordinates {(71,183)(80,161)(88,131)(93,98)(95.5,60)(96.8,0)};
+\node[right] at (axis cs:.5,240) {232$^\circ$}; \node[above left,fill=white,inner sep=1pt] at (axis cs:99.5,329) {327$^\circ$}; \node[fill=white,inner sep=1pt] at (axis cs:5,168) {1.45}; \node[fill=white,inner sep=1pt] at (axis cs:26,168) {26.1}; \node[fill=white,inner sep=1pt] at (axis cs:55,168) {183$^\circ$}; \node[fill=white,inner sep=1pt] at (axis cs:70,168) {71}; 
+\node[anchor=north] at (axis cs:2,-28) {pure Sn}; \node[anchor=north] at (axis cs:98,-28) {pure Pb}; \node at (axis cs:-12,4) {(a)};
+\end{axis}
+\node[inner sep=0pt,anchor=north] (b) at ([yshift=-1.4cm]a.south) {\includegraphics[width=9cm]{figures/fig11-14b.png}}; \draw[|-|] ([xshift=-.35cm,yshift=-.3cm]b.south)--([xshift=.35cm,yshift=-.3cm]b.south) node[midway,below] {$10\,\mu\mathrm m$}; \node at ([xshift=-1.08cm,yshift=.2cm]b.south west) {(b)};
+\end{tikzpicture}

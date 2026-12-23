@@ -1,0 +1,4 @@
+\begin{tikzpicture}\begin{axis}[book,width=6cm,height=6cm,axis lines=left,xmin=0,xmax=1.06,ymin=0,ymax=1.06,xtick={0,.2,...,1.01},xticklabels={0,0.2,0.4,0.6,0.8,1.0},ytick={0,.2,...,1.01},yticklabels={0,0.2,0.4,0.6,0.8,1.0},xlabel={$m\longrightarrow$},clip=false]
+\addplot[curve2,domain=0:1] {x}; \addplot[curve,domain=0:1,samples=40] {tanh(x/.5)}; \addplot[curve,domain=0:1,samples=40] {tanh(x/1)}; \addplot[curve,domain=0:1,samples=40] {tanh(x/2)}; 
+\node[right,align=left] at (axis cs:1,1.0) {$\tanh(m/t)$\\ for $t=0.5$}; \node[right] at (axis cs:1,.762) {for $t=1$}; \node[right] at (axis cs:1,.462) {for $t=2$}; \node[below right,inner sep=1pt] at (axis cs:.84,.84) {$m$};
+\end{axis}\end{tikzpicture}

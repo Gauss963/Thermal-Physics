@@ -1,0 +1,5 @@
+\begin{tikzpicture}\begin{axis}[book,width=9.4cm,height=6.6cm,xmin=0,xmax=100,ymin=200,ymax=1600,xtick={0,10,...,100},ytick={200,400,...,1600},grid=major,xlabel={Atomic percent silicon},ylabel={Temperature, $^\circ$C},clip=false,/pgf/number format/1000 sep={}]
+\addplot[curve,smooth] coordinates {(0,1063)(5,1030)(10,980)(15,915)(20,830)(24,725)(28,560)(31,370)}; \addplot[curve,smooth] coordinates {(31,370)(35,515)(40,685)(45,835)(50,942)(60,1092)(70,1200)(80,1285)(90,1350)(100,1404)}; \addplot[curve2] coordinates {(0,370)(100,370)};
+\node[right,fill=white,inner sep=1pt] at (axis cs:1,1110) {1063$^\circ$}; \node[above left,inner sep=1pt,fill=white] at (axis cs:99.5,1420) {1404$^\circ$}; \node[fill=white,inner sep=1pt] at (axis cs:51,412) {370$^\circ$}; \node[fill=white,inner sep=1pt] at (axis cs:31,310) {$\sim31$}; \node[left] at (axis cs:17,850) {$x_L$}; \node[right] at (axis cs:51,900) {$x_L$};
+\node[anchor=north] at (axis cs:5,90) {Pure Au}; \node[anchor=north] at (axis cs:96,90) {Pure Si};
+\end{axis}\end{tikzpicture}

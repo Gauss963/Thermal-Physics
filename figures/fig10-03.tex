@@ -1,0 +1,7 @@
+\begin{tikzpicture}\begin{axis}[book,width=6.8cm,height=9.6cm,ymode=log,xmin=1.5,xmax=5,ymin=.01,ymax=1e6,xtick={1.5,2,...,5},xticklabels={1.5,2.0,2.5,3.0,3.5,4.0,4.5,5.0},ytick={.01,.1,1,10,100,1000,10000,100000,1000000},yticklabels={$10^{-2}$,$10^{-1}$,1,10,$10^2$,$10^3$,$10^4$,$10^5$,$10^6$},grid=major,
+  xlabel={$10^3/T$, in $\mathrm{K^{-1}}$},ylabel={Pressure, in mm Hg}]
+\addplot[curve,smooth] coordinates {(1.51,8.188e+05)(1.644,3.013e+05)(1.798,1.109e+05)(1.993,2.924e+04)(2.229,6528)(2.537,1193)(2.978,108.3)(3.225,30.54)(3.461,9.512)(3.646,4.42)(3.841,1.522)(4.026,0.4741)(4.252,0.1428)(4.436,0.03408)(4.631,0.009934)}; \addplot[curve2,dashed,line width=.7pt] coordinates {(1.767,9.705e+04)(4.611,0.01482)};
+\draw[Guide] (axis cs:3.661,.01)--(axis cs:3.661,4.58);
+\draw[<-] (axis cs:1.56,730000)--(axis cs:2.1,480000) node[right,fill=white,inner sep=1pt] {Critical point}; \draw[<-] (axis cs:2.4,3600)--(axis cs:2.6,5000) node[right,fill=white,inner sep=1pt] {Liquid water};
+\draw[<-] (axis cs:1.8,760)--(axis cs:1.5,760); \node[right,fill=white,inner sep=1pt] at (axis cs:1.83,620) {1 atm}; \draw[<-] (axis cs:3.7,4.6)--(axis cs:3.9,6) node[right,fill=white,inner sep=1pt] {$0\degC$}; \draw[<-] (axis cs:4.28,.15)--(axis cs:4.5,.23) node[right,fill=white,inner sep=1pt] {Ice};
+\end{axis}\end{tikzpicture}

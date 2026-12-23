@@ -1,0 +1,7 @@
+\begin{tikzpicture}\begin{axis}[book,width=8cm,height=7.4cm,axis lines=left,xmin=0,xmax=1,ymin=0,ymax=1,xtick={0,.148,.9,1},xticklabels={0,$x_\alpha$,$x_\beta$,1},ytick=\empty,xlabel={$x\longrightarrow$},ylabel={$f$},ylabel style={rotate=-90,at={(axis cs:-.05,.97)}},clip=false]
+\draw (axis cs:1,0)--(axis cs:1,1);
+\addplot[curve,smooth] coordinates {(0,.32)(.02,.257)(.06,.208)(.12,.187)(.18,.197)(.26,.248)(.34,.333)(.42,.462)(.5,.65)(.545,.775)}; \addplot[curve,smooth] coordinates {(.545,.775)(.6,.675)(.68,.555)(.76,.465)(.84,.415)(.9,.405)(.95,.432)(.98,.48)(1,.55)};
+\addplot[curve,dashed] coordinates {(.545,.775)(.61,.93)}; \addplot[curve,dashed] coordinates {(.545,.775)(.46,.97)}; \addplot[curve2,dashed,line width=.7pt] coordinates {(0,.32)(.145,.65)}; \addplot[curve2,dashed,line width=.7pt] coordinates {(1,.55)(.81,.97)};
+\draw[construction] (axis cs:.07,.166)--(axis cs:.96,.424) (axis cs:.148,0)--(axis cs:.148,.188) (axis cs:.9,0)--(axis cs:.9,.405); \fill (axis cs:.148,.1886) circle (1.6pt) (axis cs:.9,.4066) circle (1.6pt);
+\draw[<->] (axis cs:.148,.1)--(axis cs:.9,.1) node[midway,fill=white] {Unstable range}; \node[right] at (axis cs:.14,.67) {$f_{0\alpha}$}; \node[right] at (axis cs:.84,.93) {$f_{0\beta}$}; \node[left] at (axis cs:.42,.5) {$f_\alpha$}; \node[right] at (axis cs:.66,.61) {$f_\beta$};
+\end{axis}\end{tikzpicture}

@@ -1,0 +1,4 @@
+\begin{tikzpicture}\begin{axis}[book,width=8.4cm,height=5.4cm,xmin=0,xmax=1.4,ymin=-1,ymax=0,xtick={0,.5,1},xticklabels={0,0.5,1.0},ytick={0,-.2,...,-1.01},yticklabels={0,$-0.2$,$-0.4$,$-0.6$,$-0.8$,$-1.0$},grid=major,xlabel={Temperature, K},ylabel={Free energy in mJ/mol}]
+\addplot[curve,domain=0:1.216] {-.676*x^2}; \addplot[curve2,smooth] coordinates {(0,-.434)(.2,-.435)(.4,-.439)(.5,-.447)(.6,-.466)(.7,-.505)(.8,-.565)(.9,-.645)(1,-.738)(1.1,-.84)(1.18,-.941)};
+\node at (axis cs:.42,-.06) {$F_N$}; \node[fill=white,inner sep=1pt] at (axis cs:.33,-.4) {$F_S$}; \node[right] at (axis cs:.68,-.28) {Normal}; \node at (axis cs:.28,-.5) {Superconductor}; \fill (axis cs:1.18,-.941) circle (1.5pt); \draw[->] (axis cs:1.18,-.74)--(axis cs:1.18,-.92); \node[fill=white,inner sep=1pt,anchor=south] at (axis cs:1.165,-.73) {$T_c=1.180$ K};
+\end{axis}\end{tikzpicture}

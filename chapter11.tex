@@ -1,0 +1,370 @@
+% Source PDF 327
+\chapter{Binary Mixtures}
+\origpage{309}%
+\chaptertoc
+
+{\small\noindent\emph{Note}: All composition percentages are stated in atomic percent.\par}
+
+% Source PDF 328
+\origpage{310}%
+\chapterstart
+Many applications of materials science, and large parts of chemistry and biophysics, are concerned with the properties of multicomponent systems that have two or more phases in coexistence. Beautiful, unexpected, and important physical effects occur in such systems. We treat the fundamentals of the subject in this chapter, with examples drawn from simple situations.
+
+\section{Solubility Gaps}
+
+Mixtures are systems of two or more different chemical species. \textbf{Binary mixtures} have only two constituents. Mixtures with three and four constituents are called ternary and quaternary mixtures. If the constituents are atoms, and not molecules, the mixture is called an \textbf{alloy}.
+
+A mixture is homogeneous when its constituents are intermixed on an atomic scale to form a single phase, as in a solution. A mixture is heterogeneous when it contains two or more distinct phases, such as oil and water. The everyday expression ``oil and water do not mix'' means that their mixture does not form a single homogeneous phase.
+
+The properties of mixtures differ from the properties of pure substances. The melting and solidification properties of mixtures are of special interest. Heterogeneous mixtures may melt at lower temperatures than their constituents. Consider a gold-silicon alloy: pure Au melts at $1063\degC$ and pure Si at $1404\degC$, but an alloy of 69 pct Au and 31 pct Si melts (and solidifies) at $370\degC$. This is not the result of the formation of any low-melting Au--Si compound: microscopic investigation of the solidified mixture shows a two phase mixture of almost pure Au side by side with almost pure Si (Figure~11.1). Mixtures with such properties are common, and they are of practical importance precisely because of their lowered melting points.
+
+What determines whether two substances form a homogeneous or a heterogeneous mixture? What is the composition of the phases that are in equilibrium with each other in a heterogeneous mixture? The properties of mixtures can be understood from the principle that any system at a fixed temperature will evolve to the configuration of minimum free energy. Two substances will dissolve in each other and form a homogeneous mixture if that is the configuration of lowest free energy accessible to the components. The substances will
+% Source PDF 329
+\origpage{311}%
+form a heterogeneous mixture if the combined free energy of the two separate phases side by side is lower than the free energy of the homogeneous mixture: then we say that the mixture exhibits a \textbf{solubility gap}.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig11-01}
+  \caption{Heterogeneous gold-silicon alloy. When a mixture of 69 pct Au and 31 pct Si is melted and then solidified, the mixture segregates into a phase of almost pure Au (light phase) coexistent with a phase of almost pure Si (dark phase). Magnified about 800 times. The composition given is that of the lowest-melting Au-Si mixture, the so-called eutectic mixture, a concept explained later in the text. Photograph courtesy of Stephan Justi.}\label{fig:11.1}
+\end{figure}
+
+A heterogeneous mixture will melt at a lower temperature than the separate substances if the free energy of the homogeneous melt is lower than the combined free energies of the two separate solid phases.
+
+Throughout this chapter we assume for simplicity that the external pressure may be neglected, and we set $pV=0$. Then volume changes do not involve work, and the appropriate free energy is the Helmholtz free energy $F$ rather than the Gibbs free energy $G$. We will usually simply speak of the free energy.
+
+We discuss binary mixtures of constituents that do not form well-defined compounds with each other. Our principal interest is in binary alloys. Consider
+% Source PDF 330
+\origpage{312}%
+a mixture of $N_{\mathrm A}$ atoms of substance A and $N_{\mathrm B}$ atoms of substance B. The total number of atoms is
+\[
+N=N_{\mathrm A}+N_{\mathrm B}.
+\tag{1}\]
+We express the composition of the system in terms of the fraction $x$ of B atoms:
+\[
+x=N_{\mathrm B}/N;\qquad1-x=N_{\mathrm A}/N.
+\tag{2}\]
+Suppose the system forms a homogeneous solution, with an average free energy per atom given by
+\[
+f=F/N.
+\tag{3}\]
+Suppose further that $f(x)$ has the functional form shown in Figure~11.2. Because this curve contains a range in which the second derivative $d^2f/dx^2$ is negative, we can draw a line tangent to the curve at two points, at $x=x_\alpha$ and $x=x_\beta$. Free energy curves of this shape are common, and we will see later what may cause this shape. Any homogeneous mixture in the composition range
+\[
+x_\alpha<x<x_\beta
+\tag{4}\]
+is unstable with respect to two separate phases of composition $x_\alpha$ and $x_\beta$. We shall show that the average free energy per atom of the segregated mixture is given by the point $i$ on the straight line connecting the points $\alpha$ and $\beta$. Thus in the entire composition range (4) the segregated system has a lower free energy than the homogeneous system.
+
+\emph{Proof}: The free energy of a segregated mixture of the two phases $\alpha$ and $\beta$ is
+\[
+F=N_\alpha f(x_\alpha)+N_\beta f(x_\beta),
+\tag{5}\]
+where $N_\alpha$ and $N_\beta$ are the total numbers of atoms in phases $\alpha$ and $\beta$, respectively. These numbers satisfy the relations
+\[
+N_\alpha+N_\beta=N;\qquad x_\alpha N_\alpha+x_\beta N_\beta=N_{\mathrm B},
+\tag{6}\]
+which may be solved for $N_\alpha$ and $N_\beta$:
+\[
+N_\alpha=\frac{x_\beta-x}{x_\beta-x_\alpha}N;\qquad N_\beta=\frac{x-x_\alpha}{x_\beta-x_\alpha}N.
+\tag{7}\]
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig11-02}
+  \caption{Free energy per atom as a function of composition, for a system with a solubility gap. If the free energy per atom of a homogeneous mixture has a shape such that a tangent can be drawn that touches the curve at two different points $\alpha$ and $\beta$, the composition range between the two points is unstable. Any mixture with a composition in this range will decompose into two phases with the composition $x_\alpha$ and $x_\beta$. The free energy of the two phase mixture is given by the point $i$ on the straight line, below the point $h$.}\label{fig:11.2}
+\end{figure}
+
+% Source PDF 331
+\origpage{313}%
+From (5) we obtain
+\[
+f_i(x)=\frac FN=\frac{1}{x_\beta-x_\alpha}[(x_\beta-x)f(x_\alpha)+(x-x_\alpha)f(x_\beta)],
+\tag{8}\]
+for the free energy of the two phase system. This result is linear in $x$ and is a straight line in the $f$--$x$ plane. If we set $x=x_\alpha$ or $x_\beta$, we see that the line does go through the points $\alpha$ and $\beta$. Thus $f_i$ in the interval between $x_\alpha$ and $x_\beta$ is given by the point $i$ on the straight line connecting $\alpha$ and $\beta$.
+
+% Source PDF 332
+\origpage{314}%
+We have not yet made use of the assumption that the straight line is tangent to $f(x)$ at the points $\alpha$ and $\beta$, and therefore our result holds for any straight line that has two points $\alpha$ and $\beta$ in common with $f(x)$. But for a given value of $x$, the lowest free energy is obtained by drawing the lowest possible straight line that has two points in common with $f(x)$, on opposite sides of $x$. The lowest possible straight line is the two-point tangent shown. The compositions $x_\alpha$ and $x_\beta$ are the limits of the solubility gap of the system.
+
+Once the system has reached its lowest free energy, the two phases must be in diffusive equilibrium with respect to both atomic species, so that their chemical potentials satisfy
+\[
+\mu_{\mathrm A\alpha}=\mu_{\mathrm A\beta};\qquad\mu_{\mathrm B\alpha}=\mu_{\mathrm B\beta}.
+\tag{9}\]
+We show in Problem~1 that $\mu_{\mathrm A}$ and $\mu_{\mathrm B}$ are given by the intercepts of the two-point tangent with the two vertical edges of the $f(x)$ plot at $x=0$ and $x=1$, as in Figure~11.2.
+
+\section{Energy and Entropy of Mixing}
+
+The Helmholtz free energy $F\equiv U-\tau\sigma$ has contributions from the energy and from the entropy. We treat the effect of mixing two components A and B on both terms. Let $u_{\mathrm A}$ and $u_{\mathrm B}$ be the energy per atom of the pure substances A and B, referred to separated atoms at infinity. The average energy per atom of the constituents is
+\[
+u=(u_{\mathrm A}N_{\mathrm A}+u_{\mathrm B}N_{\mathrm B})/N=u_{\mathrm A}+(u_{\mathrm B}-u_{\mathrm A})x,
+\tag{10}\]
+which defines a straight line in the $u$--$x$ plane, Figure~11.3. The average energy per atom of the homogeneous mixture may be larger or smaller than for the separate constituents. In the example of Figure~11.3, the energy of the homogeneous mixture is larger than the energy of the separate constituents. The energy excess is called the \textbf{energy of mixing}.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig11-03}
+  \caption{Energy per atom as a function of composition in a system with a positive mixing energy. A simple example for which a solubility gap may occur is that of a system in which the energy per atom of the homogeneous mixture is greater than that of the separate phases, so that $d^2u/dx^2<0$ for all compositions. The mixing energy is the difference between the $u(x)$ curve and the straight line.}\label{fig:11.3}
+\end{figure}
+
+If the $-\tau\sigma$ term in the free energy is negligible, as at $\tau=0$, a positive mixing energy means that a homogeneous mixture is not stable. Any such mixture will then separate into two phases. But at a finite temperature the $-\tau\sigma$ term in the free energy of the homogeneous mixture always tends to lower the free energy.
+
+The entropy of a mixture contains a contribution, called the \textbf{entropy of mixing}, that is not present in the entropies of the separate components. The mixing entropy arises when atoms of the different species are interchanged in position; this operation generates a different state of the system. Because of such
+% Source PDF 333
+\origpage{315}%
+interchanges a mixture has more accessible states than the two separate substances, and hence the mixture has the higher entropy.
+
+In (3.80) we calculated the mixing entropy $\sigma_M$ of a homogeneous alloy $\mathrm A_{1-x}\mathrm B_x$, to find
+\[
+\boxed{\sigma_M=-N[(1-x)\log(1-x)+x\log x],}
+\tag{11}\]
+as plotted in Figure~11.4. The curve of $\sigma_M$ versus $x$ has the important property that the slope at the ends of the composition range is vertical. We have
+\[
+\frac1N\frac{d\sigma_M}{dx}=\log(1-x)-\log x=\log\frac{1-x}{x},
+\tag{12}\]
+which goes to $+\infty$ as $x\to0$ and to $-\infty$ as $x\to1$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig11-04}
+  \caption{Mixing entropy. In any mixture of two constituents an interchange of two atoms of different species leads to a new state of the system. The logarithm of the number of states related in this way is the mixing entropy.}\label{fig:11.4}
+\end{figure}
+
+% Source PDF 334
+\origpage{316}%
+Consider now the quantity
+\[
+f_0(x)=u(x)-(\sigma-\sigma_M)\tau/N,
+\tag{13}\]
+which is the free energy per atom without the mixing entropy contribution. The non-mixing part of the entropy, $\sigma-\sigma_M$, is usually nearly the same for the mixture as for the separate components, so that $(\sigma-\sigma_M)\tau$ is nearly a linear function of the composition $x$. If we assume this, the $f_0(x)$ curve has the same shape as the $u(x)$ curve, but offset vertically.
+
+If we add the mixing entropy contribution $-\tau\sigma_M/N$ to $f_0(x)$, we obtain at various temperatures the $f(x)$ curves shown in Figure~11.5. In drawing the figure we have ignored the temperature dependence of $f_0(x)$ itself, because for
+% Source PDF 335
+\origpage{317}%
+our argument this is irrelevant. Three important deductions follow from the construction of the $f(x)$ curves:
+
+\begin{enumerate}[label=(\alph*)]
+\item At all finite temperatures $f(x)$ turns up at both ends of the composition range, because of the infinite slope of the mixing entropy contribution.
+\item Below a certain temperature $\tau_M$ there is a composition range within which the negative second derivative of the $f_0(x)$ curve is stronger than the positive second derivative of the $-\tau\sigma_M$ contribution, thereby making it possible to draw a common tangent to $f(x)$ at two different values of $x$.
+\item Above $\tau_M$ the curve has a positive second derivative at all compositions.
+\end{enumerate}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig11-05}
+  \caption{Free energy per atom versus composition, at three temperatures. The curve $f_0$ is the free energy per atom without the mixing entropy contribution. For illustration a parabolic composition dependence is assumed, and the temperature dependence of $f_0$ is neglected. The three solid curves represent the free energy including the mixing entropy, for the temperatures $0.8\,\tau_M$, $1.0\,\tau_M$, and $1.2\,\tau_M$, where $\tau_M$ is the maximum temperature for which there is a solubility gap. The phase separation at $0.8\,\tau_M$ is apparent.}\label{fig:11.5}
+\end{figure}
+
+% Source PDF 336
+\origpage{318}%
+We conclude that the A--B system with positive mixing energy will exhibit a solubility gap below the temperature $\tau_M$. The composition range of the gap widens with decreasing temperature, but the gap can reach the edges of the composition range only as $\tau\to0$. At any finite temperature there is a finite solubility of A in B and of B in A, a result obtained earlier in Chapter~3. The new result is that the mutual solubility is limited only below $\tau_M$. Positive mixing energies arise in different ways. We now discuss three examples.
+
+\begin{example}[Binary Alloy with Nearest-Neighbor Interactions]{Binary alloy with nearest-neighbor interactions}
+Consider an alloy $\mathrm A_{1-x}\mathrm B_x$ in which the attractive interaction between unlike atoms is weaker than the attractive interaction between like atoms. For simplicity we speak of the interactions as bonds. There are three different bonds: A--A, A--B, and B--B. Let $u_{\mathrm{AA}}$, $u_{\mathrm{AB}}$ and $u_{\mathrm{BB}}$ be the potential energies of each bond. These binding energies will usually be negative with respect to separated atoms.
+
+We assume the atoms are randomly distributed among the lattice sites. The average energy of the bonds surrounding an A atom is
+\[
+u_{\mathrm A}=(1-x)u_{\mathrm{AA}}+xu_{\mathrm{AB}},
+\tag{14}\]
+where $(1-x)$ is the proportion of A and $x$ is the proportion of B. This result is written in the mean field approximation of Chapter~10. Similarly, for B atoms,
+\[
+u_{\mathrm B}=(1-x)u_{\mathrm{AB}}+xu_{\mathrm{BB}}.
+\tag{15}\]
+The total energy is obtained by summing over both atom types. If each atom has $p$ nearest neighbors, the average energy per atom is
+\[
+\begin{aligned}
+u&=\half p[(1-x)u_{\mathrm A}+xu_{\mathrm B}]\\
+&=\half p[(1-x)^2u_{\mathrm{AA}}+2x(1-x)u_{\mathrm{AB}}+x^2u_{\mathrm{BB}}].
+\end{aligned}
+\tag{16}\]
+The factor $\half$ arises because each bond is shared by the two atoms it connects. The result (16) can be written as
+\[
+u=\half p[(1-x)u_{\mathrm{AA}}+xu_{\mathrm{BB}}]+u_M.
+\tag{17}\]
+Here
+\[
+u_M=px(1-x)[u_{\mathrm{AB}}-\half(u_{\mathrm{AA}}+u_{\mathrm{BB}})]
+\tag{18}\]
+is the mixing energy. On this model the mixing energy as a function of $x$ is a parabola, as in Figure~11.5.
+
+% Source PDF 337
+\origpage{319}%
+A solubility gap occurs whenever $d^2f/dx^2<0$, that is, when
+\[
+\frac{d^2u}{dx^2}=\frac{d^2u_M}{dx^2}<\tau\frac{d^2\sigma}{dx^2}\cong\tau\frac{d^2\sigma_M}{dx^2}.
+\tag{19}\]
+From (18),
+\[
+\frac{d^2u_M}{dx^2}=-2p[u_{\mathrm{AB}}-\half(u_{\mathrm{AA}}+u_{\mathrm{BB}})].
+\tag{20}\]
+From (12),
+\[
+\frac\tau N\frac{d^2\sigma_M}{dx^2}=-\frac{\tau}{x(1-x)}\le-\frac\tau4.
+\tag{21}\]
+The equal sign holds for $x=\half$. With these results (19) yields
+\[
+\tau_M=\half p[u_{\mathrm{AB}}-\half(u_{\mathrm{AA}}+u_{\mathrm{BB}})]
+\tag{22}\]
+as the lower limit of the temperature for a solubility gap.
+
+There are many reasons why mixed bonds may be weaker than the bonds of the separate constituents. If the constituent atoms of an alloy differ in radius, the difference introduces elastic strains that raise the energy. Water and oil ``do not mix'' because water molecules carry a large electric dipole moment that leads to a strong electrostatic attraction between water molecules. This attraction is absent in water-oil bonds, which are only about as strong as the weaker oil-oil bonds.
+\end{example}
+
+\begin{example}[Mixture of Two Solids with Different Crystal Structures]{Mixture of two solids with different crystal structures}
+Consider a homogeneous crystalline mixture of gold and silicon. The stable crystal structure of gold is the face-centered cubic structure in which every atom is surrounded by twelve equidistant nearest neighbors. The stable crystal structure of silicon is the diamond structure in which every atom is surrounded by only four equidistant nearest neighbors. If in pure Au we replace a small fraction $x$ of the atoms by Si, we obtain a homogeneous mixture $\mathrm{Au}_{1-x}\mathrm{Si}_x$ with the fcc crystal structure of Au. Similarly, if in pure Si we replace a small fraction $1-x$ of the atoms by Au, we obtain a homogeneous mixture $\mathrm{Au}_{1-x}\mathrm{Si}_x$, but with the diamond crystal structure of Si. There are two different free energies, one for each crystal structure (Figure~11.6). The two curves must cross somewhere in the composition range, or else pure Au and Si would not crystallize in different structures. The equilibrium curve consists of the lower of the two curves, with a kink at the crossover point. Such a system exhibits a solubility gap on either side of the crossover composition. The curves shown in the figure are schematic; in the actual Au--Si system the unstable range extends so close to the edges of the diagram that it cannot be represented on a full-scale plot extending from $x=0$ to $x=1$.
+
+% Source PDF 338
+\origpage{320}%
+Different crystal structures for the pure constituents are an important cause of solubility gaps in crystalline solid mixtures. Our argument applies to mixtures of this kind, provided the two structures do not transform continuously into each other with changing composition. This is a tacit assumption in our discussion, an assumption not always satisfied when the two crystal structures are closely similar. The other assumption we make throughout this chapter is that no stable compound formation should occur. In the presence of compound formation the behavior of the mixture may be more complex.
+\end{example}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig11-06}
+  \caption{Free energy versus composition for crystalline homogeneous mixtures for which the two constituents of the mixture crystallize in different crystal structures. Two different free energy curves are involved, one for each crystal structure.}\label{fig:11.6}
+\end{figure}
+
+\begin{example}[Liquid \He3--\He4 Mixtures at Low Temperatures]{Liquid \He3--\He4 mixtures at low temperatures}
+The most interesting liquid mixture with a solubility gap is the mixture of the two helium isotopes \He3 and \He4, atoms of the former being fermions and of the latter bosons. There is a solubility gap in the mixture below $0.87\unit{K}$, as in Figure~11.7. This property is utilized in the helium dilution refrigerator (Chapter~12). The mixing energy must be positive to have a solubility gap. The origin of the positive mixing energy is the following: \He4 atoms are bosons. At sufficiently low temperatures almost all \He4 atoms occupy the ground state orbital of the system, where they have
+% Source PDF 339
+\origpage{321}%
+zero kinetic energy. Almost the entire kinetic energy of the mixture is contributed by the \He3 atoms, which are fermions. The energy per atom of a degenerate Fermi gas increases with concentration as $n^{2/3}$, as in Chapter~7. This energy has a negative second derivative $\partial^2\eps/\partial n^2\propto\partial^2u/\partial x^2$, which by (19) is equivalent to a positive mixing energy.
+\end{example}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig11-07}
+  \caption{Liquid mixtures of \He3 and \He4.}\label{fig:11.7}
+\end{figure}
+
+\subsection{Phase Diagrams for Simple Solubility Gaps}
+
+A \textbf{phase diagram} represents the temperature dependence of solubility gaps, as in Figure~11.8. The two compositions $x_\alpha$ and $x_\beta$ are plotted horizontally, the corresponding temperature vertically. The $x_\alpha$ and $x_\beta$ branches merge at the maximum temperature $\tau_M$ for which a solubility gap exists. At a given temperature any mixture whose overall composition falls within the range enclosed by the curve is unstable as a homogeneous mixture. The phase diagrams of actual mixtures with solubility gaps may be more complex, according to the actual form of the free energy relation $f(x)$, but the underlying principles are the same.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig11-08}
+  \caption{Phase diagram for a binary system with a solubility gap. A homogeneous mixture of composition $x$ will be unstable at temperature $\tau$ if the point $(x,\tau)$ falls below the stability boundary curve. The mixture will then form two separate phases of the compositions given by the intersections of the stability boundary curve with the horizontal line for temperature $\tau$. The stability boundary curve shown here was calculated quantitatively for the system of Figure~11.5, with a parabolic $f_0(x)$.}\label{fig:11.8}
+\end{figure}
+
+% Source PDF 340
+\section{Phase Equilibria Between Liquid and Solid Mixtures}
+\origpage{322}%
+
+When a small fraction of a homogeneous liquid mixture freezes, the composition of the solid that forms is almost always different from that of the liquid. The phenomenon is readily understood from the free energies for liquid and solid mixtures. We consider a simple model, under two assumptions: (a) Neither the
+% Source PDF 341
+\origpage{323}%
+solid nor the liquid has a solubility gap. (b) The melting temperature $\tau_{\mathrm A}$ of pure constituent A is lower than the melting temperature $\tau_{\mathrm B}$ of pure constituent B. We consider a temperature between $\tau_{\mathrm A}$ and $\tau_{\mathrm B}$.
+
+The free energies per atom, $f_S(x)$ for the solid and $f_L(x)$ for the liquid, are shown qualitatively in Figure~11.9a. The two curves intersect at some composition. Let us draw a tangent common to both curves, touching $f_S$ at $x=x_S$ and $f_L$ at $x=x_L$. We can define three composition ranges, each with different internal equilibria:
+
+(a) When $x<x_L$, the system in equilibrium is a homogeneous liquid.
+
+(b) When $x_L<x<x_S$, the system in equilibrium consists of two phases, a solid phase of composition $x_S$ and a liquid phase of composition $x_L$.
+
+(c) When $x>x_S$ the system in equilibrium is a homogeneous solid.
+
+The compositions $x_S$ and $x_L$ of a solid and a liquid phase in equilibrium are temperature dependent. As the temperature decreases the free energy of the solid decreases more rapidly than that of the liquid. The tangential points in Figure~11.9a move to the left. This behavior is represented by a phase diagram similar to the earlier representation of the equilibrium composition curves for mixtures with phase separation. In Figure~11.9b the curve for $x_L$ is called the \textbf{liquidus curve}; the curve for $x_S$ is the \textbf{solidus curve}.
+
+The phase diagrams have been determined experimentally for vast numbers of binary mixtures. Those for most of the possible binary alloys are known.\fn{The standard tabulations are by M. Hansen, \emph{Constitution of binary alloys}, McGraw-Hill, 1958; R.~P. Elliott, \emph{Constitution of binary alloys, first supplement}, McGraw-Hill, 1965; F.~A. Shunk, \emph{Constitution of binary alloys, second supplement}, McGraw-Hill, 1969.} For most metal alloys the phase diagrams are more complicated than Figure~11.9b, which was drawn for a simple system, germanium-silicon.
+
+When the temperature is lowered in a binary liquid mixture with the phase diagram of Figure~11.9b, solidification takes place over a finite temperature range, not just at a fixed temperature. To see this, consider a liquid with the initial composition $x_{iL}$ shown in Figure~11.10. As the temperature is lowered, solidification begins at $\tau=\tau_i$. The composition of the solid formed is given by $x_{iS}$, so that the composition of the remaining liquid is changed. In the example $x_{iS}>x_{iL}$, so that the liquid moves towards lower values of $x$, where the solidification temperature is lower. The temperature has to be lowered if solidification is to continue. The composition of the liquid moves along the liquidus curve until the solidification is completed at $\tau=\tau_{\mathrm A}$. The solid formed is nonuniform in composition and is not in equilibrium. The solid may homogenize afterward by atomic diffusion, particularly if the temperature remains high for a long time. But for many solids atomic diffusion is too slow, and the inhomogeneity remains ``frozen in'' indefinitely.
+
+% Source PDF 342
+\origpage{324}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig11-09}
+  \caption{Phase equilibrium between liquid and solid mixtures. In this example neither phase exhibits a solubility gap. We assume $\tau_{\mathrm A}<\tau<\tau_{\mathrm B}$. The upper figure (a) shows the free energies for the two phases; the lower figure (b) shows the corresponding phase diagram. The curves $x_L$ and $x_S$ in the phase diagram are called the liquidus and the solidus curves. The phase diagram is the Ge-Si phase diagram, with $T_{\mathrm{Ge}}=940\degC$ and $T_{\mathrm{Si}}=1412\degC$.}\label{fig:11.9}
+\end{figure}
+
+% Source PDF 343
+\origpage{325}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig11-10}
+  \caption{Most liquid mixtures do not solidify at a sharp temperature, but over a finite temperature range from $\tau_i$ to $\tau_{\mathrm A}$. The higher-melting constituent precipitates first, thereby enriching the lower-melting constituent in the liquid phase and thus lowering the solidification temperature of the liquid.}\label{fig:11.10}
+\end{figure}
+
+\runin[Advanced Treatment: Eutectics]{Advanced Treatment: Eutectics}
+There are many binary systems in which the liquid phase remains a liquid down to temperatures significantly below the lower melting temperature of the constituents. The gold-silicon alloy is such a system: a mixture of 69 pct Au and 31 pct Si starts to solidify at $370\degC$. At other compositions solidification starts at a higher temperature. When we plot the temperature of the onset of solidification as a function of alloy composition, we obtain the two-branch liquidus curve in Figure~11.11. Mixtures with two liquidus branches are called \textbf{eutectics}. The minimum solidification temperature is the eutectic temperature, where the composition is the eutectic composition.
+
+The solidified solid at the eutectic composition is a two phase solid, with nearly pure gold side by side with nearly pure silicon, as in Figure~11.1. In the solid Au--Si mixture there is a very wide solubility gap. The low melting point occurs for the eutectic composition because the free energy of the homogeneous melt is lower than the free energy of the two phase solid, for temperatures at or above the eutectic temperature.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig11-11}
+  \caption{Eutectic phase diagram of gold-silicon alloys. The liquidus consists of two branches that come together at the eutectic temperature $T_e=370\degC$. The horizontal line and the experimental data points at $370\degC$ indicate that throughout the entire composition range the mixture does not complete its solidification until the eutectic temperature is reached.}\label{fig:11.11}
+\end{figure}
+
+Such behavior is common among systems that exhibit a solubility gap in the solid but not in the liquid. The behavior of eutectics can be understood from the free energy plots in Figure~11.12a. We assume $f_S(x)$ for the solid as in Figure~11.6,
+% Source PDF 344
+\origpage{326}%
+corresponding to different crystal structures $\alpha$ and $\beta$ for the two pure constituents. Figure~11.12a is constructed for a temperature above the eutectic temperature but below the melting temperature of either constituent, so that the free energy of the liquid reaches below the common tangent to the solid phase curves. We can draw two new two-point tangents that give even lower free energies. We now distinguish five different composition ranges:
+
+(a) and (e). For $x<x_{\alpha S}$ or $x>x_{\beta S}$, the equilibrium state of the system is a homogeneous solid. In the first range the solid will have the crystal structure $\alpha$; in the second range the structure is $\beta$.
+
+(c). For $x_{\alpha L}<x<x_{\beta L}$, the equilibrium state is a homogeneous liquid.
+
+(b) and (d). For $x_{\alpha S}<x<x_{\alpha L}$ or $x_{\beta L}<x<x_{\beta S}$, a liquid phase is in equilibrium with a solid phase.
+
+As the temperature is lowered, $f_{\alpha S}$ and $f_{\beta S}$ decrease more rapidly than $f_L$, and the range of the homogeneous liquid becomes narrower. Figure~11.12b shows the corresponding phase diagram, including the two solidus curves.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig11-12}
+  \caption{Free energies (a) and phase diagram (b) in a simple eutectic system.}\label{fig:11.12}
+\end{figure}
+
+% Source PDF 345
+\origpage{327}%
+At the eutectic temperature $\tau_e$ the free energy of the liquid phase is tangential to the common tangent to $f_{\alpha S}$ and $f_{\beta S}$, as in Figure~11.13. The composition at which $f_L$ touches the tangent is the eutectic composition. At $\tau<\tau_e$, the free energy $f_L$ lies above the tangent, although $f_L$ may be below the free energy of a homogeneous solid.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig11-13}
+  \caption{Free energies in a eutectic system at $\tau=\tau_e$ and at $\tau<\tau_e$.}\label{fig:11.13}
+\end{figure}
+
+A mixture of composition equal to the eutectic composition solidifies and melts at a single temperature, just like a pure substance. The solidification of
+% Source PDF 346
+\origpage{328}%
+compositions away from the eutectic composition starts at a higher temperature and ends at the eutectic temperature. Melting starts at the eutectic temperature and ends at a higher temperature.
+
+The minimum property of the melting temperature of eutectics is widely utilized. The Au--Si eutectic plays a large role in semiconductor device technology: the eutectic permits low temperature welding of electrical contact wires made of gold to silicon devices. Lead-tin alloys exhibit a eutectic (Figure~11.14) at $183\degC$ to give solder a melting temperature below that of pure tin, $232\degC$. According to whether a sharp melting temperature or a melting range is desired, either the exact eutectic composition (26 pct lead) or a different composition is employed. Salt sprinkled on ice melts the ice because of the low eutectic temperature $-21.2\degC$ of the $\mathrm{H_2O}$--NaCl eutectic at 8.17 mol pct NaCl.
+
+The solidus curves of eutectic systems vary greatly in character. For the Pb--Sn system (Figure~11.14) the solid phases in equilibrium with the melt contain an appreciable fraction of the minority constituent, and this fraction increases with decreasing temperature. In other systems this fraction may be small or may decrease with decreasing temperature, or both. The Au--Si system is an example: The relative concentration of Au in solid Si in equilibrium with an Au--Si melt reaches a maximum value of only $2\times10^{-6}$ around $1300\degC$, and it drops off rapidly at lower temperature.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig11-14}
+  \caption{(a) Phase diagram of the Pb-Sn system, after Hansen. (b) Microphotograph of the Pb-Sn eutectic, magnified about 800 times. Courtesy of J.~D. Hunt and K.~A. Jackson.}\label{fig:11.14}
+\end{figure}
+
+In our discussion of the free energy curves of Figures~11.12 and~11.13 we assumed that the composition at which the liquid phase free energy touches the
+% Source PDF 347
+\origpage{329}%
+% Source PDF 348
+\origpage{330}%
+tangent to the solid phase curves lies between the compositions $x_{\alpha S}$ and $x_{\beta S}$. In some systems this point lies outside the interval, as if either $f_{\alpha S}$ and $f_L$ or $f_{\beta S}$ and $f_L$ were interchanged in Figure~11.12a. Such systems are called \textbf{peritectic systems}.
+
+\section{Summary}
+
+\begin{summary}
+\item A mixture exhibits a solubility gap when the combined free energy of two separate phases side by side is lower than the free energy of the homogeneous mixture.
+\item The mixing entropy arises when atoms of different species are interchanged in position. For the alloy $\mathrm A_{1-x}\mathrm B_x$, we have
+\[
+\sigma_M=-N[(1-x)\log(1-x)+x\log x].
+\]
+\item The mixing energy for nearest-neighbor interactions is
+\[
+u_M=px(1-x)[u_{\mathrm{AB}}-\half(u_{\mathrm{AA}}+u_{\mathrm{BB}})],
+\]
+for $p$ nearest neighbors.
+\item The liquidus is the composition curve $x_L$ versus $\tau$ for a liquid phase in equilibrium with a solid. The solidus is the composition curve $x_S$ versus $\tau$ for a solid phase in equilibrium with a liquid.
+\item Mixtures with two branches to the liquidus curve are called eutectics. The minimum solidification temperature is called the eutectic temperature.
+\end{summary}
+
+\section{Problems}
+
+\problem[Chemical Potentials in Two-Phase Equilibrium]{Chemical potentials in two-phase equilibrium}
+Show that the chemical potentials $\mu_{\mathrm A}$ and $\mu_{\mathrm B}$ of the two atomic species A and B of an equilibrium two phase mixture are given by the intercepts of the two-point tangent in Figure~11.2 with the vertical edges of the diagram at $x=0$ and $x=1$.
+
+\problem[Mixing Energy in \He3--\He4 and Pb--Sn Mixtures]{Mixing energy in \He3--\He4 and Pb--Sn mixtures}
+The phase diagram of liquid \He3--\He4 mixtures in Figure~11.8 shows that the solubility of \He3 in \He4 remains finite (about 6 pct) as $\tau\to0$. Similarly, the Pb--Sn phase diagram of Figure~11.14 shows a finite residual solubility of Pb in solid Sn with decreasing
+% Source PDF 349
+\origpage{331}%
+$\tau$. What do such finite residual solubilities imply about the form of the function $u(x)$?
+
+\problem[Segregation Coefficient of Impurities]{Segregation coefficient of impurities}
+Let B be an impurity in A, with $x\ll1$. In this limit the non-mixing parts of the free energy can be expressed as linear functions of $x$, as $f_0(x)=f_0(0)+xf_0'(0)$, for both liquid and solid phases. Assume that the liquid mixture is in equilibrium with the solid mixture. Calculate the equilibrium concentration ratio $k=x_S/x_L$, called the \textbf{segregation coefficient}. For many systems $k\ll1$, and then a substance may be purified by melting and partial resolidification, discarding a small fraction of the melt. This principle is widely used in the purification of materials, as in the zone refining of semiconductors. Give a numerical value for $k$ for $f_{0S}'-f_{0L}'=1\unit{eV}$ and $T=1000\unit{K}$.
+
+\problem[Solidification Range of Binary Alloy]{Solidification range of a binary alloy}
+Consider the solidification of a binary alloy with the phase diagram of Figure~11.10. Show that, regardless of the initial composition, the melt will always become fully depleted in component B by the time the last remnant of the melt solidifies. That is, the solidification will not be complete until the temperature has dropped to $T_{\mathrm A}$.
+
+\problem[Alloying of Gold into Silicon]{Alloying of gold into silicon}
+(a) Suppose a $1000\unit{\text{\AA}}$ layer of Au is evaporated onto a Si crystal, and subsequently heated to $400\degC$. From the Au--Si phase diagram, Figure~11.11, estimate how deep the gold will penetrate into the silicon crystal. The densities of Au and Si are 19.3 and $2.33\unit{g\,cm^{-3}}$. (b) Redo the estimate for $800\degC$.

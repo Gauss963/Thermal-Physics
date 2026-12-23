@@ -1,0 +1,5 @@
+\begin{tikzpicture}\begin{axis}[book,width=8cm,height=5.8cm,axis lines=left,xmin=0,xmax=1,ymin=36,ymax=262,xtick={0.3510,0.6825},xticklabels={$x_{iL}$,$x_{iS}$},ytick={49,132},yticklabels={$\tau_{\mathrm A}$,$\tau_i$},xlabel={$x\longrightarrow$},ylabel={$\tau$},ylabel style={rotate=-90,at={(axis cs:-.05,250)}},clip=false]
+\draw (axis cs:1,36)--(axis cs:1,262); \addplot[curve,smooth] coordinates {(0,49)(0.06,71)(0.14,92)(0.24,113)(0.351,132)(0.5,157)(0.65,174)(0.8,187)(1,200)}; \addplot[curve2,smooth] coordinates {(0,49)(0.12,59)(0.25,72)(0.4,88)(0.52,104)(0.6825,132)(0.8,158)(0.9,179)(1,200)}; \draw[construction] (axis cs:0,132)--(axis cs:0.3510,132)--(axis cs:0.3510,36) (axis cs:0.6825,132)--(axis cs:0.6825,36);
+\draw[->,line width=1.3pt] (axis cs:0.3510,175)--(axis cs:0.3510,136); \draw[->,line width=1.3pt,dash pattern=on 9pt off 3pt] (axis cs:0.3510,132)--(axis cs:0.6745,132); \draw[->,line width=1.3pt] (axis cs:0.3510,132)--(axis cs:.27,119);
+\fill (axis cs:0.3510,175) circle (1.7pt) (axis cs:0.3510,132) circle (1.7pt) (axis cs:0.6825,132) circle (1.7pt); \node[right] at (axis cs:1,200) {$\tau_{\mathrm B}$};
+\end{axis}\end{tikzpicture}

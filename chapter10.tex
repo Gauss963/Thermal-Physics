@@ -1,0 +1,724 @@
+% Source PDF 293
+\chapter{Phase Transformations}
+\origpage{275}%
+\chaptertoc
+
+{\small\noindent\emph{Note}: In the first section $s$ denotes $\sigma/N$, the entropy per atom. In the section on ferromagnetism, $\mu$ is the magnetic moment of an atom.\par}
+
+% Source PDF 294
+\section{Vapor Pressure Equation}
+\origpage{276}%
+
+The curve of pressure versus volume for a quantity of matter at constant temperature is determined by the free energy of the substance. The curve is called an \textbf{isotherm}. We consider the isotherms of a real gas in which the atoms or molecules interact with one another and under appropriate conditions can associate together in a liquid or solid phase. A \textbf{phase} is a portion of a system that is uniform in composition.
+
+Two phases may coexist, with a definite boundary between them. An isotherm of a real gas may show a region in the $p$--$V$ plane in which liquid and gas coexist in equilibrium with each other. As in Figure~10.1, part of the volume contains atoms in the gas phase. There are isotherms at low temperatures for which solid and liquid coexist and isotherms for which solid and gas coexist. Everything we say for the liquid-gas equilibrium holds also for the solid-gas equilibrium and the solid-liquid equilibrium.
+
+Liquid and vapor\fn{Vapor is a term used for a gas when the gas is in equilibrium with its liquid or solid form.} may coexist on a section of an isotherm only if the temperature of the isotherm lies below a \textbf{critical temperature} $\tau_c$. Above the critical temperature only a single phase---the fluid phase---exists, no matter how great the pressure. There is no more reason to call this phase a gas than a liquid, so we avoid the issue and call it a fluid. Values of the critical temperature for several gases are given in Table~10.1.
+
+Liquid and gas will never coexist along the entire extent of an isotherm from zero pressure to infinite pressure; they coexist at most only along a section of the isotherm. For a fixed temperature and fixed number of atoms, there will be a volume above which all atoms present are in the gas phase. A small drop of water placed in an evacuated sealed bell jar at room temperature will evaporate entirely, leaving the bell jar filled with $\mathrm{H_2O}$ gas at some pressure. A drop of water exposed to air not already saturated with moisture may evaporate entirely. There is a concentration of water, however, above which the atoms from the vapor will bind themselves into a liquid drop. The volume relations are suggested by Figure~10.1.
+
+The thermodynamic conditions for the coexistence of two phases are the conditions for the equilibrium of two systems that are in thermal, diffusive,
+% Source PDF 295
+\origpage{277}%
+% Source PDF 296
+\origpage{278}%
+and mechanical contact. These conditions are that $\tau_1=\tau_2$; $\mu_1=\mu_2$; $p_1=p_2$ or, for liquid and gas,
+\[
+\tau_l=\tau_g;\qquad\mu_l=\mu_g;\qquad p_l=p_g,
+\tag{1}\]
+where the subscripts $l$ and $g$ denote the liquid and gas phases. Note that the chemical potentials of the same chemical species in the two phases must be equal if the phases coexist. The chemical potentials are evaluated at the common pressure and common temperature of the liquid and gas, so that
+\[
+\boxed{\mu_l(p,\tau)=\mu_g(p,\tau).}
+\tag{2}\]
+At a general point in the $p$--$\tau$ plane the two phases do not coexist: If $\mu_l<\mu_g$ the liquid phase alone is stable, and if $\mu_g<\mu_l$ the gas phase alone is stable. Metastable phases may occur, by supercooling or superheating. A metastable phase may have a transient existence, sometimes brief, sometimes long, at a temperature for which another and more stable phase of the same substance has a lower chemical potential.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-01}
+  \caption{Pressure-volume isotherm of a real gas at a temperature such that liquid and gas phases may coexist, that is, $\tau<\tau_c$. In the two-phase region of liquid $+$ gas the pressure is constant, but the volume may change. At a given temperature there is only a single value of the pressure for which a liquid and its vapor are in equilibrium. If at this pressure we move the piston down, some of the gas is condensed to liquid, but the pressure remains unchanged as long as any gas remains.}\label{fig:10.1}
+\end{figure}
+
+\begin{table}[htbp]
+  \caption{Critical temperatures of gases}\label{tab:10.1}
+  \centering\small
+  \begin{tabular}{l@{\hspace{3em}}l@{\hspace{4em}}l@{\hspace{3em}}l}
+  \toprule
+  & $T_c$, in K & & $T_c$, in K\\
+  \midrule
+  He & \phantom{00}5.2 & $\mathrm{H_2}$ & \phantom{0}33.2\\
+  Ne & \phantom{0}44.4 & $\mathrm{N_2}$ & 126.0\\
+  Ar & 151 & $\mathrm{O_2}$ & 154.3\\
+  Kr & 210 & $\mathrm{H_2O}$ & 647.1\\
+  Xe & 289.7 & $\mathrm{CO_2}$ & 304.2\\
+  \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{Derivation of the Coexistence Curve, \texorpdfstring{$p$ Versus $\tau$}{p Versus tau}}
+
+Let $p_0$ be the pressure for which two phases, liquid and gas, coexist at the temperature $\tau_0$. Suppose that the two phases also coexist at the nearby point $p_0+dp$; $\tau_0+d\tau$. The curve in the $p$, $\tau$ plane along which the two phases coexist divides the $p$, $\tau$ plane into a phase diagram, as given in Figure~10.2 for $\mathrm{H_2O}$. It is a condition of coexistence that
+\[
+\mu_g(p_0,\tau_0)=\mu_l(p_0,\tau_0),
+\tag{3}\]
+and also that
+\[
+\mu_g(p_0+dp,\tau_0+d\tau)=\mu_l(p_0+dp,\tau_0+d\tau).
+\tag{4}\]
+Equations (3) and (4) give a relationship between $dp$ and $d\tau$.
+
+We make a series expansion of each side of (4) to obtain
+\[
+\begin{aligned}
+\mu_g(p_0,\tau_0)&+\pdc{\mu_g}p\tau dp+\pdc{\mu_g}\tau pd\tau+\cdots\\
+&=\mu_l(p_0,\tau_0)+\pdc{\mu_l}p\tau dp+\pdc{\mu_l}\tau pd\tau+\cdots.
+\end{aligned}
+\tag{5}\]
+% Source PDF 297
+\origpage{279}%
+In the limit as $dp$ and $d\tau$ approach zero,
+\[
+\pdc{\mu_g}p\tau dp+\pdc{\mu_g}\tau pd\tau=\pdc{\mu_l}p\tau dp+\pdc{\mu_l}\tau pd\tau,
+\tag{6}\]
+by (3) and (5). This result may be rearranged to give
+\[
+\frac{dp}{d\tau}=\frac{\displaystyle\pdc{\mu_l}\tau p-\pdc{\mu_g}\tau p}{\displaystyle\pdc{\mu_g}p\tau-\pdc{\mu_l}p\tau},
+\tag{7}\]
+which is the differential equation of the coexistence curve or vapor pressure curve.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-02}
+  \caption{Phase diagram of $\mathrm{H_2O}$. The relationships of the chemical potentials $\mu_s$, $\mu_l$, and $\mu_g$ in the solid, liquid, and gas phases are shown. The phase boundary here between ice and water is not exactly vertical; the slope is actually negative, although very large. After \emph{International Critical Tables}, Vol.~3, and P.~W. Bridgman, Proc. Am. Acad. Sci. \textbf{47}, 441 (1912); for the several forms of ice, see Zemansky, p.~375.}\label{fig:10.2}
+\end{figure}
+
+The derivatives of the chemical potential which occur in (7) may be expressed in terms of quantities accessible to measurement. In the treatment of the Gibbs
+% Source PDF 298
+\origpage{280}%
+free energy in Chapter~9 we found the relations
+\[
+G=N\mu(p,\tau);\qquad\pdc Gp{N,\tau}=V;\qquad\pdc G\tau{N,p}=-\sigma.
+\tag{8}\]
+With the definitions
+\[
+v\equiv V/N,\qquad s\equiv\sigma/N
+\tag{9}\]
+for the volume and entropy per molecule in each phase, we have
+\[
+\frac1N\pdc Gp{N,\tau}=\frac VN=v=\pdc\mu p\tau;\qquad\frac1N\pdc G\tau{N,p}=-\frac\sigma N=-s=\pdc\mu\tau p.
+\tag{10}\]
+Then (7) for $dp/d\tau$ becomes
+\[
+\boxed{\frac{dp}{d\tau}=\frac{s_g-s_l}{v_g-v_l}.}
+\tag{11}\]
+Here $s_g-s_l$ is the increase of entropy of the system when we transfer one molecule from the liquid to the gas, and $v_g-v_l$ is the increase of volume of the system when we transfer one molecule from the liquid to the gas.
+
+It is essential to understand that the derivative $dp/d\tau$ in (11) is not simply taken from the equation of state of the gas. The derivative refers to the very special interdependent change of $p$ and $\tau$ in which the gas and liquid continue to coexist. The number of molecules in each phase will vary as the volume is varied, subject only to $N_l+N_g=N$, a constant. Here $N_l$ and $N_g$ are the numbers of molecules in the liquid and gas phases, respectively.
+
+The quantity $s_g-s_l$ is related directly to the quantity of heat that must be added to the system to transfer one molecule reversibly from the liquid to the gas, while keeping the temperature of the system constant. (If heat is not added to the system from outside in the process, the temperature will decrease when the molecule is transferred to the gas.) The quantity of heat added in the transfer is
+\[
+\dbar Q=\tau(s_g-s_l),
+\tag{12}\]
+by virtue of the connection between heat and the change of entropy in a reversible process. The quantity
+\[
+L\equiv\tau(s_g-s_l)
+\tag{13}\]
+% Source PDF 299
+\origpage{281}%
+defines the \textbf{latent heat of vaporization}, and is easily measured by elementary calorimetry.
+
+We let
+\[
+\Delta v=v_g-v_l
+\tag{14}\]
+denote the change of volume when one molecule is transferred from the liquid to the gas. We combine (11), (13), and (14) to obtain
+\[
+\boxed{\frac{dp}{d\tau}=\frac{L}{\tau\Delta v}.}
+\tag{15}\]
+This is known as the \textbf{Clausius-Clapeyron equation} or the \textbf{vapor pressure equation}. The derivation of this equation was a remarkable early accomplishment of thermodynamics. Both sides of (15) are easily determined experimentally, and the equation has been verified to high precision.
+
+We obtain a particularly useful form of (15) if we make two approximations:
+
+(a) We assume that $v_g\gg v_l$: the volume occupied by an atom in the gas phase is very much larger than in the liquid (or solid) phase, so that we may replace $\Delta v$ by $v_g$:
+\[
+\Delta v\cong v_g=V_g/N_g.
+\tag{16}\]
+At atmospheric pressure $v_g/v_l\approx10^3$, and the approximation is very good.
+
+(b) We assume that the ideal gas law $pV_g=N_g\tau$ applies to the gas phase, so that (16) may be written as
+\[
+\Delta v\cong\tau/p.
+\tag{17}\]
+With these approximations the vapor pressure equation becomes
+\[
+\frac{dp}{d\tau}=\frac{L}{\tau^2}p;\qquad\frac{d}{d\tau}\log p=\frac{L}{\tau^2},
+\tag{18}\]
+where $L$ is the latent heat per molecule. Given $L$ as a function of temperature, this equation may be integrated to find the coexistence curve.
+
+If, in addition, the latent heat $L$ is independent of temperature over the temperature range of interest, we may take $L=L_0$ outside the integral. Thus when we integrate (18) we obtain
+\[
+\int\frac{dp}{p}=L_0\int\frac{d\tau}{\tau^2},
+\tag{19}\]
+% Source PDF 300
+\origpage{282}%
+whence
+\[
+\log p=-L_0/\tau+\text{constant};\qquad p(\tau)=p_0\exp(-L_0/\tau),
+\tag{20}\]
+where $p_0$ is a constant. We defined $L_0$ as the latent heat of vaporization of one molecule. If $L_0$ refers instead to one mole, then
+\[
+p(T)=p_0\exp(-L_0/RT),
+\tag{21}\]
+where $R$ is the gas constant, $R\equiv N_0\kB$, where $N_0$ is the \textbf{Avogadro constant}. For water the latent heat at the liquid-gas transition is $2485\unit{J\,g^{-1}}$ at $0\degC$ and $2260\unit{J\,g^{-1}}$ at $100\degC$, a substantial variation with temperature.
+
+The vapor pressure of water and of ice is plotted in Figure~10.3 as $\log p$ versus $1/T$. The curve is linear over substantial regions, consistent with the
+% Source PDF 301
+\origpage{283}%
+approximate result (20). The vapor pressure of \He4, plotted in Figure~10.4, is widely used in the measurement of temperatures between 1 and $5\unit{K}$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-03}
+  \caption{Vapor pressure of water and of ice plotted versus $1/T$. The vertical scale is logarithmic. The dashed line is a straight line.}\label{fig:10.3}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-04}
+  \caption{Vapor pressure versus temperature for \He4. After H. van Dijk et al., Journal of Research of the National Bureau of Standards \textbf{63A}, 12 (1959).}\label{fig:10.4}
+\end{figure}
+
+The phase diagram of \He4 at low temperatures was shown in Figure~7.14. Notice that the liquid-solid coexistence curve is closely horizontal below $1.4\unit{K}$. We infer from this and (11) that the entropy of the liquid is very nearly equal to the entropy of the solid in this region. It is remarkable that the entropies should be so similar, because a normal liquid is much more disordered than a solid, so that the entropy of a normal liquid is considerably higher than that
+% Source PDF 302
+\origpage{284}%
+of a normal solid. But \He4 is a quantum liquid. For another quantum liquid, \He3, the slope of the liquid-solid curve is negative at low temperatures (Figure~7.15), and in this region the entropy of the liquid is less than the entropy of the solid. The solid has more accessible states than the liquid! Liquid \He3 has a relatively low entropy for a liquid because it approximates a Fermi gas, which generally has a low entropy when $\tau\ll\tau_F$ because a large proportion of the atoms have their momenta ordered into the Fermi sphere of Chapter~7.
+
+\runin[Triple Point]{Triple point}
+The triple point $t$ of a substance is that point $p_t$, $\tau_t$ in the $p$--$\tau$ plane at which all three phases, vapor, liquid, and solid, are in equilibrium. Here $\mu_g=\mu_l=\mu_s$. Consider an equilibrium mixture of liquid and solid phases enclosed in a volume somewhat larger than that occupied by the mixture alone. The remaining volume will contain only the vapor, in equilibrium with both condensed phases, and at a pressure equal to the common equilibrium vapor pressure of both phases. This pressure is the triple point pressure.
+
+The triple point temperature is not identical with the melting temperature of the substance at atmospheric pressure. Melting temperatures depend somewhat on pressure; the triple point temperature is the melting temperature under the common equilibrium vapor pressure of the two condensed phases.
+
+For water the triple point temperature is $0.01\unit{K}$ above the atmospheric pressure melting temperature: $T_t=0.01\degC=273.16\unit{K}$. The Kelvin scale is defined such that the triple point of water is exactly $273.16\unit{K}$; see Appendix~B.
+
+\runin[Latent Heat and Enthalpy]{Latent heat and enthalpy}
+The latent heat of a phase transformation, as from the liquid phase to the gas phase, is equal to $\tau$ times the entropy difference of the two phases at constant pressure. The latent heat is also equal to the difference of $H\equiv U+pV$ between the two phases, where $H$ is called the \textbf{enthalpy}. The differential is $dH=dU+pdV+Vdp$. When we cross the coexistence curve, the thermodynamic identity applies:
+\[
+\tau d\sigma=dU+pdV-(\mu_g-\mu_l)dN,
+\tag{22}\]
+On the coexistence curve $\mu_g=\mu_l$. Thus at constant pressure
+\[
+L=\tau\Delta\sigma=\Delta U+p\Delta V=\Delta H=H_g-H_l.
+\tag{23}\]
+Values of $H$ are tabulated; they are found by integration of the heat capacity at constant pressure:
+\[
+C_p=\tau\pdc\sigma\tau p=\pdc U\tau p+p\pdc V\tau p=\pdc H\tau p,
+\tag{24}\]
+% Source PDF 303
+\origpage{285}%
+or
+\[
+H=\int C_pd\tau.
+\tag{25}\]
+
+\begin{example}[Model System for Gas-Solid Equilibrium]{Model system for gas-solid equilibrium}
+We construct a simple model to describe a solid in equilibrium with a gas, as in Figure~10.5. We can easily derive the vapor pressure curve for this model. Roughly the same model would apply to a liquid.
+
+Imagine the solid to consist of $N$ atoms, each bound as a harmonic oscillator of frequency $\omega$ to a fixed center of force. The binding energy of each atom in the ground state is $\eps_0$; that is, the energy of an atom in its ground state is $-\eps_0$ referred to a free atom at rest. The energy states of a single oscillator are $n\hbar\omega-\eps_0$, where $n$ is a positive integer or zero (Figure~10.6). For the sake of simplicity we suppose that each atom can oscillate only in one dimension. The result for oscillators in three dimensions is left as a problem.
+
+The partition function of a single oscillator in the solid is
+\[
+Z_s=\sum_n\exp[-(n\hbar\omega-\eps_0)/\tau]=\exp(\eps_0/\tau)\sum_n\exp(-n\hbar\omega/\tau)=\frac{\exp(\eps_0/\tau)}{1-\exp(-\hbar\omega/\tau)}.
+\tag{26}\]
+The free energy $F_s$ is
+\[
+F_s=U_s-\tau\sigma_s=-\tau\log Z_s.
+\tag{27}\]
+The Gibbs free energy in the solid is, per atom,
+\[
+G_s=U_s-\tau\sigma_s+pv_s=F_s+pv_s=\mu_s.
+\tag{28}\]
+
+% Source PDF 304
+\origpage{286}%
+The pressure in the solid is equal to that of the gas with which it is in contact, but the volume $v_s$ per atom in the solid phase is much smaller than the volume $v_g$ per atom in the gas phase: $v_s\ll v_g$.
+
+If we neglect the term $pv_s$ we have for the chemical potential of the solid $\mu_s\cong F_s$, whence the absolute activity is
+\[
+\begin{aligned}
+\lambda_s&\equiv\exp(\mu_s/\tau)\simeq\exp(F_s/\tau)=\exp(-\log Z_s)\\
+&=\frac{1}{Z_s}=\exp(-\eps_0/\tau)[1-\exp(-\hbar\omega/\tau)].
+\end{aligned}
+\tag{29}\]
+
+We make the ideal gas approximation to describe the gas phase, and we take the spin of the atom to be zero. Then, from Chapter~6,
+\[
+\lambda_g=\frac{n}{\nQ}=\frac{p}{\tau\nQ}=\frac p\tau\left(\frac{2\pi\hbar^2}{M\tau}\right)^{3/2}.
+\tag{30}\]
+The gas is in equilibrium with the solid when $\lambda_g=\lambda_s$, or
+\[
+p=\tau\nQ\exp(-\eps_0/\tau)[1-\exp(-\hbar\omega/\tau)].
+\tag{31}\]
+If we insert $\nQ$ from (3.63):
+\[
+p=\left(\frac{M}{2\pi\hbar^2}\right)^{3/2}\tau^{5/2}\exp(-\eps_0/\tau)[1-\exp(-\hbar\omega/\tau)].
+\tag{32}\]
+\end{example}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-05}
+  \caption{Atoms in a solid in equilibrium with atoms in the gas phase. The equilibrium pressure is a function of temperature. The energy of the atoms in the solid phase is lower than in the gas phase, but the entropy of the atoms tends to be higher in the gas phase. The equilibrium configuration is determined by the counterplay of the two effects. At low temperature most of the atoms are in the solid; at high temperature all or most of the atoms may be in the gas.}\label{fig:10.5}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-06}
+  \caption{States of an atom bound as a harmonic oscillator of frequency $\omega$. The ground state is assumed to be $\eps_0$ below that of a free atom at rest in the gas phase.}\label{fig:10.6}
+\end{figure}
+
+% Source PDF 305
+\section{Van der Waals Equation of State}
+\origpage{287}%
+
+The simplest model of a liquid-gas phase transition is that of van der Waals, who modified the ideal gas equation $pV=N\tau$ to take into account approximately the interactions between atoms or molecules. By the argument that we give below, he was led to a modified equation of state of the form
+\[
+(p+N^2a/V^2)(V-Nb)=N\tau,
+\tag{33}\]
+known as the \textbf{van der Waals equation of state}. This is written for $N$ atoms in volume $V$. The $a$, $b$ are interaction constants to be defined; the constant $a$ is a measure of the long range attractive part of the interaction between two molecules, and the constant $b$ is a measure of their short range repulsion (Figure~10.7). We shall derive (33) with the help of the general relation $p=-(\partial F/\partial V)_{\tau,N}$. We shall then treat the thermodynamic properties of the model in order to exhibit the liquid-gas transition.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-07}
+  \caption{The interaction energy between two molecules consists of a short range repulsion plus a long range attraction. The short range repulsion can be described approximately by saying that each molecule has a hard, impenetrable core.}\label{fig:10.7}
+\end{figure}
+
+For an ideal gas we have, from (6.24),
+\[
+F(\text{ideal gas})=-N\tau[\log(\nQ/n)+1].
+\tag{34}\]
+The hard core repulsion at short distances can be treated approximately as if the gas had available not the volume $V$, but the free volume $V-Nb$, when $b$ is the volume per molecule. We therefore replace the concentration $n=N/V$ in (34) by $N/(V-Nb)$. Thus, instead of (34), we have
+\[
+F=-N\tau\{\log[\nQ(V-Nb)/N]+1\}.
+\tag{35}\]
+To this we now add a correction for the intermolecular attractive forces.
+
+% Source PDF 306
+\subsection{Mean Field Method}
+\origpage{288}%
+
+There exists a simple approximate method, called the mean field method, for taking into account the effect of weak long range interactions among the particles of a system. The most widely known applications of the method are to gases and to ferromagnets. Let $\varphi(r)$ denote the potential energy of interaction of two atoms separated by a distance $r$. When the concentration of atoms in the gas is $n$, the average value of the total interaction of all other atoms on the atom at $r=0$ is
+\[
+\int_b^\infty dV\,\varphi(r)n=n\int_b^\infty dV\,\varphi(r)=-2na,
+\tag{36}\]
+where $-2a$ denotes the value of the integral $\int dV\,\varphi(r)$. The factor of two is a useful convention. We exclude the hard core sphere of volume $b$ from the volume of integration. In writing (36) we assume that the concentration $n$ is constant throughout the volume accessible to the molecules of the gas. That is, we use the mean value of $n$. This assumption is the essence of the mean field approximation. By assuming uniform concentration we ignore the increase of concentration in regions of strong attractive potential energy. In modern language we say that the mean field method neglects correlations between interacting molecules.
+
+From (36) it follows that the interactions change the energy and the free energy of a gas of $N$ molecules in volume $V$ by
+\[
+\Delta F\simeq\Delta U=-\half(2Nna)=-N^2a/V.
+\tag{37}\]
+The factor $\half$ is common to self-energy problems; it arranges that an interaction ``bond'' between two molecules is counted only once in the total energy. The exact number of bonds is $\half N(N-1)$, which we approximate as $\half N^2$.
+
+We add (37) to (35) to obtain the van der Waals approximation for the Helmholtz free energy of a gas:
+\[
+F(\text{vdW})=-N\tau\{\log[\nQ(V-Nb)/N]+1\}-N^2a/V.
+\tag{38}\]
+The pressure is
+\[
+p=-(\partial F/\partial V)_{\tau,N}=\frac{N\tau}{V-Nb}-\frac{N^2a}{V^2}
+\tag{39}\]
+% Source PDF 307
+\origpage{289}%
+or
+\[
+\boxed{(p+N^2a/V^2)(V-Nb)=N\tau,}
+\tag{40}\]
+the \textbf{van der Waals equation of state}. The terms in $a$ and $b$ are interpreted in Figures~10.8 and~10.9.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-08}
+  \caption{Directions of intermolecular forces that act on molecules near the boundary of a volume $V$. The van der Waals argument suggests that these forces contribute an internal pressure $N^2a/V^2$ which is to be added to the external pressure $p$, so that $p+N^2a/V^2$ should be used as the pressure in the gas law.}\label{fig:10.8}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-09}
+  \caption{The container of volume $V$ has $N$ molecules, each of volume $b$. The volume not occupied by molecules is $V-Nb$. Intuition suggests that this free volume should be used in the gas law in place of the container volume $V$.}\label{fig:10.9}
+\end{figure}
+
+\subsection{Critical Points for the van der Waals Gas}
+
+We define the quantities
+\[
+p_c=a/27b^2;\qquad V_c=3Nb;\qquad\tau_c=8a/27b.
+\tag{41}\]
+% Source PDF 308
+\origpage{290}%
+In terms of these quantities the van der Waals equation becomes
+\[
+\left(\frac p{p_c}+\frac{3}{(V/V_c)^2}\right)\left(\frac V{V_c}-\frac13\right)=\frac{8\tau}{3\tau_c}.
+\tag{42}\]
+This equation is plotted in Figure~10.10 for several temperatures near the temperature $\tau_c$. The equation may be written in terms of the dimensionless variables
+\[
+\hat p\equiv p/p_c;\qquad\hat V\equiv V/V_c;\qquad\hat\tau\equiv\tau/\tau_c,
+\tag{43}\]
+as
+\[
+\left(\hat p+\frac{3}{\hat V^2}\right)\left(\hat V-\frac13\right)=\frac83\hat\tau;\qquad\hat p=\frac{\frac83\hat\tau}{\hat V-\frac13}-\frac{3}{\hat V^2}.
+\tag{44}\]
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-10}
+  \caption{The van der Waals equation of state near the critical temperature. Courtesy of R. Cahn.}\label{fig:10.10}
+\end{figure}
+
+This result is known as the \textbf{law of corresponding states}. In terms of $\hat p$, $\hat V$, $\hat\tau$, all gases look alike---if they obey the van der Waals equation. Values of $a$
+% Source PDF 309
+\origpage{291}%
+and $b$ are usually obtained by fitting to the observed $p_c$ and $\tau_c$. States of two substances at the same $\hat p$, $\hat V$, $\hat\tau$ are called corresponding states of the substances. Real gases do not obey the equation to high accuracy.
+
+At one point, the \textbf{critical point}, the curve of $\hat p$ versus $\hat V$ at constant $\hat\tau$ has a horizontal point of inflection. Here the local maximum and minimum of the $p$--$V$ curve coincide, and there is no separation between the vapor and liquid phases. At a horizontal point of inflection
+\[
+\pdc{\hat p}{\hat V}{\hat\tau}=0;\qquad\left(\frac{\partial^2\hat p}{\partial\hat V^2}\right)_{\hat\tau}=0.
+\tag{45}\]
+These conditions are satisfied by (44) if $\hat p=1$; $\hat V=1$; $\hat\tau=1$. We call $p_c$, $V_c$, and $\tau_c$ the critical pressure, critical volume, and critical temperature, respectively. Above $\tau_c$ no phase separation exists.
+
+\subsection{Gibbs Free Energy of the van der Waals Gas}
+
+The Gibbs free energy of the van der Waals gas exhibits the characteristics of the liquid-gas phase transition at constant pressure. With $G=F+pV$, we have from (38) and (39) the result
+\[
+G(\tau,V,N)=\frac{N\tau V}{V-Nb}-\frac{2N^2a}{V}-N\tau\{\log[\nQ(V-Nb)/N]+1\}.
+\tag{46}\]
+This equation gives $G$ as a function of $V$, $\tau$, $N$; the natural variables for $G$ are $p$, $\tau$, $N$. Unfortunately we cannot conveniently put $G$ into an analytic form as a function of pressure instead of volume. We want $G(\tau,p,N)$ because we can then obtain $\mu(\tau,p)$ as $G(\tau,p,N)/N$ by (9.13). It is $\mu$ that determines the phase coexistence relation $\mu_l=\mu_g$. The results of numerical calculations of $G$ versus $p$ are plotted in Figure~10.11 for temperatures below and at the critical temperature. At any temperature the lowest branch represents the stable phase; the other branches represent unstable phases. The pressure at which the branches cross determines the transition between gas and liquid; this pressure is called the \textbf{equilibrium vapor pressure}. Results for $G$ versus $\tau$ are plotted in Figure~10.12.
+
+Figure~10.13 shows, on a $p$--$V$ diagram, the region $V<V_1$ in which only the liquid phase exists and the region $V>V_2$ in which only the gas phase exists. The phases coexist between $V_1$ and $V_2$. The value of $V_1$ or $V_2$ is determined by the condition that $\mu_l(\tau,p)=\mu_g(\tau,p)$ along the horizontal line between $V_1$ and $V_2$. This will occur if the shaded area below the line is equal to the shaded area
+% Source PDF 310
+\origpage{292}%
+above the line. To see this, consider
+\[
+dG=-\sigma d\tau+Vdp+\mu dN.
+\tag{47}\]
+We have $dG=Vdp$ at constant $\tau$ and constant total number of particles. The difference of $G$ between $V_1$ and $V_2$ is
+\[
+G_g-G_l=\int Vdp,
+\tag{48}\]
+% Source PDF 311
+\origpage{293}%
+% Source PDF 312
+\origpage{294}%
+but the integral is just the sum of the shaded areas, one negative and one positive. When the magnitudes of the areas are equal, $G_g(\tau,p)=G_l(\tau,p)$ and $\mu_g(\tau,p)=\mu_l(\tau,p)$ along the horizontal coexistence line drawn in the figure. In equilibrium we require $\mu_g=\mu_l$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-11}
+  \caption{(a) Gibbs free energy versus pressure for van der Waals equation of state: $\tau=0.95\tau_c$. Courtesy of R. Cahn. (b) Gibbs free energy versus pressure for van der Waals equation of state: $\tau=\tau_c$.}\label{fig:10.11}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-12}
+  \caption{(a) Gibbs free energy versus temperature for van der Waals equation of state at $p=0.95\,p_c$. Courtesy of A. Manoliu. (b) Gibbs free energy versus temperature for van der Waals equation of state at the critical pressure $p_c$.}\label{fig:10.12}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-13}
+  \caption{Isotherm of van der Waals gas at a temperature below the critical temperature. For volumes less than $V_1$ only the liquid phase exists; for volumes above $V_2$ only the gas phase exists. Between $V_1$ and $V_2$ the system in stable equilibrium lies along the coexistence line and is an inhomogeneous mixture of two phases. The liquid and gas phases coexist. The proportion of the liquid and gas phases must be such that the sum of their volumes equals the volume $V$ that is available.}\label{fig:10.13}
+\end{figure}
+
+\runin{Nucleation}
+Let $\Delta\mu=\mu_g-\mu_l$ be the chemical potential difference between the vapor surrounding a small liquid droplet and the liquid in bulk (an infinitely large drop). If $\Delta\mu$ is positive, the bulk liquid will have a lower free energy than the gas and thus the liquid will be more stable than the gas. However, the surface free energy of a liquid drop is positive and tends to increase the free energy of the liquid. At small drop radii the surface can be dominant and the drop can be unstable with respect to the gas. We calculate the change in Gibbs free energy when a drop of radius $R$ forms. If $n_l$ is the concentration of molecules in the liquid,
+\[
+\Delta G=G_l-G_g=-(4\pi/3)R^3n_l\,\Delta\mu+4\pi R^2\gamma
+\tag{49}\]
+% Source PDF 313
+\origpage{295}%
+where $\gamma$ is the surface free energy per unit area, or surface tension. The liquid drop will grow when $G_l<G_g$. An unstable maximum of $\Delta G$ is attained when
+\[
+d\,\Delta G/dR=0=-4\pi R^2n_l\,\Delta\mu+8\pi R\gamma,
+\tag{50}\]
+or
+\[
+R_c=2\gamma/n_l\,\Delta\mu.
+\tag{51}\]
+This is the \textbf{critical radius for nucleation} of a drop. At smaller $R$ the drop will tend to evaporate spontaneously because that will lower the free energy. At larger $R$ the drop will tend to grow spontaneously because that, too, will lower the free energy.
+
+The free energy barrier (Figure~10.14) that must be overcome by a thermal fluctuation in order for a nucleus to grow beyond $R_c$ is found by substitution of (51) in (49):
+\[
+(\Delta G)_c=(16\pi/3)[\gamma^3/n_l{}^2(\Delta\mu)^2].
+\tag{52}\]
+
+If we assume that the vapor behaves like an ideal gas, we can use Chapter~5 to express $\Delta\mu$ as
+\[
+\Delta\mu=\tau\log(p/p_{eq}),
+\]
+where $p$ is the vapor pressure in the gas phase and $p_{eq}$ the equilibrium vapor pressure of the bulk liquid ($R\to\infty$). We use $\gamma=72\unit{erg\,cm^{-2}}$ to estimate $R_c$ for water at $300\unit{K}$ and $p=1.1p_{eq}$ to be $1\times10^{-6}\unit{cm}$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-14}
+  \caption{Excess free energy of drop relative to gas, as function of drop radius $R$, both in reduced units. The gas is supersaturated because the liquid has the lower free energy for this curve as drawn, but the surface energy of small drops creates an energy barrier that inhibits the growth of nuclei of the liquid phase. Thermal fluctuations eventually may carry nuclei over the barrier.}\label{fig:10.14}
+\end{figure}
+
+\subsection{Ferromagnetism}
+
+A ferromagnet has a spontaneous magnetic moment, which means a magnetic moment even in zero applied magnetic field. We develop the mean field approximation to the temperature dependence of the magnetization, defined as the magnetic moment per unit volume. The central assumption is that each magnetic atom experiences an effective field $B_E$ proportional to the magnetization:
+\[
+B_E=\lambda M,
+\tag{53}\]
+where $\lambda$ is a constant. We take the external applied field as zero.
+
+% Source PDF 314
+\origpage{296}%
+Consider a system with a concentration $n$ of magnetic atoms, each of spin $\half$ and of magnetic moment $\mu$. In Chapter~3 we found an exact result for the magnetization in a field $B$:
+\[
+M=n\mu\tanh(\mu B/\tau).
+\tag{54}\]
+In the mean field approximation (53) this becomes, for a ferromagnet,
+\[
+M=n\mu\tanh(\mu\lambda M/\tau),
+\tag{55}\]
+% Source PDF 315
+\origpage{297}%
+a transcendental equation for $M$. We shall see that solutions of this equation with nonzero $M$ exist in the temperature range between 0 and $\tau_c$. To solve (55) we write it in terms of the reduced magnetization $m\equiv M/n\mu$ and the reduced temperature $t\equiv\tau/n\mu^2\lambda$, whence
+\[
+m=\tanh(m/t).
+\tag{56}\]
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-15}
+  \caption{Graphical solution of Eq.~(56) for the reduced magnetization $m$ as a function of temperature. The reduced magnetization is defined as $m=M/n\mu$. The left-hand side of Eq.~(56) is plotted as a straight line $m$ with unit slope. The right-hand side is $\tanh(m/t)$ and is plotted versus $m$ for three different values of the reduced temperature $t=\tau/n\mu^2\lambda=\tau/\tau_c$. The three curves correspond to the temperatures $2\tau_c$, $\tau_c$, and $0.5\tau_c$. The curve for $t=2$ intersects the straight line $m$ only at $m=0$, as appropriate for the paramagnetic region (there is no external applied magnetic field). The curve for $t=1$ (or $\tau=\tau_c$) is tangent to the straight line $m$ at the origin; this temperature marks the onset of ferromagnetism. The curve for $t=0.5$ is in the ferromagnetic region and intersects the straight line $m$ at about $m=0.94\,n\mu$. As $t\to0$ the intercept moves up to $m=1$, so that all magnetic moments are lined up at absolute zero.}\label{fig:10.15}
+\end{figure}
+
+We plot the right and left sides of this equation separately as functions of $m$, as in Figure~10.15. The intercept of the two curves gives the value of $m$ at the temperature of interest. The critical temperature is $t=1$, or $\tau_c=n\mu^2\lambda$. The curves of $M$ versus $\tau$ obtained in this way reproduce roughly the features of the
+% Source PDF 316
+\origpage{298}%
+experimental results, as shown in Figure~10.16 for nickel. As $\tau$ increases the magnetization decreases smoothly to zero at $\tau=\tau_c$, called the \textbf{Curie temperature}.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-16}
+  \caption{Saturation magnetization of nickel as a function of temperature, together with the theoretical curve for spin $\half$ on the mean field theory.}\label{fig:10.16}
+\end{figure}
+
+\section{Landau Theory of Phase Transitions}
+
+Landau gave a systematic formulation of the mean field theory of phase transitions applicable to a large variety of systems exhibiting such transitions. We consider systems at constant volume and temperature, so that their Helmholtz free energy $F=U-\tau\sigma$ is a minimum in equilibrium. The big question is, a minimum with respect to what variables? It is not helpful to consider all possible variables. We suppose here that the system can be described by a single \textbf{order parameter} $\xi$, the Greek xi, which might be the magnetization in a ferromagnetic system, the dielectric polarization in a ferroelectric system, the fraction of superconducting electrons in a superconductor, or the fraction of neighbor A--B bonds to total bonds in an alloy AB. In thermal equilibrium the order parameter will have a certain value $\xi=\xi_0(\tau)$. In the Landau theory we imagine that $\xi$ can be independently specified, and we consider the Landau free energy function
+\[
+F_L(\xi,\tau)\equiv U(\xi,\tau)-\tau\sigma(\xi,\tau),
+\tag{57}\]
+where the energy and entropy are taken when the order parameter has the specified value $\xi$, not necessarily $\xi_0$. The equilibrium value $\xi_0(\tau)$ is the value of
+% Source PDF 317
+\origpage{299}%
+$\xi$ that makes $F_L$ a minimum, at a given $\tau$, and the actual Helmholtz free energy $F(\tau)$ of the system at $\tau$ is equal to that minimum:
+\[
+F(\tau)=F_L(\xi_0,\tau)\le F_L(\xi,\tau)\qquad\text{if}\qquad\xi\ne\xi_0.
+\tag{58}\]
+Plotted as a function of $\xi$ for constant $\tau$, the Landau free energy may have more than one minimum. The lowest of these determines the equilibrium state. In a first order phase transition another minimum becomes the lowest minimum as $\tau$ is increased.
+
+We restrict ourselves to systems for which the Landau function is an even function of $\xi$ in the absence of applied fields. Most ferromagnetic and ferroelectric systems are examples of this. We also assume that $F_L(\xi,\tau)$ is a sufficiently well-behaved function of $\xi$ that it can be expanded in a power series in $\xi$---something that should not be taken for granted. For an even function of $\xi$, as assumed,
+\[
+F_L(\xi,\tau)=g_0(\tau)+\half g_2(\tau)\xi^2+\tfrac14g_4(\tau)\xi^4+\tfrac16g_6(\tau)\xi^6+\cdots.
+\tag{59}\]
+The entire temperature dependence of $F_L(\xi,\tau)$ is contained in the expansion coefficients $g_0$, $g_2$, $g_4$, $g_6$. These coefficients are matters for experiment or theory.
+
+The simplest example of a phase transition occurs when $g_2(\tau)$ changes sign at a temperature $\tau_0$, with $g_4$ positive and the higher terms negligible. For simplicity we take $g_2(\tau)$ linear in $\tau$:
+\[
+g_2(\tau)=(\tau-\tau_0)\alpha,
+\tag{60}\]
+over the temperature range of interest, and we take $g_4$ as constant in that range. With these idealizations,
+\[
+F_L(\xi,\tau)=g_0(\tau)+\half\alpha(\tau-\tau_0)\xi^2+\tfrac14g_4\xi^4.
+\tag{61}\]
+The form (60) cannot be accurate over a very wide temperature range, and it certainly fails at low temperatures because such a linear dependence on temperature is not consistent with the third law.
+
+The equilibrium value of $\xi$ is found at the minimum of $F_L(\xi;\tau)$ with respect to $\xi$:
+\[
+(\partial F_L/\partial\xi)_\tau=(\tau-\tau_0)\alpha\xi+g_4\xi^3=0,
+\tag{62}\]
+which has the roots
+\[
+\xi=0\qquad\text{and}\qquad\xi^2=(\tau_0-\tau)(\alpha/g_4).
+\tag{63}\]
+% Source PDF 318
+\origpage{300}%
+With $\alpha$ and $g_4$ positive, the root $\xi=0$ corresponds to the minimum of the free energy function (61) at temperatures above $\tau_0$; here the Helmholtz free energy is
+\[
+F(\tau)=g_0(\tau).
+\tag{64}\]
+The other root, $\xi^2=(\alpha/g_4)(\tau_0-\tau)$ corresponds to the minimum of the free energy function at temperatures below $\tau_0$; here the Helmholtz free energy is
+\[
+F(\tau)=g_0(\tau)-(\alpha^2/4g_4)(\tau-\tau_0)^2.
+\tag{65}\]
+The variation of $F(\tau)$ with temperature is shown in Figure~10.17. The variation of $F_L(\xi;\tau)$ as a function of $\xi^2$ for three representative temperatures is shown in Figure~10.18, and the temperature dependence of the equilibrium value of $\xi$ is shown in Figure~10.19.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-17}
+  \caption{Temperature dependence of the free energy for an idealized phase transition of the second order.}\label{fig:10.17}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-18}
+  \caption{Landau free energy function versus $\xi^2$ at representative temperatures. As the temperature drops below $\tau_0$ the equilibrium value of $\xi$ gradually increases, as defined by the position of the minimum of the free energy.}\label{fig:10.18}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-19}
+  \caption{Spontaneous polarization versus temperature, for a second-order phase transition. The curve is not realistic at low temperatures because of the use of Eq.~(60): the third law of thermodynamics requires that $d\xi/d\tau\to0$ as $\tau\to0$.}\label{fig:10.19}
+\end{figure}
+
+Our model describes a phase transition in which the value of the order parameter goes continuously to zero as the temperature is increased to $\tau_0$. The entropy
+% Source PDF 319
+\origpage{301}%
+% Source PDF 320
+\origpage{302}%
+$-\partial F/\partial\tau$ is continuous at $\tau=\tau_0$, so that there is no latent heat at the transition temperature $\tau_0$. Such a transition is by definition a second order transition. Transitions with a nonzero latent heat are called first order transitions; we discuss them presently. The real world contains a remarkable diversity of second order transitions; the best examples are ferromagnets and superconductors.
+
+\begin{example}{Ferromagnets}
+In the mean field approximation, ferromagnets satisfy the Landau theory. To show this, consider an atom of magnetic moment $\mu$ in a magnetic field $B$, which we shall set equal to the mean field $\lambda M$ as in (53). The interaction energy density is
+\[
+U(M)=-\half M\cdot B=-\half\lambda M^2,
+\tag{66}\]
+where the factor $\half$ is common to self-energy problems. The entropy density is given approximately by Problem~2.2 as
+\[
+\sigma(M)=\text{constant}-M^2/2n\mu^2,
+\tag{67}\]
+in the regime in which $M\ll n\mu$. Thus the free energy function per unit volume is
+\[
+F_L(M)=\text{constant}-\half M^2\left(\lambda-\frac{\tau}{n\mu^2}\right)+\text{terms of higher order}.
+\tag{68}\]
+At the transition temperature the coefficient of $M^2$ vanishes, so that
+\[
+\tau_0=n\mu^2\lambda,
+\tag{69}\]
+in agreement with the discussion following (56).
+\end{example}
+
+\subsection{First Order Transitions}
+
+A latent heat characterizes a first order phase transition. The liquid-gas transition at constant pressure is a first order transition. In the physics of solids first order transitions are common in ferroelectric crystals and in phase transformations in metals and alloys. The Landau function describes a first order transition when the expansion coefficient $g_4$ is negative and $g_6$ is positive. We consider
+\[
+F_L(\xi;\tau)=g_0(\tau)+\half\alpha(\tau-\tau_0)\xi^2-\tfrac14|g_4(\tau)|\xi^4+\tfrac16g_6\xi^6+\cdots.
+\tag{70}\]
+% Source PDF 321
+\origpage{303}%
+The extrema of this function are given by the roots of $\partial F_L/\partial\xi=0$ as in Figure~10.20:
+\[
+\alpha(\tau-\tau_0)\xi-|g_4(\tau)|\xi^3+g_6\xi^5=0.
+\tag{71}\]
+Either $\xi=0$ or
+\[
+\alpha(\tau-\tau_0)-|g_4(\tau)|\xi^2+g_6\xi^4=0.
+\tag{72}\]
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-20}
+  \caption{Landau free energy function versus $\xi^2$ in a first order transition, at representative temperatures. At $\tau_c$ the Landau function has equal minima at $\xi=0$ and at a finite $\xi$ as shown. For $\tau$ below $\tau_c$ the absolute minimum is at larger values of $\xi$; as $\tau$ passes through $\tau_c$ there is a discontinuous change in the position of the absolute minimum. The arrows mark the minima.}\label{fig:10.20}
+\end{figure}
+
+At the transition temperature $\tau_c$ the free energies will be equal for the phases with $\xi=0$ and with the root $\xi\ne0$. The value of $\tau_c$ will not be equal to $\tau_0$,
+% Source PDF 322
+\origpage{304}%
+and the order parameter $\xi$ (Figure~10.21) does not go continuously to zero at $\tau_c$. These results differ from those in the second order phase transition treated earlier, where $\xi$ went to zero continuously at $\tau_0=\tau_c$. A first order transformation may show hysteresis, as in supercooling or supersaturation, but no hysteresis exists in a second order transition.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-21}
+  \caption{Dependence of $\xi$ on $\tau-\tau_c$ for a typical first order phase transition.}\label{fig:10.21}
+\end{figure}
+
+\section{Summary}
+
+\begin{summary}
+\item The coexistence curve in the $p$--$\tau$ plane between two phases must satisfy the Clausius-Clapeyron equation:
+\[
+\frac{dp}{d\tau}=\frac{L}{\tau\Delta v},
+\]
+where $L$ is the latent heat and $\Delta v$ is the volume difference per atom between the two phases.
+\item The latent heat $L=H_1-H_2$, where $H\equiv U+pV$ is the enthalpy.
+\item The van der Waals equation of state is
+\[
+(p+N^2a/V^2)(V-Nb)=N\tau.
+\]
+\item In the Landau free energy function
+\[
+F_L(\xi,\tau)\equiv U(\xi,\tau)-\tau\sigma(\xi,\tau),
+\]
+the energy and entropy are taken when the order parameter has the specified value $\xi$, not necessarily the thermal equilibrium value $\xi_0$. The function $F_L$ is a minimum with respect to $\xi$ when the system is in thermal equilibrium.
+% Source PDF 323
+\origpage{305}%
+\item A first order phase transition is characterized by a latent heat and by hysteresis.
+\end{summary}
+
+\section{Problems}
+
+\problem[Entropy, Energy, and Enthalpy of van der Waals Gas]{Entropy, energy, and enthalpy of van der Waals gas}
+(a) Show that the entropy of the van der Waals gas is
+\[
+\sigma=N\{\log[\nQ(V-Nb)/N]+\tfrac52\}.
+\tag{73}\]
+(b) Show that the energy is
+\[
+U=\tfrac32N\tau-N^2a/V.
+\tag{74}\]
+(c) Show that the enthalpy $H\equiv U+pV$ is
+\[
+H(\tau,V)=\tfrac52N\tau+N^2b\tau/V-2N^2a/V;
+\tag{75}\]
+\[
+H(\tau,p)=\tfrac52N\tau+Nbp-2Nap/\tau.
+\tag{76}\]
+All results are given to first order in the van der Waals correction terms $a$, $b$.
+
+\problem[Calculation of \texorpdfstring{$dT/dp$}{dT/dp} for Water]{Calculation of $dT/dp$ for water}
+Calculate from the vapor pressure equation the value of $dT/dp$ near $p=1\unit{atm}$ for the liquid-vapor equilibrium of water. The heat of vaporization at $100\degC$ is $2260\unit{J\,g^{-1}}$. Express the result in kelvin/atm.
+
+\problem[Heat of Vaporization of Ice]{Heat of vaporization of ice}
+The pressure of water vapor over ice is $3.88\unit{mm}$ Hg at $-2\degC$ and $4.58\unit{mm}$ Hg at $0\degC$. Estimate in $\mathrm{J\,mol^{-1}}$ the heat of vaporization of ice at $-1\degC$.
+
+\problem[Gas-Solid Equilibrium]{Gas-solid equilibrium}
+Consider a version of the example (26)--(32) in which we let the oscillators in the solid move in three dimensions. (a) Show that in the high temperature regime ($\tau\gg\hbar\omega$) the vapor pressure is
+\[
+p\cong\left(\frac{M}{2\pi}\right)^{3/2}\frac{\omega^3}{\tau^{1/2}}\exp(-\eps_0/\tau).
+\tag{77}\]
+(b) Explain why the latent heat per atom is $\eps_0-\half\tau$.
+
+\problem[Gas-Solid Equilibrium]{Gas-solid equilibrium}
+Consider the gas-solid equilibrium under the extreme assumption that the entropy of the solid may be neglected over the temperature range of interest. Let $-\eps_0$ be the cohesive energy of the solid, per atom.
+% Source PDF 324
+\origpage{306}%
+Treat the gas as ideal and monatomic. Make the approximation that the volume accessible to the gas is the volume $V$ of the container, independent of the much smaller volume occupied by the solid. (a) Show that the total Helmholtz free energy of the system is
+\[
+F=F_s+F_g=-N_s\eps_0+N_g\tau[\log(N_g/V\nQ)-1],
+\tag{78}\]
+where the total number of atoms, $N=N_s+N_g$ is constant. (b) Find the minimum of the free energy with respect to $N_g$; show that in the equilibrium condition
+\[
+N_g=\nQ V\exp(-\eps_0/\tau).
+\tag{79}\]
+(c) Find the equilibrium vapor pressure.
+
+\problem[Thermodynamics of the Superconducting Transition]{Thermodynamics of the superconducting transition}
+(a) Show that
+\[
+(\sigma_S-\sigma_N)/V=\frac{1}{2\mu_0}\frac{d(B_c{}^2)}{d\tau}=\frac{B_c}{\mu_0}\frac{dB_c}{d\tau},
+\tag{80}\]
+in SI units for $B_c$. Because $B_c$ decreases with increasing temperature, the right side is negative. The superconducting phase has the lower entropy: it is the more ordered phase. As $\tau\to0$, the entropy in both phases will go to zero, consistent with the third law. What does this imply for the shape of the curve of $B_c$ versus $\tau$? (b) At $\tau=\tau_c$, we have $B_c=0$ and hence $\sigma_S=\sigma_N$. Show that this result has the following consequences: (1) The two free energy curves do not cross at $\tau_c$ but merge, as shown in Figure~10.22. (2) The two energies are the same: $U_S(\tau_c)=U_N(\tau_c)$. (3) There is no latent heat associated with the transition at $\tau=\tau_c$. What is the latent heat of the transition when carried out in a magnetic field, at $\tau<\tau_c$? (c) Show that $C_S$ and $C_N$, the heat capacities per unit volume, are related by
+\[
+\Delta C=C_S-C_N=\frac{\tau}{2\mu_0}\frac{d^2(B_c{}^2)}{d\tau^2}.
+\tag{81}\]
+Figure~8.18 is a plot of $C/T$ vs $T^2$ and shows that $C_S$ decreases much faster than linearly with decreasing $\tau$, while $C_N$ decreases as $\gamma\tau$. For $\tau\ll\tau_c$, $\Delta C$ is dominated by $C_N$. Show that this implies
+\[
+\gamma=-\frac{1}{\mu_0}\left.B_c\frac{d^2B_c}{d\tau^2}\right|_{\tau=0}.
+\tag{82}\]
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig10-22}
+  \caption{Experimental values of the free energy as a function of temperature for aluminum in the superconducting state and in the normal state. Below the transition temperature $T_c=1.180\unit{K}$ the free energy is lower in the superconducting state. The two curves merge at the transition temperature, so that the phase transition is second order (there is no latent heat of transition at $T_c$). The curve $F_S$ is measured in zero magnetic field, and $F_N$ is measured in a magnetic field sufficient to put the specimen in the normal state. Courtesy of N.~E. Phillips.}\label{fig:10.22}
+\end{figure}
+
+% Source PDF 325
+\origpage{307}%
+\problem[Simplified Model of the Superconducting Transition]{Simplified model of the superconducting transition}
+The $B_c(\tau)$ curves of most superconductors have shapes close to simple parabolas. Suppose that
+\[
+B_c(\tau)=B_{c0}[1-(\tau/\tau_c)^2].
+\tag{83}\]
+Assume that $C_S$ vanishes faster than linearly as $\tau\to0$. Assume also that $C_N$ is linear in $\tau$, as for a Fermi gas (Chapter~7). Draw on the results of Problem~6 to calculate and plot the $\tau$ dependences of the two entropies, the two heat capacities, and the latent heat of the transition. Show that $C_S(\tau_c)/C_N(\tau_c)=3$.
+
+\problem[First Order Crystal Transformation]{First order crystal transformation}
+Consider a crystal that can exist in either of two structures, denoted by $\alpha$ and $\beta$. We suppose that the $\alpha$ structure is the stable low temperature form and the $\beta$ structure is the stable high temperature form of the substance. If the zero of the energy scale is taken as the state of separated atoms at infinity, then the energy density $U(0)$ at $\tau=0$ will be
+% Source PDF 326
+\origpage{308}%
+negative. The phase stable at $\tau=0$ will have the lower value of $U(0)$; thus $U_\alpha(0)<U_\beta(0)$. If the velocity of sound $v_\beta$ in the $\beta$ phase is lower than $v_\alpha$ in the $\alpha$ phase, corresponding to lower values of the elastic moduli for $\beta$, then the thermal excitations in the $\beta$ phase will have larger amplitudes than in the $\alpha$ phase. The larger the thermal excitation, the larger the entropy and the lower the free energy. Soft systems tend to be stable at high temperatures, hard systems at low. (a) Show from Chapter~4 that the free energy density contributed by the phonons in a solid at a temperature much less than the Debye temperature is given by $-\pi^2\tau^4/30v^3\hbar^3$, in the Debye approximation with $v$ taken as the velocity of all phonons. (b) Show that at the transformation temperature
+\[
+\tau_c{}^4=(30\hbar^3/\pi^2)[U_\beta(0)-U_\alpha(0)]/(v_\beta{}^{-3}-v_\alpha{}^{-3}).
+\tag{84}\]
+There will be a finite real solution if $v_\beta<v_\alpha$. This example is a simplified model of a class of actual phase transformations in solids. (c) The latent heat of transformation is defined as the thermal energy that must be supplied to carry the system through the transformation. Show that the latent heat for this model is
+\[
+L=4[U_\beta(0)-U_\alpha(0)].
+\tag{85}\]
+In (84) and (85), $U$ refers to unit volume.
