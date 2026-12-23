@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=0.022cm,y=-0.022cm,font=\small]
+\fill[BodyBlue!22] (1002,226)--(1002,160.0)--(1013,160.8)--(1024,158.7)--(1036,161.5)--(1047,158.8)--(1058,160.6)--(1070,160.2)--(1081,159.1)--(1092,161.4)--(1103,158.5)--(1114,161.1)--(1126,159.5)--(1137,159.7)--(1137,226)--cycle; \fill[BodyBlue!22] (1002,295)--(1002,358.0)--(1013,358.8)--(1024,356.7)--(1036,359.5)--(1047,356.8)--(1058,358.6)--(1070,358.2)--(1081,357.1)--(1092,359.4)--(1103,356.5)--(1114,359.1)--(1126,357.5)--(1137,357.7)--(1137,295)--cycle;
+\draw[->] (969,422)--(969,86) node[right,yshift=-3pt] {Energy, $\eps$};
+\draw[profile,line width=1.2pt] (1002,226)--(1137,226) (1002,295)--(1137,295); \draw[dashed] (969,226)--(1002,226) (969,295)--(1002,295); \node[left] at (969,226) {$\eps_c$}; \node[left] at (969,295) {$\eps_v$};
+\draw[<->] (1036,228)--(1036,293) node[midway,fill=white,inner sep=1pt] {$\eps_g$}; \draw[->] (1069,165)--(1069,138); \draw[->] (1069,356)--(1069,383);
+\draw[decoration={brace,amplitude=4pt},decorate] (945,226)--(945,160); \draw[decoration={brace,amplitude=4pt},decorate] (945,362)--(945,295); \draw[dashed,->] (945,160)--(945,124); \draw[dashed,->] (945,362)--(945,404);
+\draw[decoration={brace,amplitude=4pt,mirror},decorate] (1165,226)--(1165,160); \draw[decoration={brace,amplitude=4pt,mirror},decorate] (1165,362)--(1165,295); \draw[dashed,->] (1165,160)--(1165,124); \draw[dashed,->] (1165,362)--(1165,404);
+\node[left] at (934,193) {Conduction band}; \node[left] at (934,261) {Energy gap}; \node[left] at (934,330) {Valence band}; \node[right,align=left] at (1177,193) {Empty\\ at $\tau=0$}; \node[right,align=left] at (1177,329) {Filled\\ at $\tau=0$};
+\end{tikzpicture}

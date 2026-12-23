@@ -1,0 +1,838 @@
+% Source PDF 371
+\chapter{Semiconductor Statistics}
+\origpage{353}%
+\chaptertoc
+
+% Source PDF 372
+\origpage{354}%
+{\small\noindent\emph{Note}: This chapter is written for students with a professional interest in semiconductors. We assume familiarity with conduction and valence bands; electrons and holes; donors and acceptors. The notation is that:
+\begin{itemize}[label={},leftmargin=0pt,itemsep=0pt]
+\item $n_e$ = concentration of conduction electrons;
+\item $n_h$ = concentration of holes;
+\item $n_i$ = value of $n_e$ or $n_h$ for an intrinsic semiconductor;
+\item $n_c$ = effective quantum concentration for conduction electrons;
+\item $n_v$ = effective quantum concentration for holes.
+\end{itemize}
+\noindent In the semiconductor literature $n_c$ and $n_v$ are called the effective densities of states for the conduction and valence bands. Notice that we use $\mu$ for the chemical potential or Fermi level, and we use $\tilde\mu$ for carrier mobilities.\par}
+
+% Source PDF 373
+\section{Energy Bands; Fermi Level; Electrons and Holes}
+\origpage{355}%
+
+The application of the Fermi-Dirac distribution to electrons in semiconductors is central to the design and operation of all semiconductor devices, and thus to much of modern electronics. We treat below those aspects of the physics of semiconductors and semiconductor devices that are parts of thermal physics. We assume that the reader is familiar with the basic ideas of the physics of electrons in crystalline solids, as treated in the texts on solid state physics and on semiconductor devices cited in the general references. We assume the concept of energy bands and of conduction by electrons and holes. Our principal aim is to understand the dependence of the all-important concentrations of conduction electrons and of holes upon the impurity concentration and the temperature.
+
+A semiconductor is a system with electron orbitals grouped into two energy bands separated by an energy gap (Figure~13.1). The lower band is the \textbf{valence band} and the upper band is the \textbf{conduction band}.\fn{We treat both bands as single bands; for our purposes it does not matter that both may be groups of bands with additional gaps within each group.} In a pure semiconductor at $\tau=0$ all valence band orbitals are occupied and all conduction band orbitals are empty. A full band cannot carry any current, so that a pure semiconductor at $\tau=0$ is an insulator. Finite conductivity in a semiconductor follows either from the presence of electrons, called \textbf{conduction electrons}, in the conduction band or from unoccupied orbitals in the valence band, called \textbf{holes}.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig13-01}
+  \caption{Energy band structure of a pure semiconductor or insulator. The electron orbitals occur in bands which extend through the crystal. At $\tau=0$ all orbitals up to the top of the valence band are filled, and the conduction band is empty. The energy interval between the bands is called the energy gap.}\label{fig:13.1}
+\end{figure}
+
+Two different mechanisms give rise to conduction electrons and holes: Thermal excitation of electrons from the valence band to the conduction band, or the presence of impurities that change the balance between the number of orbitals in the valence band and the number of electrons available to fill them.
+
+We denote the energy of the top of the valence band by $\eps_v$, and the energy of the bottom of the conduction band by $\eps_c$. The difference
+\[
+\eps_g=\eps_c-\eps_v,
+\tag{1}\]
+is the \textbf{energy gap} of the semiconductor. For typical semiconductors $\eps_g$ is between 0.1 and 2.5 electron volts. In silicon, $\eps_g\simeq1.1\unit{eV}$. Because $\tau\simeq1/40\unit{eV}$ at room
+% Source PDF 374
+\origpage{356}%
+temperature, we usually have $\eps_g\gg\tau$. Substances with a gap of more than about $2.5\unit{eV}$ are usually insulators. Table~13.1 gives the energy gaps for selected semiconductors, together with other properties needed later.
+
+Let $n_e$ denote the concentration of conduction electrons and $n_h$ the concentration of holes. In a pure semiconductor the two will be equal:
+\[
+n_e=n_h,
+\tag{2}\]
+if the crystal is electrically neutral.
+
+Most semiconductors as used in devices have been intentionally doped with impurities that may become thermally ionized in the semiconductor at room temperature. Impurities that give an electron to the crystal (and become positively charged in the process) are called \textbf{donors}. Impurities that accept
+% Source PDF 375
+\origpage{357}%
+an electron from the valence band (and become negatively charged in the process) are called \textbf{acceptors}.
+
+\begin{table}[htbp]
+  \caption{Band structure data of some important semiconductors}\label{tab:13.1}
+  \centering\small
+  \begin{tabular}{lcccccc}
+  \toprule
+  & Energy & \multicolumn{2}{c}{Quantum concentrations} & \multicolumn{2}{c}{Density-of-states} & Dielectric\\
+  & gaps at & \multicolumn{2}{c}{of electrons and holes} & \multicolumn{2}{c}{effective masses,} & constants,\\
+  & $300\unit{K}$ & \multicolumn{2}{c}{at $300\unit{K}$} & \multicolumn{2}{c}{in units of the} & relative to\\
+  & & & & \multicolumn{2}{c}{free electron mass} & vacuum\\
+  & $\eps_g$, & $n_c$, & $n_v$, & $m_e{}^*/m$ & $m_h{}^*/m$ & $\epsilon/\epsilon_0$\\
+  & eV & $\mathrm{cm^{-3}}$ & $\mathrm{cm^{-3}}$ & & &\\
+  \midrule
+  Si & 1.14 & $2.7\times10^{19}$ & $1.1\times10^{19}$ & 1.06\phantom{0} & 0.58 & 11.7\phantom{0}\\
+  Ge & 0.67 & $1.0\times10^{19}$ & $5.2\times10^{18}$ & 0.56\phantom{0} & 0.35 & 15.8\phantom{0}\\
+  GaAs & 1.43 & $4.6\times10^{17}$ & $1.5\times10^{19}$ & 0.07\phantom{0} & 0.71 & 13.13\\
+  InP & 1.35 & $4.9\times10^{17}$ & $6.9\times10^{18}$ & 0.073 & 0.42 & 12.37\\
+  InSb & 0.18 & $4.6\times10^{16}$ & $6.2\times10^{18}$ & 0.015 & 0.39 & 17.88\\
+  \bottomrule
+  \end{tabular}
+\end{table}
+
+Let $n_d{}^+$ be the concentration of positively charged donors and $n_a{}^-$ the concentration of negatively charged acceptors. The difference
+\[
+\Delta n\equiv n_d{}^+-n_a{}^-
+\tag{3}\]
+is called the net ionized donor concentration. The electrical neutrality condition becomes
+\[
+n_e-n_h=\Delta n=n_d{}^+-n_a{}^-,
+\tag{4}\]
+which specifies the difference between electron and hole concentrations.
+
+The electron concentration may be calculated from the Fermi-Dirac distribution function of Chapter~6:
+\[
+f_e(\eps)=\frac{1}{\exp[(\eps-\mu)/\tau]+1},
+\tag{5}\]
+where $\mu$ is the chemical potential of the electrons. The subscript $e$ refers to electrons. In semiconductor theory the electron chemical potential is always called the \textbf{Fermi level}. Further, in semiconductor theory the character $\mu$ is almost always reserved for the electron and hole mobilities, and the Fermi level is designated by $\eps_F$ or by $\zeta$. To avoid confusion with the Fermi energy of a metal which we designated as $\eps_F$ and which stands for the Fermi level in the limit $\tau\to0$, we shall maintain our previous usage of the letter $\mu$ for the chemical potential at any temperature.
+
+% Source PDF 376
+\origpage{358}%
+Given $\mu$ and $\tau$, the number of conduction electrons is obtained by summing the distribution function $f_e(\eps)$ over all conduction band orbitals:
+\[
+N_e=\sum_{\mathrm{CB}}f_e(\eps).
+\tag{6}\]
+The number of holes is
+\[
+N_h=\sum_{\mathrm{VB}}[1-f_e(\eps)]=\sum_{\mathrm{VB}}f_h(\eps),
+\tag{7}\]
+where the summation is over all valence band orbitals. Here we have introduced the quantity
+\[
+f_h(\eps)\equiv1-f_e(\eps)=\frac{1}{\exp[(\mu-\eps)/\tau]+1},
+\tag{8}\]
+which is the probability that an orbital at energy $\eps$ is unoccupied. We say that the unoccupied orbital is ``occupied by a hole''; then $f_h(\eps)$ is the distribution function for holes just as $f_e(\eps)$ is the distribution function for electrons. Comparison of (8) with (5) shows that the hole occupation probability involves $\mu-\eps$ where the electron occupation probability involves $\eps-\mu$.
+
+The concentrations $n_e=N_e/V$ and $n_h=N_h/V$ depend on the Fermi level. But what is the value of the Fermi level? It is determined by the electrical neutrality requirement (4), now written as $n_e(\mu)-n_h(\mu)=\Delta n$. This is an implicit equation for $\mu$; to solve the equation we must determine the functional dependences $n_e(\mu)$ and $n_h(\mu)$.
+
+\subsection{Classical Regime}
+
+We assume that both electron and hole concentrations are in the classical regime defined by the requirements that $f_e\ll1$ and $f_h\ll1$, as in Chapter~6. This will be true if, as in Figure~13.2, the Fermi level lies inside the energy gap and is separated from both band edges by energies large enough that
+\[
+\exp[-(\eps_c-\mu)/\tau]\ll1;\qquad\exp[-(\mu-\eps_v)/\tau]\ll1.
+\tag{9}\]
+To satisfy (9) both $(\eps_c-\mu)$ and $(\mu-\eps_v)$ have to be positive and at least a few times larger than $\tau$. Such a semiconductor is called \textbf{nondegenerate}. The inequalities (9) place upper limits on the electron and hole concentrations and are satisfied in many applications. With (9) the two occupation probabilities $f_e(\eps)$ and $f_h(\eps)$ reduce to classical distributions:
+% Source PDF 377
+\origpage{359}%
+\[
+f_e(\eps)\simeq\exp[-(\eps-\mu)/\tau];\qquad f_h(\eps)\simeq\exp[-(\mu-\eps)/\tau].
+\tag{10}\]
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig13-02}
+  \caption{Occupancy of orbitals at a finite temperature, according to the Fermi-Dirac distribution function. The conduction and valence bands may be represented in terms of temperature-dependent effective numbers $N_c$, $N_v$ of degenerate orbitals located at the two band edges $\eps_c$, $\eps_v$. The $n_c$, $n_v$ are the corresponding quantum concentrations.}\label{fig:13.2}
+\end{figure}
+
+We use (6) and (10) to write the total number of conduction electrons in the form
+\[
+N_e=\sum_{\mathrm{CB}}\exp[-(\eps-\mu)/\tau]=\exp[-(\eps_c-\mu)/\tau]\left\{\sum_{\mathrm{CB}}\exp[-(\eps-\eps_c)/\tau]\right\},
+\]
+or
+\[
+N_e=N_c\exp[-(\eps_c-\mu)/\tau],
+\tag{11}\]
+% Source PDF 378
+\origpage{360}%
+where we define
+\[
+N_c\equiv\sum_{\mathrm{CB}}\exp[-(\eps-\eps_c)/\tau].
+\tag{12}\]
+Here $\eps-\eps_c$ is the energy of a conduction electron referred to the conduction band edge $\eps_c$ as origin.
+
+The expression for $N_c$ has the mathematical form of a partition function for one electron in the conduction band. In Chapter~3 we evaluated a similar sum denoted there by $Z_1$, and we can adapt that result to the present problem with an approximate modification for band structure effects. Because of the rapid decrease of $\exp[-(\eps-\eps_c)/\tau]$ as $\eps$ increases above its minimum value at $\eps_c$, only the distribution of orbitals within a range of a few $\tau$ above $\eps_c$ really matters in the evaluation of the sum in (12). The orbitals high in the band make a negligible contribution. The important point is that near the band edge the electrons behave very much like free particles. Not only are the electrons mobile, which causes the conductivity of the semiconductor, but the energy distribution of the orbitals near the band edge usually differs from that of free particles only by a proportionality factor in the energy and eventually in the sum for $Z_1$.
+
+We can arrange for a suitable proportionality factor by use of a device called the \textbf{density-of-states effective mass}. For free particles we calculated the partition function $Z_1$ in (3.62), but for zero spin. For particles of spin $\half$ the result is larger by a factor of 2, so that (12) becomes
+\[
+N_c=Z_1=2\nQ V=2(m\tau/2\pi\hbar^2)^{3/2}V.
+\tag{13}\]
+Numerically, this gives
+\[
+N_c/V\simeq2.509\times10^{19}\times(T/300\unit{K})^{3/2}\unit{cm^{-3}},
+\tag{14}\]
+where $T$ is in kelvin.
+
+The quantity $N_c$ for actual semiconductors exhibits the same temperature dependence as (13), but differs in magnitude by a proportionality factor. We express this formally by writing, in analogy to (13),
+\[
+N_c=2(m_e{}^*\tau/2\pi\hbar^2)^{3/2}V,
+\tag{15}\]
+where $m_e{}^*$ is called the density-of-states effective mass for electrons. Experimental values are given in Table~13.1. The introduction of effective masses is more than a formality. In the theory of electrons in crystals it is shown that
+% Source PDF 379
+\origpage{361}%
+the dynamical behavior of electrons and holes, under the influence of external forces such as electric fields, is that of particles with effective masses different from the free electron mass. The dynamical masses usually are different from the density-of-states masses, however.
+
+We define the \textbf{quantum concentration} $n_c$ for conduction electrons as
+\[
+\boxed{n_c\equiv N_c/V=2(m_e{}^*\tau/2\pi\hbar^2)^{3/2}.}
+\tag{16}\]
+By (11) the conduction electron concentration $n_e\equiv N_e/V$ becomes
+\[
+\boxed{n_e=n_c\exp[-(\eps_c-\mu)/\tau].}
+\tag{17}\]
+The earlier assumption (9) is equivalent to the assumption that $n_e\ll n_c$, so that the conduction electrons act as an ideal gas. As an aid to memory, we may think of $N_e$ as arising from $N_c$ orbitals at $\eps_c$, with the Fermi level at $\mu$. \emph{Warning}: In the semiconductor literature $n_c$ is invariably called the \textbf{effective density of states} of the conduction band.
+
+Similar reasoning gives the number of holes in the valence band:
+\[
+N_h=\sum_{\mathrm{VB}}\exp[-(\mu-\eps)/\tau]=N_v\exp[-(\mu-\eps_v)/\tau],
+\tag{18}\]
+with the definition
+\[
+N_v\equiv\sum_{\mathrm{VB}}\exp[-(\eps_v-\eps)/\tau].
+\tag{19}\]
+We define the quantum concentration $n_v$ for holes as
+\[
+\boxed{n_v\equiv N_v/V\equiv2(m_h{}^*\tau/2\pi\hbar^2)^{3/2},}
+\tag{20}\]
+where $m_h{}^*$ is the density-of-states effective mass for holes. By (18) the hole concentration $n_h\equiv N_h/V$ is
+\[
+\boxed{n_h=n_v\exp[-(\mu-\eps_v)/\tau].}
+\tag{21}\]
+% Source PDF 380
+\origpage{362}%
+Like (17), this gives the carrier concentration in terms of the quantum concentration and the position of the Fermi level relative to the valence band edge. In the semiconductor literature $n_v$ is called the \textbf{effective density of states of the valence band}.
+
+\subsection{Law of Mass Action}
+
+The product $n_en_h$ is independent of the Fermi level so long as the concentrations are in the classical regime. Then
+\[
+n_en_h=n_cn_v\exp[-(\eps_c-\eps_v)/\tau]=n_cn_v\exp(-\eps_g/\tau),
+\tag{22a}\]
+where the energy gap $\eps_g\equiv\eps_c-\eps_v$. In a pure semiconductor we have $n_e=n_h$, and the common value of the two concentrations is called the \textbf{intrinsic carrier concentration} $n_i$ of the semiconductor. By (22a),
+\[
+\boxed{n_i=(n_cn_v)^{1/2}\exp(-\eps_g/2\tau).}
+\tag{22b}\]
+
+The Fermi level independence of the product $n_en_h$ means that this product retains its value even when $n_e\neq n_h$, as in the presence of electrically charged impurity atoms, provided both concentrations remain in the classical regime. We may then write (22a) as
+\[
+\boxed{n_en_h=n_i{}^2.}
+\tag{22c}\]
+The value of the product depends only on the temperature. This result is the mass action law of semiconductors, similar to the chemical mass action law (Chapter~9).
+
+\subsection{Intrinsic Fermi Level}
+
+For an intrinsic semiconductor $n_e=n_i$, and we may equate the right-hand sides of (17) and (22b):
+\[
+n_c\exp[-(\eps_c-\mu)/\tau]=(n_cn_v)^{1/2}\exp(-\eps_g/2\tau).
+\tag{23}\]
+Insert $\eps_g=\eps_c-\eps_v$ and divide by $n_c\exp(-\eps_c/\tau)$:
+\[
+\exp(\mu/\tau)=(n_v/n_c)^{1/2}\exp[(\eps_c+\eps_v)/2\tau].
+\]
+% Source PDF 381
+\origpage{363}%
+We take logarithms to obtain
+\[
+\mu=\half(\eps_c+\eps_v)+\half\tau\log(n_v/n_c)=\half(\eps_c+\eps_v)+\tfrac34\tau\log(m_h{}^*/m_e{}^*),
+\tag{24}\]
+by use of (16) and (20). The Fermi level for an intrinsic semiconductor lies near the middle of the forbidden gap, but displaced from the exact middle by an amount that is usually small.
+
+\section{\texorpdfstring{$n$}{n}-Type and \texorpdfstring{$p$}{p}-Type Semiconductors}
+
+\subsection{Donors and Acceptors}
+
+Pure semiconductors are an idealization of little practical interest. Semiconductors used in devices usually have impurities intentionally added in order to increase the concentration of either conduction electrons or holes. A semiconductor with more conduction electrons than holes is called $n$-type; a semiconductor with more holes than electrons is called $p$-type. The letters $n$ and $p$ signify negative and positive majority carriers. Consider a silicon crystal in which some of the Si atoms have been substituted by phosphorus atoms. Phosphorus is just to the right of Si in the periodic table, hence each P has exactly one electron more than the Si it replaces. These extra electrons do not fit into the filled valence band; hence a Si crystal with some P atoms will contain more conduction electrons and, by the law of mass action, fewer holes than a pure Si crystal. Next consider aluminum atoms. Aluminum is just to the left of Si in the periodic table, hence Al has exactly one electron fewer than the Si it replaces. As a result, Al atoms increase the number of holes and decrease the number of conduction electrons.
+
+Most impurities in the same columns of the periodic table as P and Al will behave in Si just as P and Al behave. What matters is the number of valence electrons relative to Si and not the total number of electrons on the atom. Impurities from other columns of the periodic table will not behave so simply. Similar reasoning can be applied to other semiconductors, for example GaAs. For the present we assume that each donor atom contributes one electron which may enter the conduction band or fill one hole in the valence band. We also assume that each acceptor atom removes one electron, either from the valence band or from the conduction band. These assumptions are called the approximation of fully ionized impurities: all impurities when ionized are either positively charged donors $\mathrm D^+$ or negatively charged acceptors $\mathrm A^-$.
+
+The electrical neutrality condition (4) told us that
+\[
+\Delta n=n_e-n_h=n_d{}^+-n_a{}^-.
+\tag{25}\]
+% Source PDF 382
+\origpage{364}%
+Because $n_h=n_i{}^2/n_e$ from the mass action law, we see that (25) leads to a quadratic equation for $n_e$:
+\[
+n_e{}^2-n_e\Delta n=n_i{}^2.
+\tag{26}\]
+The positive root is
+\[
+n_e=\half\{[(\Delta n)^2+4n_i{}^2]^{1/2}+\Delta n\},
+\tag{27a}\]
+and because $n_h=n_e-\Delta n$ we have
+\[
+n_h=\half\{[(\Delta n)^2+4n_i{}^2]^{1/2}-\Delta n\}.
+\tag{27b}\]
+Most often the doping concentration is large compared to the intrinsic concentration, so that either $n_e$ or $n_h$ is much larger than $n_i$:
+\[
+|\Delta n|\gg n_i.
+\tag{28}\]
+
+This condition defines an \textbf{extrinsic semiconductor}. The square roots in (27) can then be expanded:
+\[
+\begin{aligned}
+[(\Delta n)^2+4n_i{}^2]^{1/2}&=|\Delta n|[1+(2n_i/\Delta n)^2]^{1/2}\\
+&\simeq|\Delta n|+2n_i{}^2/|\Delta n|.
+\end{aligned}
+\tag{29}\]
+In an $n$-type semiconductor $\Delta n$ is positive and (27) becomes
+\[
+n_e\simeq\Delta n+n_i{}^2/\Delta n\simeq\Delta n;\qquad n_h\simeq n_i{}^2/\Delta n\ll n_i.
+\tag{30}\]
+In a $p$-type semiconductor $\Delta n$ is negative and (27) becomes
+\[
+n_e\simeq n_i{}^2/|\Delta n|\ll n_i;\qquad n_h\simeq|\Delta n|+n_i{}^2/|\Delta n|\simeq|\Delta n|.
+\tag{31}\]
+The majority carrier concentration in the extrinsic limit (28) is nearly equal to the magnitude of $\Delta n$, while the minority carrier concentration is inversely proportional to $|\Delta n|$.
+
+\subsection[Fermi Level in Extrinsic Semiconductors]{Fermi Level in Extrinsic Semiconductor}
+
+By use of the mass action law we calculated the carrier concentrations without having to calculate the Fermi level first. The Fermi level is obtained from $n_e$ or $n_h$ by solving (17) or (21) for $\mu$:
+% Source PDF 383
+\origpage{365}%
+\[
+\mu=\eps_c-\tau\log(n_c/n_e)=\eps_v+\tau\log(n_v/n_h).
+\tag{32}\]
+We may now use (27) to find $\mu$ as a function of temperature and doping level $\Delta n$. Figure~13.3 gives numerical results for Si. With decreasing temperature the Fermi level in an extrinsic semiconductor approaches either the conduction or the valence band edge.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig13-03}
+  \caption{The Fermi level in silicon as a function of temperature, for various doping concentrations. The Fermi levels are expressed relative to the band edges. A small decrease of the energy gap with temperature has been neglected.}\label{fig:13.3}
+\end{figure}
+
+\subsection{Degenerate Semiconductors}
+
+When one of the carrier concentrations is increased and approaches the quantum concentration, we may no longer use the classical distribution (10) for that carrier. The calculation of the carrier concentration now follows the treatment of the Fermi gas in Chapter~7. The sum over all occupied orbitals, which is equal to the number of electrons, is written as an integral over the density of states times the distribution function:
+\[
+N=\int d\eps\,\dos(\eps)f(\eps),
+\tag{33}\]
+% Source PDF 384
+\origpage{366}%
+where for free particles of mass $m$ the density of states is
+\[
+\dos(\eps)=\frac{V}{2\pi^2}\left(\frac{2m}{\hbar^2}\right)^{3/2}\eps^{1/2}.
+\tag{34}\]
+That is, $\dos(\eps)d\eps$ is the number of orbitals in the energy interval $(\eps,\eps+d\eps)$. To make the transition to conduction electrons in semiconductors we replace $N$ by $n_eV$; $m$ by $m_e{}^*$; and $\eps$ by $\eps-\eps_c$. We obtain
+\[
+n_e=\frac{1}{2\pi^2}\left(\frac{2m_e{}^*}{\hbar^2}\right)^{3/2}\int_{\eps_c}^\infty\frac{d\eps(\eps-\eps_c)^{1/2}}{1+\exp[(\eps-\mu)/\tau]}.
+\tag{35}\]
+Let $x\equiv(\eps-\eps_c)/\tau$ and $\eta\equiv(\mu-\eps_c)/\tau$. We use the definition (16) of $n_c$ to obtain
+\[
+n_e/n_c=I(\eta)=\frac{2}{\sqrt\pi}\int_0^\infty\frac{dx\,x^{1/2}}{1+\exp(x-\eta)}.
+\tag{36}\]
+The integral $I(\eta)$ in (36) is known as the \textbf{Fermi-Dirac integral}.
+
+When $\eps_c-\mu\gg\tau$ we have $-\eta\gg1$, so that $\exp(x-\eta)\gg1$. In this limit
+\[
+n_e/n_c\simeq\frac{2}{\sqrt\pi}e^\eta\int_0^\infty dx\,e^{-x}x^{1/2}=\frac{2}{\sqrt\pi}\Gamma(3/2)e^\eta=\exp[(\mu-\eps_c)/\tau],
+\tag{37}\]
+the familiar result for the ideal gas.
+
+In semiconductors the electron concentration rarely exceeds several times the quantum concentration $n_c$. The deviation between the value of $\mu$ from (35) and the approximation (37) then can be expanded into a rapidly converging power series of the ratio $r=n_e/n_c$, called the Joyce--Dixon approximation:\fn{W.~B. Joyce and R.~W. Dixon, Appl. Phys. Lett. \textbf{31}, 354 (1977). If the right side of (38) is written as $\sum A_nr^n$, the first four coefficients are $A_1=3.53553\times10^{-1}$; $A_2=-4.95009\times10^{-3}$; $A_3=1.48386\times10^{-4}$; $A_4=-4.42563\times10^{-6}$.}
+\[
+\eta-\log r\simeq\frac{1}{\sqrt8}r-\left(\frac{3}{16}-\frac{\sqrt3}{9}\right)r^2+\cdots;\qquad r=n_e/n_c,
+\tag{38}\]
+Figure~13.4 compares the exact relation (36) with the approximations (37) and (38).
+
+% Source PDF 385
+\origpage{367}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig13-04}
+  \caption{Electron concentration as a function of Fermi level, for $\mu$ near or above conduction band edge $\eps_c$. The dashed curve represents the first term of the Joyce-Dixon approximation (38).}\label{fig:13.4}
+\end{figure}
+
+% Source PDF 386
+\origpage{368}%
+When $n_e$ is no longer small compared to $n_c$, the expression of the mass action law must be modified. In Problem~4 we ask the reader to show that
+\[
+\boxed{n_en_h=n_i{}^2\exp[-n_e/\sqrt8n_c+\cdots].}
+\tag{39}\]
+If the gap itself depends on the carrier concentrations, the value of $n_i$ to be used here will depend on concentration.
+
+\subsection{Impurity Levels}
+
+The addition of impurities to a semiconductor moves some orbitals from the conduction or valence band into the energy gap, where the orbitals now appear as localized bound states. We consider phosphorous in a silicon crystal. If the P atom has released its extra electron to the Si conduction band, the atom appears as a positively charged ion. The positive ion attracts the electrons in the conduction band, and the ion can bind an electron just as a proton can bind an electron in a hydrogen atom. However, the binding energy in the semiconductor is several orders of magnitude lower, mostly because the binding energy is to be divided by the square of the static dielectric constant, and partly because of mass effects. Table~13.2 gives the ionization energies for column V donors in Si and Ge. The lowest orbital of an electron bound to a donor corresponds to an energy level $\Delta\eps_d=\eps_c-\eps_d$ below the edge of the conduction band (Figure~13.5). There is one set of bound orbitals for every donor.
+
+\begin{table}[htbp]
+  \caption{Ionization energies of column V donors and column III acceptors in Si and Ge, in meV}\label{tab:13.2}
+  \centering\small
+  \begin{tabular}{l@{\hspace{2em}}lll@{\hspace{2.5em}}llll}
+  \toprule
+  & \multicolumn{3}{c}{Donors} & \multicolumn{4}{c}{Acceptors}\\
+  & P & As & Sb & B & Al & Ga & In\\
+  \midrule
+  Si & 45 & 49 & 39 & 45 & 57 & 65 & 16\\
+  Ge & 12.0 & 12.7 & \phantom{0}9.6 & 10.4 & 10.2 & 10.8 & 11.2\\
+  \bottomrule
+  \end{tabular}
+\end{table}
+
+A parallel argument applies to holes and acceptors. Orbitals are split off from the valence band, as in Figure~13.5. For each acceptor atom there is one set of bound orbitals with an ionization energy $\Delta\eps_a=\eps_a-\eps_v$, of the same order as $\Delta\eps_d$. Ionization energies for column III acceptors in Si are listed in Table~13.2.
+
+In GaAs the ionization energies for all column VI donors except oxygen are close to $6\unit{meV}$. For zinc, the most important acceptor, $\Delta\eps_a=24\unit{meV}$. Some
+% Source PDF 387
+\origpage{369}%
+impurities generate orbitals deep inside the forbidden gap, sometimes with multiple orbitals corresponding to different ionization states.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig13-05}
+  \caption{Donor and acceptor impurity levels in the energy gap of a semiconductor.}\label{fig:13.5}
+\end{figure}
+
+\subsection{Occupation of Donor Levels}
+
+A donor level can be occupied by an electron with either spin up or spin down. Hence there are two different orbitals with the same energy. However, the occupations of these two orbitals are not independent of each other: Once the level is occupied by one electron, the donor cannot bind a second electron with opposite spin. As a result, the occupation probability for a donor level is not given by the simple Fermi-Dirac distribution function, but by a function treated in Chapter~5. We write the probability that the donor orbital is vacant, so that the donor is ionized, in a form slightly different from (5.73):
+\[
+f(\mathrm D^+)=\frac{1}{1+2\exp[(\mu-\eps_d)/\tau]}.
+\tag{40}\]
+Here $\eps_d$ is the energy of a singly occupied donor orbital relative to the origin of the energy. The probability that the donor orbital is occupied by an electron, so that the donor is neutral, is given by (5.74):
+\[
+f(\mathrm D)=\frac{1}{1+\half\exp[(\eps_d-\mu)/\tau]}.
+\tag{41}\]
+
+% Source PDF 388
+\origpage{370}%
+Acceptors require extra thought. In the ionized condition $\mathrm A^-$ of the acceptor, each of the chemical bonds between the acceptor atom and the surrounding semiconductor atoms contains a pair of electrons with antiparallel spins. There is only one such state, hence the ionized condition contributes only one term, $\exp[(\mu-\eps_a)/\tau]$, to the Gibbs sum for the acceptor. In the neutral condition A of the acceptor, one electron is missing from the surrounding bonds. Because the missing electron may have either spin up or spin down, the neutral condition is represented twice in the Gibbs sum for the acceptor, by a term $2\times1=2$.
+
+Hence the thermal average occupancy is
+\[
+f(\mathrm A^-)=\frac{\exp[(\mu-\eps_a)/\tau]}{2+\exp[(\mu-\eps_a)/\tau]}=\frac{1}{1+2\exp[(\eps_a-\mu)/\tau]}.
+\tag{42}\]
+The neutral condition A, with the acceptor orbital unoccupied, occurs with probability
+\[
+f(\mathrm A)=\frac{2}{2+\exp[(\mu-\eps_a)/\tau]}=\frac{1}{1+\half\exp[(\mu-\eps_a)/\tau]}.
+\tag{43}\]
+The value of $\Delta n\equiv n_d{}^+-n_a{}^-$ is the difference of concentrations of $\mathrm D^+$ and $\mathrm A^-$. From (40) or (42) we have
+\[
+n_d{}^+=n_df(\mathrm D^+)=\frac{n_d}{1+2\exp[(\mu-\eps_d)/\tau]},
+\tag{44}\]
+\[
+n_a{}^-=n_af(\mathrm A^-)=\frac{n_a}{1+2\exp[(\eps_a-\mu)/\tau]}.
+\tag{45}\]
+
+The neutrality condition (4) may be rewritten as
+\[
+n^-\equiv n_e+n_a{}^-=n_h+n_d{}^+\equiv n^+.
+\tag{46}\]
+This expression may be visualized by a logarithmic plot of $n^-$ and $n^+$ as functions of the position of the Fermi level (Figure~13.6). The four dashed lines represent the four terms in (46); the two solid lines represent the sum of all positive and all negative charges. The actual Fermi level occurs where the total positive charges equal the total negative charges.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig13-06}
+  \caption{Graphical determination of Fermi level and electron concentration in an $n$-type semiconductor containing both donors and acceptors.}\label{fig:13.6}
+\end{figure}
+
+For $n_d{}^+-n_a{}^-\gg n_i$, as in Figure~13.6, the holes can be neglected; for $n_a{}^--n_d{}^+\gg n_i$ the electrons can be neglected. If one of the two impurity species can be neglected, the majority carrier concentration can be calculated in closed form. Consider an $n$-type semiconductor with no acceptors. The
+% Source PDF 389
+\origpage{371}%
+neutrality point in Figure~13.6 is now given by the intersection point of the $n^+$ curve with the $n_e$ curve. If the donor concentration is not too high, the intersection will be on the straight portion of the $n_e$ curve, along which the approximation (17) holds. We rewrite this as
+\[
+\exp(\mu/\tau)=(n_e/n_c)\exp(\eps_c/\tau);
+\tag{47}\]
+\[
+\exp[(\mu-\eps_d)/\tau]=(n_e/n_c)\exp[(\eps_c-\eps_d)/\tau]=n_e/n_e{}^*,
+\tag{48}\]
+% Source PDF 390
+\origpage{372}%
+where
+\[
+n_e{}^*\equiv n_c\exp[-(\eps_c-\eps_d)/\tau]=n_c\exp(-\Delta\eps_d/\tau)
+\tag{49}\]
+is the electron concentration that would be present in the conduction band if the Fermi level coincided with the donor level. Here $\Delta\eps_d\equiv\eps_c-\eps_d$ is the donor ionization energy.
+
+We insert (48) into (44) and set $n_e=n_d{}^+$ to obtain
+\[
+n_e=\frac{n_d}{1+(2n_e/n_e{}^*)};
+\tag{50}\]
+\[
+n_e{}^2+\half n_en_e{}^*=\half n_dn_e{}^*.
+\tag{51}\]
+This is a quadratic equation in $n_e$; the positive solution is
+\[
+n_e=\tfrac14n_e{}^*\{[1+(8n_d/n_e{}^*)]^{1/2}-1\}.
+\tag{52}\]
+For shallow donor levels, $n_e{}^*$ is large and close to $n_c$. If the doping is sufficiently weak that $8n_d\ll n_e{}^*$, the square root may be expanded by use of
+\[
+(1+x)^{1/2}\simeq1+\half x-\tfrac18x^2+\cdots,
+\tag{53}\]
+for $x\ll1$. With $x=8n_d/n_e{}^*$ we obtain
+\[
+n_e\simeq n_d-2n_d{}^2/n_e{}^*=n_d(1-2n_d/n_e{}^*).
+\tag{54}\]
+The second term in the parentheses gives the first order departure from complete ionization. For example, for P in Si at $300\unit{K}$, we have $\Delta\eps_d\simeq1.74\tau$ from Table~13.2, so that $n_e{}^*\simeq0.175n_c$ from (49). If $n_d=0.01n_c$, Eq.~(54) predicts that 11.4 pct of the donors remain un-ionized. The limit of weak ionization is the subject of Problem~6.
+
+\begin{example}[Semi-Insulating Gallium Arsenide]{Semi-insulating gallium arsenide}
+Could pure GaAs be prepared, it would have an intrinsic carrier concentration at room temperature of $n_i\lesssim10^7\unit{cm^{-3}}$. With such a low concentration of carriers, $10^{-15}$ less than a metal, the conductivity would be closer to an insulator than to a conventional semiconductor. Intrinsic GaAs would be useful as an insulating substrate on which to prepare thin layers of doped GaAs as needed for devices. There does not exist a technology to purify any substance to $10^7$ impurities per $\mathrm{cm^3}$.
+% Source PDF 391
+\origpage{373}%
+However, it is possible to achieve near intrinsic carrier concentrations in GaAs by doping with high concentrations ($10^{15}$--$10^{17}\unit{cm^{-3}}$) of oxygen and chromium together, two impurities that have their impurity levels near the middle of the energy gap. Oxygen enters an As site and is a donor in GaAs, as expected from the position of O in the periodic table relative to As; the energy level\fn{R. Zucca, J. Appl. Phys. \textbf{48}, 1987 (1977). The energy assignment is somewhat uncertain.} is about $0.7\unit{eV}$ below $\eps_c$. Chromium is an acceptor with an energy level about $0.84\unit{eV}$ below $\eps_c$.
+
+Consider a GaAs crystal doped with both oxygen and chromium. The ratio of the two concentrations is not critical; anything with an O$\,$:$\,$Cr ratio between about 1$\,$:$\,$10 and 10$\,$:$\,$1 will do. If the concentrations of all other impurities are small compared with those of O and Cr, the position of the Fermi level will be governed by the equilibrium between electrons on O and holes on Cr. The construction of Figure~13.6 applied to this system shows that over the indicated concentration ratio range the Fermi level is pinned to a range between $1.5\tau$ above the O level and $1.5\tau$ below the Cr level. With the Fermi level pinned near the middle of the energy gap, the crystal must act as nearly intrinsic.
+
+Gallium arsenide doped in this way is called semi-insulating GaAs and is used extensively as a high-resistivity ($10^8$ to $10^{10}\,\Omega\unit{cm}$) substrate for GaAs devices. A similar doping procedure is possible in InP, with iron taking the place of chromium.
+\end{example}
+
+\section{\texorpdfstring{$p$--$n$}{p-n} Junctions}
+
+Semiconductors used in devices are almost never uniformly doped. An understanding of devices requires an understanding of nonuniformly doped semiconductors, particularly of structures called $p$--$n$ junctions in which the doping changes with position from $p$-type to $n$-type within the same crystal. We consider a semiconductor crystal inside which the doping changes abruptly at $x=0$ from a uniform donor concentration $n_d$ to a uniform acceptor concentration $n_a$, as in Figure~13.7a. This is an example of a $p$--$n$ junction. More complicated device structures are made up from simple junctions: a bipolar transistor has two closely spaced $p$--$n$ junctions, of the sequence $p$--$n$--$p$ or $n$--$p$--$n$.
+
+$p$--$n$ junctions contain a built-in electrostatic potential step $V_{bi}$, even in the absence of an externally applied voltage (Figure~13.7b). With no externally applied voltage, the electrons on the two sides of the junction are in diffusive equilibrium, which means that the chemical potentials (Fermi levels) of the two sides are the same. Because the position of the Fermi level within the band structure depends on the local doping, constancy of the Fermi level forces a shift in the electron energy bands in crossing the junction (Figure~13.7c). The shift is $eV_{bi}$. The potential step of height $eV_{bi}$ is an example of the potential step required to equalize the total chemical potential of two systems when the intrinsic chemical potentials are unequal, as discussed in Chapter~5.
+
+% Source PDF 392
+\origpage{374}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig13-07}
+  \caption{A $p$-$n$ junction. (a) Doping distribution. It is assumed that the doping changes abruptly from $n$-type to $p$-type. The two doping levels are usually different. (b) Electrostatic potential. The built-in voltage $V_{bi}$ establishes diffusive equilibrium between the two sides with different electron concentrations as well as hole concentrations. (c) Energy bands. Because the Fermi level must be constant throughout the structure, the bands on the two sides are shifted relative to each other. (d) Space charge dipole required to generate the built-in voltage and to shift the energy bands.}\label{fig:13.7}
+\end{figure}
+
+% Source PDF 393
+\origpage{375}%
+We assume that the two doping concentrations $n_d$, $n_a$ lie in the extrinsic but nondegenerate range, as defined by
+\[
+n_i\ll n_d\ll n_c;\qquad n_i\ll n_a\ll n_v.
+\tag{55}\]
+If the donors are fully ionized on the $n$ side and the acceptors fully ionized on the $p$ side, then the electron and hole concentrations satisfy
+\[
+n_e\simeq n_d;\qquad n_h\simeq n_a,
+\tag{56}\]
+one on the $n$ side and the other on the $p$ side. (We have dropped the superscripts $\pm$ from $n_d$, $n_a$.) The conduction band energies on the $n$ and $p$ sides follow from (17):
+\[
+\eps_{cn}=\mu-\tau\log(n_d/n_c);
+\tag{57}\]
+\[
+\eps_{cp}=\mu-\tau\log(n_{ep}/n_c)=\mu-\tau\log(n_i{}^2/n_an_c),
+\tag{58}\]
+by (22c). Hence
+\[
+eV_{bi}=\eps_{cp}-\eps_{cn}=\tau\log(n_an_d/n_i{}^2),
+\tag{59}\]
+or
+\[
+eV_{bi}=\eps_g-\tau\log(n_cn_v/n_dn_a).
+\tag{60}\]
+For doping concentrations $n_d\simeq0.01n_c$ and $n_a\simeq0.01n_v$, we find $eV_{bi}\simeq\eps_g-9.2\tau$, which is $0.91\unit{eV}$ in silicon at room temperature.
+
+A step in electrostatic potential is required to shift the band edge energies on the two sides of the junction relative to each other. The electrostatic potential $\varphi(x)$ must satisfy the Poisson equation
+\[
+\text{(SI)}\qquad\qquad\frac{d^2\varphi}{dx^2}=-\frac\rho\epsilon,
+\tag{61}\]
+where $\rho$ is the space charge density and $\epsilon$ the permittivity of the semiconductor. Space charge must be present whenever $\varphi$ varies. In the vicinity of the junction the charge carriers no longer neutralize the impurities as in the bulk material. The space charge must be positive on the $n$ side and negative on the $p$ side (Figure~13.7d). Positive space charge on the $n$ side means that the electron concentration is less than the donor concentration. Indeed, as the conduction
+% Source PDF 394
+\origpage{376}%
+band edge is raised relative to the fixed Fermi level, (17) predicts an exponential decrease of the electron concentration $n_e$.
+
+Take the origin of the electrostatic potential at $x=-\infty$, so that $\varphi(-\infty)=0$. Then $\eps_c(x)=\eps_c(-\infty)-e\varphi(x)$, and (17) becomes
+\[
+n_e(x)=n_d\exp[e\varphi(x)/\tau].
+\tag{62}\]
+The Poisson equation (61) is
+\[
+\frac{d^2\varphi}{dx^2}=-\frac\rho\epsilon=-\frac e\epsilon[n_d-n_e(x)]=-\frac{en_d}\epsilon[1-\exp(e\varphi/\tau)].
+\tag{63}\]
+Multiply by $2d\varphi/dx$ to obtain
+\[
+2\frac{d\varphi}{dx}\frac{d^2\varphi}{dx^2}=\frac{d}{dx}\left(\frac{d\varphi}{dx}\right)^2=-\frac{2en_d}{\epsilon}\frac{d}{dx}\left\{\varphi-\frac\tau e\exp(e\varphi/\tau)\right\};
+\tag{64}\]
+Integrate with the initial condition $\varphi(-\infty)=0$:
+\[
+\left(\frac{d\varphi}{dx}\right)^2=-\frac{2en_d}{\epsilon}\left[\varphi+\frac\tau e-\frac\tau e\exp(e\varphi/\tau)\right].
+\tag{65}\]
+At the interface $x=0$ we assume that
+\[
+-\varphi(0)\equiv V_n\gg\tau/e,
+\tag{66}\]
+where $V_n$ is that part of the built-in electrostatic potential drop that occurs on the $n$ side. The exponential on the right-hand side of (65) can be neglected, and we obtain
+\[
+E=[(2en_d/\epsilon)(V_n-\tau/e)]^{1/2}
+\tag{67}\]
+for the $x$ component of the electric field $E=-d\varphi/dx$ at the interface. Similarly,
+\[
+E=[(2en_a/\epsilon)(V_p-\tau/e)]^{1/2},
+\tag{68}\]
+where $V_p$ is that part of the built-in electrostatic potential drop that occurs on the $p$ side. The two $E$ fields must be the same; from this and from $V_n+V_p=V_{bi}$ we find
+\[
+E=\left(\frac{2e}{\epsilon}\frac{n_an_d}{n_a+n_d}(V_{bi}-2\tau/e)\right)^{1/2}.
+\tag{69}\]
+% Source PDF 395
+\origpage{377}%
+The field $E$ is the same as if on the $n$-type side all electrons had been depleted from the junction to a distance
+\[
+w_n=\frac{\epsilon E}{en_d}=\left(\frac{2\epsilon}{en_d}(V_n-\tau/e)\right)^{1/2}=\left(\frac{2\epsilon}{e}\frac{n_a}{n_d(n_a+n_d)}(V_{bi}-2\tau/e)\right)^{1/2},
+\tag{70}\]
+with no depletion at $|x|>w_n$. The distance $w_n$ is used in semiconductor device theory as a measure of the depth of penetration of the space charge transition layer into the $n$ side.
+
+Similarly, on the $p$ side,
+\[
+w_p=\frac{\epsilon E}{en_a}=\left(\frac{2\epsilon}{en_a}(V_p-\tau/e)\right)^{1/2}=\left(\frac{2\epsilon}{e}\frac{n_d}{n_a(n_a+n_d)}(V_{bi}-2\tau/e)\right)^{1/2}.
+\tag{71}\]
+The total depletion width $w_n+w_p$ is
+\[
+w=\left(\frac{2\epsilon}{e}\frac{n_a+n_d}{n_an_d}(V_{bi}-2\tau/e)\right)^{1/2}=\frac{2(V_{bi}-2\tau/e)}{E}.
+\tag{72}\]
+If we assume $n_a=n_d=10^{15}\unit{cm^{-3}}$; $\epsilon=10\epsilon_0$; and $V_{bi}-2\tau/e=1$ volt, we find $E=4.25\times10^4\unit{V\,cm^{-1}}$ and $w=4.70\times10^{-5}\unit{cm}$.
+
+\subsection{Reverse-Biased Abrupt \texorpdfstring{$p$--$n$}{p-n} Junction}
+
+Let a voltage $V$ be applied to a $p$--$n$ junction, of such sign that the $p$ side is at a negative voltage relative to the $n$ side, which means that $V$ raises the potential energy of the electrons on the $p$ side. This voltage will drive conduction electrons from the $p$ side to the $n$ side, and holes from the $n$ side to the $p$ side. But the $p$ side in bulk contains a very low concentration of conduction electrons, and the $n$ side contains a very low concentration of holes, consistent with the mass action law. As a result, very little current flows. The distributions of electrons, holes, and potential are approximately the same as if the built-in voltage were increased by the applied voltage, Figure~13.8. The field at the interface is now given by
+\[
+\boxed{E=\left(\frac{2e}{\epsilon}\frac{n_an_d}{n_a+n_d}[(|V|+V_{bi})-2\tau/e]\right)^{1/2},}
+\tag{73}\]
+% Source PDF 396
+\origpage{378}%
+and the junction thickness is given by
+\[
+\boxed{w=\left(\frac{2\epsilon}{e}\frac{n_a+n_d}{n_an_d}[|V|+V_{bi}-2\tau/e]\right)^{1/2}=\frac{2[|V|+V_{bi}-2\tau/e]}{E}.}
+\tag{74}\]
+In the semiconductor device literature we often find (73) and (74) without the term $2\tau/e$, because certain approximations have been made about the space charge and field distribution; we have solved the Poisson equation with the correct electron distribution (62).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig13-08}
+  \caption{Reverse-biased $p$-$n$ junction, showing the quasi-Fermi levels $\mu_n$ and $\mu_p$.}\label{fig:13.8}
+\end{figure}
+
+% Source PDF 397
+\section{Nonequilibrium Semiconductors}
+\origpage{379}%
+
+\subsection{Quasi-Fermi Levels}
+
+When a semiconductor is illuminated with light of quantum energy greater than the energy gap, electrons are raised from the valence band to the conduction band. The electron and the hole concentrations created by illumination are larger than their equilibrium concentrations. Similar nonequilibrium concentrations arise when a forward-biased $p$--$n$ junction injects electrons into a $p$-type semiconductor or holes into an $n$-type semiconductor. The electric charge associated with the injected carrier type attracts oppositely charged carriers from the external electrodes of the semiconductor so that both carrier concentrations increase.
+
+The excess carriers eventually recombine with each other. The recombination times vary greatly with the semiconductor, from less than $10^{-9}\unit{s}$ to longer than $10^{-3}\unit{s}$. Recombination times in high purity Si are near $10^{-3}\unit{s}$. Even the shortest recombination times are much longer than the times ($\sim10^{-12}\unit{s}$) required at room temperature for the conduction electrons to reach thermal equilibrium with each other in the conduction band, and for the holes to reach thermal equilibrium with each other in the valence band. Thus the orbital occupancy distributions of electrons and of holes are very close to equilibrium Fermi-Dirac distributions in each band separately, but the total number of holes is not in equilibrium with the total number of electrons.
+
+We can express this steady state or quasi-equilibrium condition by saying that there are different Fermi levels $\mu_c$ and $\mu_v$ for the two bands, called \textbf{quasi-Fermi levels}:
+\[
+\begin{aligned}
+f_c(\eps,\tau)&=\frac{1}{1+\exp[(\eps-\mu_c)/\tau]};\\
+f_v(\eps,\tau)&=\frac{1}{1+\exp[(\eps-\mu_v)/\tau]}.
+\end{aligned}
+\tag{75}\]
+Quasi-Fermi levels are used extensively in the analysis of semiconductor devices.
+
+\subsection{Current Flow: Drift and Diffusion}
+
+If the conduction band quasi-Fermi level is at a constant energy throughout a semiconductor crystal, the conduction electrons throughout the crystal are in thermal and diffusive equilibrium, and no electron current will flow. Any conduction electron flow in a semiconductor at a uniform temperature must be caused by a position-dependence of the conduction band quasi-Fermi level.
+% Source PDF 398
+\origpage{380}%
+If the gradient of this level is sufficiently weak, we may assume that the contribution of conduction electrons to the total electrical current density is proportional to this gradient:
+\[
+\vect J_e\propto\operatorname{grad}\mu_c.
+\tag{76}\]
+Here $\vect J_e$ is an electrical current density, not a particle flux density. Because each electron carries the charge $-e$, we have
+\[
+\vect J_e=(-e)\times(\text{electron flux density}),
+\tag{77}\]
+where the electron flux density is defined as the number of conduction electrons crossing unit area in unit time. The close connection of (76) to Ohm's law is treated in Chapter~14. Because the flow of particles is from high to low chemical potential, the conduction electron flux is opposite to $\operatorname{grad}\mu_c$, but because electrons carry a negative charge, the associated electrical current density is in the direction of $\operatorname{grad}\mu_c$. We view $\operatorname{grad}\mu_c$ as the driving force for this current. For a given driving force, the current density is proportional to the concentration $n_e$ of conduction electrons. Thus we write
+\[
+\vect J_e=\tilde\mu_en_e\operatorname{grad}\mu_c,
+\tag{78}\]
+where the proportionality constant $\tilde\mu_e$ is the \textbf{electron mobility}. The symbol $\tilde\mu_e$ should not be confused with the conduction band quasi-Fermi level, $\mu_c$.
+
+If the electron concentration is in the extrinsic but nondegenerate range,
+\[
+n_i\ll n_e\ll n_c,
+\tag{79}\]
+the conduction band quasi-Fermi level is given by (15), which can be written in terms of the electron concentration as
+\[
+\mu_c=\eps_c+\tau\log(n_e/n_c).
+\tag{80}\]
+Thus (78) becomes
+\[
+\vect J_e=\tilde\mu_en_e\operatorname{grad}\eps_c+\tilde\mu_e\tau\operatorname{grad}n_e.
+\tag{81}\]
+A gradient in the conduction band edge arises from a gradient in the electrostatic potential and thus from an electric field:
+\[
+\operatorname{grad}\eps_c=-e\operatorname{grad}\varphi=e\vect E.
+\tag{82}\]
+% Source PDF 399
+\origpage{381}%
+We introduce an electron diffusion coefficient $D_e$ by the Einstein relation
+\[
+\boxed{D_e=\tilde\mu_e\tau/e,}
+\tag{83}\]
+discussed in Chapter~14. We now write (78) or (81) in the final form
+\[
+\boxed{\vect J_e=e\tilde\mu_en_e\vect E+eD_e\operatorname{grad}n_e.}
+\tag{84}\]
+There are two different contributions to the current: one caused by an electric field and one caused by a concentration gradient.
+
+Analogous results apply to holes, with one difference. The valence band quasi-Fermi level is not the chemical potential for holes, but is the chemical potential for the electrons in the valence band. Holes are missing electrons; a hole current to the right is really an electron current to the left. But holes carry a positive rather than a negative charge. The two sign reversals cancel, and we may view $\operatorname{grad}\mu_v$ as the driving force for the contribution $\vect J_h$ of holes to the total electrical current density. We write, analogously to (78),
+\[
+\vect J_h=\tilde\mu_hn_h\operatorname{grad}\mu_v.
+\tag{85}\]
+Carrying through the rest of the argument leads to
+\[
+\boxed{\vect J_h=+e\tilde\mu_hn_h\vect E-eD_h\operatorname{grad}n_h}
+\tag{86}\]
+as the analog of (84), with the Einstein relation $D_h=\tilde\mu_h\tau/e$. Note the different sign in the diffusion term: Holes, like electrons, diffuse from high to low concentrations, but hole diffusion makes the opposite contribution to the electric current, because holes carry the opposite charge.
+
+\begin{example}[Injection Laser]{Injection laser}
+The highest nonequilibrium carrier concentrations in semiconductors occur in injection lasers. When by electron injection the occupation $f_c(\eps_c)$ of the lowest conduction band orbital becomes higher than the occupation $f_v(\eps_v)$ of the highest valence band orbital, the population is said to be inverted. Laser theory tells us that light with a quantum energy $\eps_c-\eps_v=\eps_g$ can then be amplified by stimulated emission. The condition for population inversion is that
+\[
+f_c(\eps_c)>f_v(\eps_v).
+\tag{87}\]
+With the quasi-Fermi distributions (75) this condition is expressed as
+\[
+\mu_c-\mu_v>\eps_c-\eps_v=\eps_g.
+\tag{88}\]
+% Source PDF 400
+\origpage{382}%
+For laser action the quasi-Fermi levels must be separated by more than the energy gap. The condition (88) requires that at least one of the quasi-Fermi levels lie inside the band to which it refers. This is a necessary, but not a sufficient condition for laser operation. An important additional condition is that the energy gap is a direct gap rather than an indirect gap. The distinction is treated in solid state physics texts. The most important semiconductors with a direct gap are GaAs and InP.
+
+The population inversion is most easily achieved in the double heterostructure of Figure~13.9; here the lasing semiconductor is embedded between two wider-gap semiconductor regions of opposite doping. An example is GaAs embedded in AlAs. In such a structure there is a potential barrier that prevents the outflow of electrons to the $p$-type region, and an opposite potential barrier that prevents the outflow of holes to the $n$-type region. Except for the current caused by the recombination itself, the electrons in the active layer are in diffusive equilibrium with the electrons in the $n$ contact, and the electron quasi-Fermi level in the active layer lines up with the Fermi level in the $n$ contact. Similarly, the valence band quasi-Fermi level lines up with the Fermi level in the $p$ contact. Inversion can be achieved if we apply a bias voltage larger than the voltage equivalent of the active layer energy gap. Most injection lasers utilize this double heterostructure principle.
+\end{example}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig13-09}
+  \caption{Double-heterostructure injection laser. Electrons flow from the right into the active layer, where they form a degenerate electron gas. The potential barrier provided by the wide energy gap on the $p$ side prevents the electrons from escaping to the left. Holes flow from the left into the active layer, but cannot escape to the right. When (88) is attained, laser action becomes possible.}\label{fig:13.9}
+\end{figure}
+
+% Source PDF 401
+\origpage{383}%
+\begin{example}[Carrier Recombination Through an Impurity Level]{Carrier recombination through an impurity level}
+Electrons and holes can recombine either by an electron falling directly into a hole with the emission of a photon, or they can recombine through an impurity level in the energy gap. The impurity process is dominant in silicon. We discuss the process as an instructive example of quasi-equilibrium semiconductor statistics. Consider an impurity recombination orbital at energy $\eps_r$ in Figure~13.10. Four transition processes are indicated in the figure. We assume that the rate $R_{cr}$ at which conduction electrons fall into the recombination orbitals is described by a law of the form
+\[
+R_{cr}=(1-f_r)n_e/t_e,
+\tag{89}\]
+where $f_r$ is the fraction of recombination orbitals already occupied by an electron (and hence not available), and $t_e$ is a characteristic time constant for the capture process. We assume the reverse process proceeds at the rate
+\[
+R_{rc}=f_rn_c/t_e',
+\tag{90}\]
+where $t_e'$ is the time constant for the reverse process. We take $R_{rc}$ independent of the concentration of conduction electrons, because we assume that $n_e\ll n_c$. The time constants $t_e$
+% Source PDF 402
+\origpage{384}%
+and $t_e'$ are related, because in equilibrium the two rates $R_{rc}$ and $R_{cr}$ must cancel. Thus
+\[
+\frac{n_c}{t_e'}=\left(\frac{1-f_r}{f_r}\frac{n_e}{t_e}\right)_{\mathrm{eq}},
+\tag{91}\]
+with $f_r$ and $n_e$ evaluated in thermal equilibrium, which means we use (17) for $n_e$. We ignore the spin multiplicity of the recombination levels. With the equilibrium Fermi-Dirac distribution for $f_r$, we have
+\[
+(1-f_r)/f_r=\exp[-(\mu-\eps_r)/\tau].
+\tag{92}\]
+Thus (91) becomes
+\[
+\frac{n_c}{t_e'}=\frac{n_c}{t_e}\exp[-(\eps_c-\eps_r)/\tau]=\frac{n_e{}^*}{t_e},
+\tag{93}\]
+where $n_e{}^*$ is defined as the conduction electron concentration that would be present if the equilibrium Fermi level $\mu$ in (17) coincided with the recombination level. If (92) and (93) are inserted into (89) and (90), the net electron recombination rate becomes
+\[
+R_e=R_{cr}-R_{rc}=\frac{1}{t_e}[(1-f_r)n_e-f_rn_e{}^*].
+\tag{94}\]
+
+The analogous recombination rate for holes is obtained by the substitutions
+\[
+R_e,n_e,n_e{}^*,t_e\to R_h,n_h,n_h{}^*,t_h;
+\]
+and
+\[
+f_r\to1-f_r;\qquad1-f_r\to f_r.
+\tag{95}\]
+Here $t_h$ is the lifetime of holes in the limit that all recombination centers are occupied by electrons, and $n_h{}^*$ is, by definition,
+\[
+n_h{}^*\equiv n_v\exp[-(\eps_r-\eps_v)/\tau]=n_i{}^2/n_e{}^*.
+\tag{96}\]
+With these substitutions the net hole recombination rate is
+\[
+R_h=[f_rn_h-(1-f_r)n_h{}^*]/t_h.
+\tag{97}\]
+
+In steady state the two recombination rates must be equal: $R_e=R_h=R$. Equations (94) and (97) are two equations for the two unknowns $f_r$ and $R$. We eliminate $f_r$ to find
+\[
+R=\frac{n_en_h-n_i{}^2}{(n_e{}^*+n_e)t_h+(n_h{}^*+n_h)t_e}.
+\tag{98}\]
+% Source PDF 403
+\origpage{385}%
+This is the basic result of the Hall-Shockley-Read recombination theory.\fn{R.~N. Hall, Phys. Rev. \textbf{87}, 387 (1952), W. Shockley and W.~T. Read, Jr., Phys. Rev. \textbf{87}, 835 (1952).} Applications are developed in Problems~10 and~11.
+\end{example}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig13-10}
+  \caption{Electron-hole recombination through impurity recombination orbitals at $\eps_r$ inside the energy gap.}\label{fig:13.10}
+\end{figure}
+
+\section{Summary}
+
+\begin{summary}
+\item In semiconductors the electron orbitals are grouped into a valence band (completely occupied at $\tau=0$ in a pure semiconductor) and a conduction band (completely empty at $\tau=0$ in a pure semiconductor), separated by an energy gap. Electrons in the conduction band are called conduction electrons; empty orbitals in the valence band are called holes.
+\item The probability of occupancy of a band orbital with energy $\eps$ is governed by the Fermi-Dirac distribution function
+\[
+f(\eps)=\frac{1}{1+\exp[(\eps-\mu)/\tau]}.
+\]
+Here $\mu$ is the chemical potential of the electrons, called the Fermi level.
+\item The energetic location of the Fermi level in an electrically neutral semiconductor is governed by the neutrality condition
+\[
+n_e-n_h=\Delta n.
+\]
+Here $n_e$ and $n_h$ are the concentrations of conduction electrons and holes, and $\Delta n$ is the excess concentration of positively charged impurities over negatively charged impurities.
+\item A semiconductor is said to be in the classical regime when $n_e\ll n_c$ and $n_h\ll n_v$. Here
+\[
+n_{c,v}=2(m_{e,h}{}^*\tau/2\pi\hbar^2)^{3/2}
+\]
+are the quantum concentrations for electrons and holes; $m_e{}^*$ and $m_h{}^*$ are effective masses for electrons and holes. In the semiconductor literature, $n_c$ and $n_v$ are called the effective densities of states for the conduction and valence bands.
+% Source PDF 404
+\origpage{386}%
+\item In the classical regime
+\[
+\begin{aligned}
+n_e&=n_c\exp[-(\eps_c-\mu)/\tau],\\
+n_h&=n_v\exp[-(\mu-\eps_v)/\tau],
+\end{aligned}
+\]
+where $\eps_c$ and $\eps_v$ are the energies of the edges of the conduction and valence bands.
+\item The mass action law states that in the classical regime the product
+\[
+n_en_h=n_i{}^2=n_cn_v\exp(-\eps_g/\tau)
+\]
+is independent of the impurity concentration. The intrinsic concentration $n_i$ is the common value of $n_e$ and $n_h$ in an intrinsic ($=$ pure) semiconductor. The quantity
+\[
+\eps_g=\eps_c-\eps_v
+\]
+is the energy gap.
+\item A semiconductor is called $n$-type when negative charge carriers ($=$ conduction electrons) dominate; it is called $p$-type when positive charge carriers ($=$ holes) dominate. The sign of the dominant charge carriers is opposite to the sign of the dominant ionized impurities.
+\item A $p$--$n$ junction is a rectifying semiconductor structure with an internal transition from $p$-type to $n$-type. A $p$--$n$ junction contains internal electric fields even in the absence of an applied voltage. For an abrupt junction the field at the $p$--$n$ interface is
+\[
+E=\left(\frac{2e}{\epsilon}\frac{n_an_d}{n_a+n_d}[(|V|+V_{bi})-2\tau/e]\right)^{1/2}.
+\]
+Here $\epsilon$ is the permittivity, $n_a$ and $n_d$ are ionized acceptor and donor concentrations, and $|V|$ and $V_{bi}$ are the applied and the built-in reverse bias.
+\item The electric current densities due to electron and hole flow are given by
+\[
+\begin{aligned}
+\vect J_n&=e\tilde\mu_en_e\vect E+eD_e\operatorname{grad}n_e,\\
+\vect J_p&=e\tilde\mu_hn_h\vect E-eD_h\operatorname{grad}n_h.
+\end{aligned}
+\]
+Here $\tilde\mu_e$ and $\tilde\mu_h$ are the electron and hole mobilities, and
+% Source PDF 405
+\origpage{387}%
+\[
+D_e=\tilde\mu_e\tau/e,\qquad D_h=\tilde\mu_h\tau/e
+\]
+are the electron and hole diffusion coefficients.
+\end{summary}
+
+\section{Problems}
+
+\problem[Weakly Doped Semiconductor]{Weakly doped semiconductor}
+Calculate the electron and hole concentrations when the net donor concentration is small compared to the intrinsic concentration, $|\Delta n|\ll n_i$.
+
+\problem[Intrinsic Conductivity and Minimum Conductivity]{Intrinsic conductivity and minimum conductivity}
+The electrical conductivity is
+\[
+\sigma=e(n_e\tilde\mu_e+n_h\tilde\mu_h),
+\tag{99}\]
+where $\tilde\mu_e$ and $\tilde\mu_h$ are the electron and hole mobilities. For most semiconductors $\tilde\mu_e>\tilde\mu_h$. (a) Find the net ionized impurity concentration $\Delta n=n_d{}^+-n_a{}^-$ for which the conductivity is a minimum. Give a mathematical expression for this minimum conductivity. (b) By what factor is it lower than the conductivity of an intrinsic semiconductor? (c) Give numerical values at $300\unit{K}$ for Si for which the mobilities are $\tilde\mu_e=1350$ and $\tilde\mu_h=480\unit{cm^2\,V^{-1}\,s^{-1}}$, and for InSb, for which the mobilities are $\tilde\mu_e=77\,000$ and $\tilde\mu_h=750\unit{cm^2\,V^{-1}\,s^{-1}}$. Calculate missing data from Table~13.1.
+
+\problem[Resistivity and Impurity Concentration]{Resistivity and impurity concentration}
+A manufacturer specifies the resistivity $\rho=1/\sigma$ of a Ge crystal as 20 ohm cm. Take $\tilde\mu_e=3900\unit{cm^2\,V^{-1}\,s^{-1}}$ and $\tilde\mu_h=1900\unit{cm^2\,V^{-1}\,s^{-1}}$. What is the net impurity concentration a) if the crystal is $n$-type; b) if the crystal is $p$-type?
+
+\problem[Mass Action Law for High Electron Concentrations]{Mass action law for high electron concentrations}
+Derive (39), which is the form of the law of mass action when $n_e$ is no longer small compared to $n_c$.
+
+\problem[Electron and Hole Concentrations in InSb]{Electron and hole concentrations in InSb}
+Calculate $n_e$, $n_h$, and $\mu-\eps_c$ for $n$-type InSb at $300\unit{K}$, assuming $n_d{}^+=4.6\times10^{16}\unit{cm^{-3}}=n_c$. Because of the high ratio $n_v/n_c$ and the narrow energy gap, the hole concentration is not negligible under these conditions, nor is the nondegenerate approximation $n_e\ll n_c$ applicable. Use the generalized mass action law (39). Solve the transcendental equation for $n_e$ by iteration or graphically.
+
+\problem[Incomplete Ionization of Deep Impurities]{Incomplete ionization of deep impurities}
+Find the fraction of ionized donor impurities if the donor ionization energy is large enough that $\Delta\eps_d$ is larger than $\tau\log(n_c/8n_d)$ by several times $\tau$. The result explains why substances with large impurity ionization energies remain insulators, even if impure.
+
+% Source PDF 406
+\origpage{388}%
+\problem[Built-in Field for Exponential Doping Profile]{Built-in field for exponential doping profile}
+Suppose that in a $p$-type semiconductor the ionized acceptor concentration at $x=x_1$ is $n_a{}^-=n_1\ll n_v$ and falls off exponentially to a value $n_a{}^-=n_2\gg n_i$ at $x=x_2$. What is the built-in electric field in the interval $(x_1,x_2)$? Give numerical values for $n_1/n_2=10^3$ and $x_2-x_1=10^{-5}\unit{cm}$. Assume $T=300\unit{K}$. Impurity distributions such as this occur in the base region of many $n$--$p$--$n$ transistors. The built-in field aids in driving the injected electrons across the base.
+
+\problem[Einstein Relation for High Electron Concentrations]{Einstein relation for high electron concentrations}
+Use the Joyce-Dixon approximation (38) to give a series expansion of the ratio $D_e/\tilde\mu_e$ for electron concentrations approaching or exceeding $n_c$.
+
+\problem[Injection Laser]{Injection laser}
+Use the Joyce-Dixon approximation to calculate at $T=300\unit{K}$ the electron-hole pair concentration in GaAs that satisfies the inversion condition (88), assuming no ionized impurities.
+
+\problem[Minority Carrier Lifetime]{Minority carrier lifetime}
+Assume both electron and hole concentrations in a semiconductor are raised by $\delta n$ above their equilibrium values. Define a net minority carrier lifetime $t$ by $R=\delta n/t$. Give expressions for $t$ in terms of the carrier concentrations $n_e$ and $n_h$; the energy of the recombination level, as expressed by $n_e{}^*$ and $n_h{}^*$; and the time constants $t_e$ and $t_h$, in the limits of very small and very large values of $\delta n$. Under what doping conditions is $t$ independent of $\delta n$?
+
+\problem[Electron-Hole Pair Generation]{Electron-hole pair generation}
+Inside a reverse biased $p$--$n$ junction both electrons and holes have been swept out. (a) Calculate the electron-hole pair generation rate under these conditions, assuming $n_e{}^*=n_h{}^*$ and $t_e=t_h=t$. (b) Find the factor by which this generation rate is higher than the generation rate in an $n$-type semiconductor from which the holes have been swept out, but in which the electron concentration remains equal to $n_d{}^+\gg n_i$. (c) Give a numerical value for this ratio for Si with $n_d{}^+=10^{16}\unit{cm^{-3}}$.

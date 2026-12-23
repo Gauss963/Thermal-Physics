@@ -1,0 +1,6 @@
+\begin{tikzpicture}[x=0.024cm,y=-0.024cm,font=\small]
+\fill[BodyBlue!22] (127,141)--(127,97)--(329,97)--(329,141)--cycle; \fill[BodyBlue!22] (127,277)--(127,321)--(329,321)--(329,277)--cycle; \draw[profile,line width=1.2pt] (127,141)--(329,141) (127,277)--(329,277);
+\foreach \x/\y in {161/156,227/156,293/156,194/257,260/257} { \draw (\x-12,\y)--(\x+12,\y); \draw[fill=white] (\x,\y) circle [radius=.07cm]; }
+\draw (338,141)--(360,141) (338,156)--(360,156) (338,257)--(360,257) (338,277)--(360,277); \draw[->] (349,126)--(349,140); \draw[->] (349,171)--(349,157); \draw[->] (349,242)--(349,256); \draw[->] (349,292)--(349,278); \node[right] at (360,149) {$\Delta\eps_d$}; \node[right] at (360,267) {$\Delta\eps_a$};
+\node at (410,118) {$\eps=$}; \node at (457,118) {$n=$}; \foreach \y/\l in {139/c,161/d,257/a,279/v} { \node at (410,\y) {$\eps_\l$}; \node at (457,\y) {$n_\l$}; }
+\end{tikzpicture}

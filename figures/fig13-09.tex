@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=0.0145cm,y=-0.0145cm,font=\small]
+\fill[BodyBlue!22] (548,220) to[out=275,in=180] (560,238)--(698,238) to[out=0,in=240] (715,220)--cycle; \fill[BodyBlue!22] (316,423)--(510,423)--(527,408)--(704,408)--(714,500) to[out=275,in=180] (724,512)--(930,512)--(930,555)--(682,555)--(668,476)--(316,476)--cycle;
+\draw[profile,line width=1.1pt] (316,113)--(515,113) to[out=0,in=100] (527,130)--(545,225) to[out=280,in=180] (560,238)--(698,238) to[out=0,in=180] (738,203)--(928,203) (316,423)--(508,423) to[out=0,in=180] (546,391)--(694,391) to[out=0,in=97] (704,404)--(715,498) to[out=277,in=180] (727,512)--(928,512);
+\draw[dash dot] (476,220)--(928,220) (316,408)--(846,408); \draw[construction] (457,239)--(556,239) (457,391)--(546,391);
+\draw[<->] (380,115)--(380,422) node[midway,fill=white,inner sep=1pt] {$\eps_{gh}$}; \draw[<->] (465,240)--(465,390) node[midway,fill=white,inner sep=1pt] {$\eps_{gl}$}; \draw[<->] (827,221)--(827,407) node[midway,fill=white,inner sep=1pt] {$eV$}; \node[right] at (928,222) {$\mu_n$}; \node[left] at (316,408) {$\mu_p$};
+\draw[second] (789,184)--(575,184) arc[start angle=90,end angle=270,radius=.1cm]--(606,197.8); \draw[second,->] (606,197.8) to[out=0,in=90] (622,212)--(622,222); \fill (789,184) circle [radius=.06cm] (622,228) circle [radius=.06cm]; \node[above] at (687,182) {Electron flow};
+\draw[->] (622,232)--(622,390); \draw[decorate,decoration={snake,amplitude=3.5pt,segment length=9pt,post length=4pt},->] (622,310)--(718,310); \node[right] at (718,310) {$\hbar\omega$};
+\draw[second] (465,438)--(675,438) arc[start angle=-90,end angle=90,radius=.0798cm]--(640,427); \draw[second,->] (640,427) to[out=180,in=270] (622,412)--(622,405); \draw[fill=white] (462,438) circle [radius=.06cm] (622,398) circle [radius=.06cm]; \node[below] at (576,440) {Hole flow};
+\end{tikzpicture}

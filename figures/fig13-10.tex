@@ -1,0 +1,6 @@
+\begin{tikzpicture}[x=0.023cm,y=-0.023cm,font=\small]
+\fill[BodyBlue!22] (146,498)--(146,449)--(413,449)--(413,498)--cycle; \fill[BodyBlue!22] (146,700)--(146,752)--(413,752)--(413,700)--cycle; \draw[profile,line width=1.1pt] (146,498)--(413,498) (146,700)--(413,700); \draw[dashed] (358,632)--(413,632);
+\foreach \x in {218,258,298,338} \draw (\x-13,632)--(\x+13,632); \draw[->] (218,492)--(218,628) node[midway,right] {$t_e$}; \draw[->] (258,632)--(258,496) node[midway,right] {$t_e'$}; \draw[->] (298,632)--(298,702) node[midway,right] {$t_h$}; \draw[->] (338,706)--(338,636) node[midway,right] {$t_h'$};
+\foreach \x/\y in {218/492,258/632,298/632,338/706} \fill (\x,\y) circle [radius=.07cm]; \foreach \x/\y in {218/632,258/492,298/706,338/632} \draw[fill=white] (\x,\y) circle [radius=.07cm];
+\node[right] at (413,498) {$\eps_c$}; \node[right] at (413,632) {$\eps_r$}; \node[right] at (413,700) {$\eps_v$};
+\end{tikzpicture}
