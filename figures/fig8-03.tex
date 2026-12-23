@@ -1,0 +1,23 @@
+\begin{tikzpicture}[font=\small,x=1cm,y=1cm]
+\draw[box body] (0,7.2) rectangle (2.6,8.5) node[midway] {$\tau_h$};
+\draw[box body] (0,-.6) rectangle (2.6,.7) node[midway] {$\tau_l$};
+\draw[box body] (.35,2.6) rectangle (2.25,5.2);
+% heat path with the two resistances
+\foreach \a/\b in {6.45/7.2,5.2/5.95}{\draw[profile] (.95,\a)--(.95,\b) (1.65,\a)--(1.65,\b); \draw[->] (1.3,\b-.08)--(1.3,\a+.08);}
+\draw[Guide] (.95,6.45) to[bend left=30] (1.3,6.45) to[bend right=30] (1.65,6.45) (.95,5.95) to[bend left=30] (1.3,5.95) to[bend right=30] (1.65,5.95);
+\foreach \a/\b in {1.85/2.6,.7/1.4}{\draw[profile] (1.1,\a)--(1.1,\b) (1.5,\a)--(1.5,\b); \draw[->] (1.3,\b-.08)--(1.3,\a+.08);}
+\draw[Guide] (1.1,1.85) to[bend left=30] (1.3,1.85) to[bend right=30] (1.5,1.85) (1.1,1.4) to[bend left=30] (1.3,1.4) to[bend right=30] (1.5,1.4);
+\node[fill=white,inner sep=1pt] at (1.3,6.2) {Thermal resistance}; \node[fill=white,inner sep=1pt] at (1.3,1.62) {Thermal resistance};
+% bypass
+\draw[second,double=ForceRed!12,double distance=3pt] (.95,6.9)--(.1,6.9) to[out=180,in=90] (-.35,6.4)--(-.35,1.45) to[out=270,in=180] (.1,1.0)--(1.1,1.0);
+\draw[->] (-.7,4.6)--(-.7,3.6); \node[left,align=right] at (-.75,4.1) {Heat\\ bypass};
+% work and friction
+\draw[draw=FieldTeal,line width=.95pt,fill=FieldTeal!12] (2.25,4.55)--(4.1,4.55)--(4.1,4.75)--(4.45,4.4)--(4.1,4.05)--(4.1,4.25)--(2.25,4.25); \node[right] at (4.5,4.4) {Net work};
+\draw[draw=FieldTeal,double=FieldTeal!12,double distance=5pt,line width=.8pt] (2.25,4.05)--(2.75,4.05) arc[start angle=90,end angle=-90,radius=.3]--(2.25,3.45);
+\draw[->] (2.95,3.45)--(2.45,3.45); \node[right] at (3.2,3.4) {Friction loss};
+% expansion into a vacuum
+\draw[profile] (4.1,6.2) rectangle (6.1,7.5) (5.1,6.2)--(5.1,7.5);
+\foreach \x/\y/\a in {4.4/7.2/40,4.8/7.3/200,4.35/6.75/80,4.75/6.85/-30,4.45/6.4/110,4.85/6.45/170}{\draw[-{Latex[length=1.1mm]},thin] (\x,\y)--++(\a:.24); \fill[ForceRed] (\x,\y) circle (1.2pt);}
+\draw[->] (4.95,6.65)--(5.5,6.65); \node[below,align=center] at (5.1,6.15) {Irreversible expansion\\ without work or heat};
+\draw[->,thin] (4.1,6.2)--(1.5,4.3);
+\end{tikzpicture}

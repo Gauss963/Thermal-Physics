@@ -1,0 +1,662 @@
+% Source PDF 243
+\chapter{Heat and Work}
+\origpage{225}%
+\chaptertoc
+
+% Source PDF 244
+\origpage{226}%
+{\small\noindent\emph{Note}: In (and only in) the discussion of energy conversion devices that operate in cycles, we shall define all energy, entropy, and heat transfers as positive, whether the flow is into or out of the device. This convention avoids needless difficulties with algebraic signs. The term ``reversible'' includes processes for which the combined entropy of the interacting systems remains constant.\par}
+
+% Source PDF 245
+\section{Energy and Entropy Transfer: Definition of Heat and Work}
+\origpage{227}%
+
+Heat and work are two different forms of energy transfer. Heat is the transfer of energy to a system by thermal contact with a reservoir. Work is the transfer of energy to a system by a change in the external parameters that describe the system. The parameters may include volume, magnetic field, electric field, or gravitational potential. The reason we distinguish heat from work will be clear when we discuss energy conversion processes.
+
+The most important physical process in a modern energy-intensive civilization is the conversion of heat into work. The Industrial Revolution was made possible by the steam engine, which converts heat to work. The internal combustion engine, which seems to dominate man as much as it serves him, is a device to convert heat to work. The problem of understanding the limitations of the steam engine gave rise to much of the development of thermodynamics. Energy conversion remains one of the central applications of thermal physics because most electrical energy is generated from heat.
+
+The fundamental difference between heat and work is the difference in the entropy transfer. Consider the energy transfer $dU$ from a reservoir to a system with which the reservoir is in thermal contact at temperature $\tau$; an entropy transfer $d\sigma=dU/\tau$ accompanies the energy transfer, according to the argument of Chapter~2. This energy transfer is what we defined above as heat, and we see it is accompanied by entropy transfer. Work, being energy transfer by a change in external parameters---such as the position of a piston---does not transfer any entropy to the system. There is no place for entropy to come from when only work is performed or transferred.
+
+However, we must be careful: the total energy of two systems brought into contact is conserved, but their total entropy is not necessarily conserved and may increase. The entropy transfer between two systems in thermal contact is well defined only if the entropy of one system increases by as much as the entropy of the other decreases. Let us restrict ourselves for the present to reversible processes such that the combined entropy of the interacting systems remains constant. Later we will generalize the discussion to irreversible processes which are processes in which the total entropy of the two systems increases, as in the heat flow example in Chapter~2.
+
+% Source PDF 246
+\origpage{228}%
+We can give a quantitative expression to the distinction between heat and work. Let $dU$ be the energy change of a system during a reversible process; $d\sigma$ is the entropy change, and $\tau$ is the temperature. We define
+\[
+\dbar Q\equiv\tau d\sigma
+\tag{1}\]
+as the heat received by the system in the process. By the principle of conservation of energy,
+\[
+dU=\dbar W+\dbar Q,
+\tag{2}\]
+which says that the energy change is caused partly by work done on the system and partly by heat added to the system from the reservoir. Then
+\[
+\dbar W=dU-\dbar Q=dU-\tau d\sigma
+\tag{3}\]
+is the work performed on the system in the reversible process. Our reasons for designating heat and work by $\dbar Q$ and $\dbar W$ rather than $dQ$ and $dW$ are explained below. For $d\sigma=0$, we have pure work; for $dU=\tau d\sigma$, pure heat.
+
+\section{Heat Engines: Conversion of Heat into Work}
+
+\runin[Carnot Inequality]{Carnot inequality}
+Heat and work have different roles in energy conversion processes because of the difference in entropy transfer. Consider two consequences of the difference:
+
+(a) All types of work are freely convertible into mechanical work and into each other, because the entropy transfer is zero. An ideal electrical motor, without mechanical friction or electrical resistance, is a device to convert electrical work into mechanical work. An ideal electrical generator converts mechanical work into electrical work. Because all forms of work are freely convertible, they are thermodynamically equivalent to each other and, in particular, equivalent to mechanical work. The term work denotes all types of work.
+
+(b) Work can be completely converted into heat, but the inverse is not true: heat cannot be completely converted into work. Entropy enters the system with the heat, but does not leave the system with the work. A device that generates work from heat must necessarily strip the entropy from the heat that has been converted to work. The entropy removed from the converted input heat cannot be permitted to pile up inside the device indefinitely; this entropy must ultimately be removed from the device. The only way to do this is to provide more
+% Source PDF 247
+\origpage{229}%
+input heat than the amount converted to work, and to eject the excess input heat as waste heat, at a temperature lower than that of the input heat (Figure~8.1). Because $\dbar Q/d\sigma=\tau$, the reversible heat transfer accompanying one unit of entropy is given by the temperature at which the heat is transferred. It follows that only part of the input heat need be ejected at the lower temperature to carry away all the entropy of the input heat. Only the difference between input and output heat can be converted to work. To prevent the accumulation of entropy there must be some output heat; therefore it is impossible to convert all the input heat to work!
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig8-01}
+  \caption{Entropy and energy flow in any continuously operating reversible device generating work from heat. The entropy outflow must equal the entropy inflow.}\label{fig:8.1}
+\end{figure}
+
+A prohibition against unlimited entropy accumulation in a device does not mean entropy cannot accumulate temporarily, provided that it is ultimately removed. Many practical energy-conversion devices operate in cycles, and the
+% Source PDF 248
+\origpage{230}%
+entropy contained in the device varies periodically with time. Such a cyclic device is called a \textbf{heat engine}. The internal combustion engine is an example: The entropy contained in each cylinder is at a minimum near the beginning of the intake stroke and a maximum near the beginning of the exhaust stroke. There is a value of the entropy content to which the device returns cyclically; the entropy does not pile up indefinitely.
+
+What fraction of the input heat $Q_h$ taken in during one cycle at the fixed higher temperature $\tau_h$ can be converted into work? The input entropy associated with the input heat is $\sigma_h=Q_h/\tau_h$. To avoid confusing signs, we define in this discussion all energy, heat, and entropy flows as positive whether the flow is into or out of the system, rather than following the usual convention according to which a flow is positive into the system and negative out of the system. If $Q_l$ is the waste heat leaving the system per cycle at the fixed lower temperature $\tau_l$, the output entropy per cycle is $\sigma_l=Q_l/\tau_l$. In a reversible process this output entropy is equal to the input entropy:
+\[
+\sigma_l=\sigma_h\qquad\text{or}\qquad Q_l/\tau_l=Q_h/\tau_h,
+\tag{4}\]
+so that
+\[
+Q_l=(\tau_l/\tau_h)Q_h.
+\tag{5}\]
+The work generated during one cycle of a reversible process is the difference between the heat added and the waste heat extracted:
+\[
+W=Q_h-Q_l=[1-(\tau_l/\tau_h)]Q_h=\frac{\tau_h-\tau_l}{\tau_h}Q_h.
+\tag{6}\]
+
+The ratio of the work generated to the heat added in the reversible process is called the \textbf{Carnot efficiency}:
+\[
+\boxed{\eta_C\equiv\left(\frac{W}{Q_h}\right)_{\mathrm{rev}}=\frac{\tau_h-\tau_l}{\tau_h}=\frac{T_h-T_l}{T_h}.}
+\tag{7}\]
+This quantity is named in honor of Sadi Carnot, who derived it in 1824. It was a remarkable feat: the concept of entropy had not yet been invented, and Carnot's derivation preceded by some 15 years the recognition that heat is a form of energy.
+
+The Carnot efficiency is the highest possible value of the \textbf{energy conversion efficiency} $\eta=W/Q_h$, the output work per unit of input heat, in any cyclic heat
+% Source PDF 249
+\origpage{231}%
+engine that operates between the temperatures $\tau_h$ and $\tau_l$. Actual heat engines have lower efficiencies because the processes taking place within the device are not perfectly reversible. Entropy will be generated inside the device by irreversible processes. The energy-entropy flow diagram is modified as in Figure~8.2. We now have three inequalities
+\[
+\sigma_l\ge\sigma_h;
+\tag{8}\]
+\[
+Q_l\ge Q_h(\tau_l/\tau_h);
+\tag{9}\]
+\[
+W=Q_h-Q_l\le\frac{\tau_h-\tau_l}{\tau_h}Q_h=\eta_CQ_h.
+\tag{10}\]
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig8-02}
+  \caption{Entropy and energy flow in a real heat engine containing irreversibilities that generate new entropy inside the device. The entropy outflow at the lower temperature is larger than the entropy inflow at the higher temperature.}\label{fig:8.2}
+\end{figure}
+
+% Source PDF 250
+\origpage{232}%
+The actual energy conversion efficiency $\eta$ obeys the \textbf{Carnot inequality}
+\[
+\boxed{\eta=W/Q_h\le1-(\tau_l/\tau_h)\equiv\eta_C.}
+\tag{11}\]
+We can have $\eta=\eta_C$ only in the limit of reversible operation of a device that takes in heat at $\tau_h$ and ejects heat at $\tau_l$.
+
+The Carnot inequality is the basic limitation on any heat engine that operates in a cyclic process. The result tells us that it is impossible to convert all input heat into work. For a given temperature ratio $\tau_h/\tau_l$ the highest conversion efficiency is obtained under reversible operation. The limiting efficiency increases with increasing $\tau_h/\tau_l$, but we attain 100 percent efficiency only when $\tau_h/\tau_l\to\infty$.
+
+The low-temperature waste heat of any heat engine must ultimately be ejected into the environment, so that $\tau_l$ cannot be below the environmental temperature, usually about $300\unit{K}$. High efficiency requires an input temperature $T_h$ high compared to $300\unit{K}$. The usable temperatures in practice are unfortunately limited by various materials constraints. In power plant steam turbines, which are expected to operate continuously for years, the upper temperature is currently limited to about $600\unit{K}$ by problems with the strength and corrosion of steel. With $T_l=300\unit{K}$ and $T_h=600\unit{K}$, the Carnot efficiency is $\eta_C=\half$, or 50 percent. Losses caused by unavoidable irreversibilities reduce this efficiency typically to about 40 percent. To obtain higher efficiencies is a problem in high temperature metallurgy.
+
+\runin[Sources of Irreversibility]{Sources of irreversibility}
+Figure~8.3 illustrates several common sources of irreversibility:
+
+\begin{enumerate}[label=(\alph*)]
+\item Part of the input heat $Q_h$ may flow directly to the low temperature, bypassing the actual energy conversion process, as in the heat flow into the cylinder walls during the combustion cycle of the internal combustion engine.
+\item Part of the temperature difference $\tau_h-\tau_l$ may not be available as temperature difference in the actual energy conversion process, because of the temperature drop across thermal resistances in the path of the heat flow.
+\item Part of the work generated may be converted back to heat by mechanical friction.
+\item Gas may expand irreversibly without doing work, as in the irreversible expansion of an ideal gas into a vacuum.
+\end{enumerate}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig8-03}
+  \caption{Four sources of irreversibility in heat engines: heat flow bypassing the energy conversion process, thermal resistance in the path of the heat flow, frictional losses, and entropy generation during irreversible expansions.}\label{fig:8.3}
+\end{figure}
+
+% Source PDF 251
+\subsection{Refrigerators}
+\origpage{233}%
+
+Refrigerators are heat engines in reverse. Refrigerators consume work to move heat from a low temperature $\tau_l$ to a higher temperature $\tau_h$. Consider the energy-entropy flow diagram of a reversible heat engine in Figure~8.1. Because no entropy is generated inside the device, its operation can be reversed, with an exact reversal of the energy and entropy flows. Equations (4) through (6) remain valid for the reversed flows.
+
+% Source PDF 252
+\origpage{234}%
+The energy ratio of interest in a refrigerator is not the energy conversion efficiency (7), but the ratio $\gamma\equiv Q_l/W$ of the heat extracted at the low temperature to the work consumed. This ratio is called the \textbf{coefficient of refrigerator performance}; its limiting value in reversible operation is called the \textbf{Carnot coefficient} of refrigerator performance, denoted by $\gamma_C$. Do not confuse $\gamma=Q_l/W$ with $\eta\equiv W/Q_h$ for the energy conversion efficiency of a heat engine; although $\eta\le1$ always, $\gamma$ can be $>1$ or $<1$. From Eq.~(5) and $W=Q_h-Q_l$, the work consumed is
+\[
+W=Q_h-Q_l=\frac{\tau_h-\tau_l}{\tau_l}Q_l.
+\tag{12}\]
+The Carnot coefficient of refrigerator performance is
+\[
+\boxed{\gamma_C=\left(\frac{Q_l}{W}\right)_{\mathrm{rev}}=\frac{\tau_l}{\tau_h-\tau_l}=\frac{T_l}{T_h-T_l}.}
+\tag{13}\]
+This ratio can be larger or smaller than unity.
+
+Actual refrigerators, like actual heat engines, always contain irreversibilities that generate entropy inside the device. In a refrigerator this excess entropy is ejected at the higher temperature, as in the energy-entropy flow diagram of Figure~8.4. With the convention that all energy and entropy flows are positive, we now have
+\[
+\sigma_h\ge\sigma_l,
+\tag{14}\]
+in place of (8). Further,
+\[
+Q_h\ge(\tau_h/\tau_l)Q_l,
+\tag{15}\]
+and
+\[
+W=Q_h-Q_l\ge[(\tau_h/\tau_l)-1]Q_l=\frac{\tau_h-\tau_l}{\tau_l}Q_l=Q_l/\gamma_C,
+\tag{16}\]
+so that
+\[
+\boxed{\gamma=Q_l/W\le\gamma_C.}
+\tag{17}\]
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig8-04}
+  \caption{Entropy and energy flow in a refrigerator.}\label{fig:8.4}
+\end{figure}
+
+% Source PDF 253
+\origpage{235}%
+The Carnot coefficient $\gamma_C$ is an upper limit to the actual coefficient of refrigerator performance $\gamma$, just as the Carnot efficiency $\eta_C$ is an upper limit to the actual energy conversion efficiency $\eta$ of a heat engine.
+
+Both heat engines and refrigerators are subject to restrictions imposed by the law of increase of entropy, but the device design problems are totally different. In particular, the design of refrigerators to operate at the temperature of liquid helium or below is a challenging problem in thermal physics (Chapter~12).
+
+\subsection{Air Conditioners and Heat Pumps}
+
+Air conditioners are refrigerators that cool the inside of a building or an automobile; the heat is ejected to the outside environment. If we interchange the inside and outside connections, an air conditioner can be used to heat a building during the winter. Such a device is called a \textbf{heat pump}. If $\tau_h-\tau_l\ll\tau_h$ a heat
+% Source PDF 254
+\origpage{236}%
+pump can heat the building with a lower consumption of energy than by direct heating (Problem~1).
+
+The limitations on the use of heat pumps are largely economical. They are much more costly to install and to maintain than are simple heaters or furnaces. Heat pumps make economic sense primarily in climatic conditions in which air conditioning is required anyway.
+
+\subsection{Carnot Cycle}
+
+The derivation of the Carnot energy conversion efficiency and of the Carnot coefficient of refrigerator performance made no statement about how to realize a process by which work is generated from heat, or about how refrigeration is achieved. The simplest and best known such process is the \textbf{Carnot cycle}. In the Carnot cycle a gas---or another working substance---is expanded and compressed in four stages, two isothermal and two isentropic, as in Figure~8.5. At point 1 the gas has the temperature $\tau_h$ and the entropy $\sigma_L$. The gas is expanded at constant $\tau$ until the entropy has increased to the value $\sigma_H$, at point 2. In the second stage the gas is further expanded, now at constant $\sigma$, until the temperature has dropped to the value $\tau_l$, at point 3. The gas is compressed isothermally to point 4 and then compressed isentropically to the original state 1. We write $\sigma_L$ and $\sigma_H$ for the low and high values of the entropy \emph{contained in the working substance}, to distinguish these values from $\sigma_l$ and $\sigma_h$, which are the entropy \emph{flows} per cycle at the low and high temperatures $\tau_l$ and $\tau_h$. For the Carnot cycle, $\sigma_l=\sigma_h=\sigma_H-\sigma_L$.
+
+The work done by the system in one cycle is the area of the rectangle in Figure~8.5:
+\[
+W=(\tau_h-\tau_l)(\sigma_H-\sigma_L),
+\tag{18}\]
+which follows from
+\[
+\oint dU=0=\oint\tau d\sigma-\oint pdV,
+\]
+where $\oint pdV$ is the work done by the system in one cycle. The heat taken up at $\tau=\tau_h$ during the first phase is
+\[
+Q_h=\tau_h(\sigma_H-\sigma_L).
+\tag{19}\]
+We combine (18) and (19) to obtain the Carnot efficiency $\eta_C$. Any process described by Figure~8.5 is called a Carnot cycle, regardless of the working substance.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig8-05}
+  \caption{A Carnot cycle, for the conversion of heat into work, illustrated as a plot of entropy versus temperature, for an arbitrary working substance. The cycle consists of two expansion phases ($1\to2$ and $2\to3$) and two compression phases ($3\to4$ and $4\to1$). One of the expansion and one of the compression phases are isothermal ($1\to2$ and $3\to4$), and one phase of each kind is isentropic ($2\to3$ and $4\to1$). The net work done is the area of the loop. The heat consumed at $\tau_h$ is the area surrounded by the broken line.}\label{fig:8.5}
+\end{figure}
+
+% Source PDF 255
+\origpage{237}%
+The Carnot cycle is a point of reference to indicate what could in principle be done, rather than what in fact is done. All energy conversion cycles need a high temperature input and a low temperature output of heat, but often the heat inputs and outputs are not well-defined reservoirs at constant temperatures. Even where such reservoirs exist, as in steam turbines, there is invariably a temperature difference present between the working substance and the reservoirs. The heating and cooling processes are never truly reversible.
+
+\begin{example}[Carnot Cycle for an Ideal Gas]{Carnot cycle for an ideal gas}
+We carry an ideal monatomic gas through a Carnot cycle. Initially the gas occupies a volume $V_1$ and is in thermal equilibrium with a reservoir $\res_h$ at the high temperature $\tau_h$. The gas is expanded isothermally to the volume
+% Source PDF 256
+\origpage{238}%
+$V_2$, as in Figure~8.6a. In the process the gas absorbs the heat $Q_h$ from $\res_h$ and delivers it as work $W_{12}$ to an external mechanical system connected to the piston. For an ideal gas the heat absorbed from the reservoir is
+\[
+Q_h=W_{12}=\int pdV=N\tau_h\int dV/V=N\tau_h\log(V_2/V_1).
+\tag{20}\]
+This work is indicated by the area labeled ``12.'' Next, the gas is disconnected from $\res_h$ and further expanded, now isentropically, until the temperature has dropped to the low temperature $\tau_l$. In the process the additional work
+\[
+W_{23}=U(\tau_h)-U(\tau_l)=\tfrac32N(\tau_h-\tau_l)
+\tag{21}\]
+is delivered by the gas. The volume $V_3$ at the end of the isentropic expansion is related to $V_2$ by
+\[
+\tau_lV_3{}^{2/3}=\tau_hV_2{}^{2/3},\qquad\text{or}\qquad V_3/V_2=(\tau_h/\tau_l)^{3/2},
+\tag{22}\]
+from (6.63). After point 3 the gas is brought into contact with a temperature reservoir $\res_l$ at the temperature $\tau_l$, and then compressed isothermally (Figure~8.6b) to the volume $V_4$ chosen to satisfy
+\[
+V_4/V_1=(\tau_h/\tau_l)^{3/2}=V_3/V_2,
+\tag{23}\]
+so that $V_3/V_4=V_2/V_1$. To accomplish this compression, the work
+\[
+W_{34}=N\tau_l\log(V_3/V_4)=N\tau_l\log(V_2/V_1)
+\tag{24}\]
+must be done on the gas. This work is ejected to $\res_l$ as heat:
+\[
+Q_l=W_{34}.
+\tag{25}\]
+Finally, the gas is disconnected from $\res_l$ and recompressed isentropically until its temperature has risen to the initial temperature $\tau_h$. Because of the choice (23) of $V_4$, the gas volume at this point has returned to its initial value $V_1$, and the cycle is completed. In this last stage the work
+\[
+W_{41}=\tfrac32N(\tau_h-\tau_l)
+\tag{26}\]
+is performed on the gas; this cancels the work $W_{23}$ done by the gas during the isentropic expansion $2\to3$, by (21).
+
+The net work delivered by the gas during the cycle is given by the difference in shaded areas in Figures~8.6a and~8.6b, which is the enclosed area in Figure~8.6c. The isentropic curves in the $p$--$V$ diagram are steeper than the isothermal curves, so that the area of the
+% Source PDF 257
+\origpage{239}%
+% Source PDF 258
+\origpage{240}%
+loop is finite and is equal to the area of the rectangle in Figure~8.5. We have
+\[
+\begin{aligned}
+W&=W_{12}+W_{23}-W_{34}-W_{41}=W_{12}-W_{34}\\
+&=N(\tau_h-\tau_l)\log(V_2/V_1).
+\end{aligned}
+\tag{27}\]
+The heat absorbed from $\res_h$ was given in (20), so that $W/Q_h=(\tau_h-\tau_l)/\tau_h$, which is just the Carnot relation (7).
+\end{example}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig8-06}
+  \caption{The Carnot cycle for an ideal gas, as a $p$-$V$ plot. An ideal gas is expanded and recompressed in four stages. Two of them are isothermal, at the temperature $\tau_h$ and $\tau_l$ ($\tau_h>\tau_l$). Two of them are isentropic, from $\tau_h$ to $\tau_l$, and back. The shaded areas show (a) the work done during the two expansion stages, (b) the work done during the two compression stages, and (c) the net work done during the cycle.}\label{fig:8.6}
+\end{figure}
+
+\subsection{Energy Conversion and the Second Law of Thermodynamics}
+
+The Carnot limits on the conversion of heat into work and on the performance of refrigerators are direct consequences of the law of increase of entropy. The second law of thermodynamics usually is formulated without mention of entropy. We stated the classical Kelvin-Planck formulation in Chapter~2: ``It is impossible for any cyclic process to occur whose sole effect is the extraction of heat from a reservoir and the performance of an equivalent amount of work.''
+
+All reversible energy conversion devices that operate between the same temperatures have the same energy conversion efficiency $\eta=W/Q_h$. Were this not so, we could combine two reversible devices with different efficiencies, $\eta_1<\eta_2$, in such a way (Figure~8.7) that device 1 with the lower efficiency is operated in reverse as a refrigerator that moves not only the entire waste heat $Q_{l2}$ from the more efficient device 2 back to the higher temperature $\tau_h$, but an additional amount $Q(\text{in})$ of heat as well. The overall result would be the conversion of the heat $Q(\text{in})$ to work $W(\text{out})$, without any net waste heat. This would require the annihilation of entropy and would violate the law of increase of entropy.
+
+Now that we have established that all reversible devices that operate between the same temperatures have the same energy conversion efficiency, it is sufficient to calculate this efficiency for any particular device to find the common value. The Carnot cycle device leads to $\eta_C=(\tau_h-\tau_l)/\tau_h$ for the common value.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig8-07}
+  \caption{If two different reversible energy conversion devices operating between the same temperatures $\tau_h$ and $\tau_l$ could have different energy conversion efficiencies ($\eta_2>\eta_1$), it would be possible to combine them into a single device with 100 pct efficiency by using the less efficient device 1 as a refrigerator that moves not only the entire waste heat $Q_{l2}$ of the more efficient device 2 back to the higher temperature, but an additional amount $Q(\text{in})$ of heat as well. This additional heat would then be completely converted to work.}\label{fig:8.7}
+\end{figure}
+
+\subsection{Path Dependence of Heat and Work}
+
+We have carefully used the words heat and work to characterize energy transfer processes, and not to characterize properties of the system itself. It is not meaningful to speak of the heat content or of the work content of a system. We look at the Carnot cycle once more: Around a closed loop in the $p$--$V$ plane, a net amount of work is generated by the system, and a net amount of heat is consumed. But the system---on being taken once around the loop---is returned to precisely the initial condition; no property of the system has changed. This means that there cannot exist two functions $Q(\sigma,V)$ and $W(\sigma,V)$
+% Source PDF 259
+\origpage{241}%
+such that the heat $Q_{ab}$ and the work $W_{ab}$ required to carry the system from a state $(\sigma_a,V_a)$ to a state $(\sigma_b,V_b)$ are given by the differences in $Q$ and $W$:
+\[
+Q_{ab}\overset{?}{=}Q(\sigma_b,V_b)-Q(\sigma_a,V_a);\qquad W_{ab}\overset{?}{=}W(\sigma_b,V_b)-W(\sigma_a,V_a).
+\]
+If such functions existed, the net transfers of heat and of work around a closed loop necessarily would be zero, and we have shown that the transfers are not zero.
+
+The transfers of heat and work between state (a) and state (b) depend on the path taken between the two states. This path-dependence is expressed when we say that heat and work are not state functions. Unlike temperature, entropy, and free energy, heat and work are not intrinsic attributes of the system. The increments $\dbar Q$ and $\dbar W$ that we introduced in (1) and (2) cannot be differentials
+% Source PDF 260
+\origpage{242}%
+of mathematical functions $Q(\sigma,V)$ and $W(\sigma,V)$. For this reason we designated the increments by $\dbar Q$ and $\dbar W$, rather than by $dQ$ and $dW$. Without the path dependence of heat and work there would not exist cyclical processes that permit the generation of work from heat.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig8-08}
+  \caption{Two irreversible processes in which mechanical or electrical potential energy is used to heat a system.}\label{fig:8.8}
+\end{figure}
+
+\subsection{Irreversible Work}
+
+We consider the energy transfer processes of Figure~8.8. In each process $\sys_1$ is a purely mechanical or electrical system that delivers pure work with zero entropy change. The energy transferred to $\sys_2$ is converted to heat, either by mechanical friction or by electrical resistance. The final state of $\sys_2$ is the same as if the energy had been added as heat in the first place. The entropy of $\sys_2$ is increased by $d\sigma_2=dU_2/\tau$. This entropy is newly created entropy. Processes in which new entropy is created are irreversible because there is no way to reverse the process in order to destroy the newly created entropy. If newly created entropy arises by the conversion of work to heat, we say that irreversible work has been performed.
+
+If we look only at the net change in a system, there is no way to tell whether the process that led to this change was reversible or irreversible. For a change $dU$ in energy and $d\sigma$ in entropy, we can define a reversible heat $\dbar Q_{\mathrm{rev}}$ and a reversible work $\dbar W_{\mathrm{rev}}$ as the amount of heat and work that would accomplish this change in a reversible process. If part of the work done on the system is irreversible, the actual work required to accomplish a given change is larger
+% Source PDF 261
+\origpage{243}%
+than the reversible work,
+\[
+\dbar W_{\mathrm{irrev}}>\dbar W_{\mathrm{rev}}.
+\tag{28}\]
+By conservation of energy
+\[
+dU=\dbar W_{\mathrm{irrev}}+\dbar Q_{\mathrm{irrev}}=\dbar W_{\mathrm{rev}}+\dbar Q_{\mathrm{rev}},
+\]
+so that
+\[
+\dbar Q_{\mathrm{irrev}}<\dbar Q_{\mathrm{rev}}.
+\tag{29}\]
+The actual heat transferred in the irreversible process must be less than the reversible heat.
+
+\begin{example}[Sudden Expansion of an Ideal Gas]{Sudden expansion of an ideal gas}
+As an example of an irreversible process we consider once more the sudden expansion of an ideal gas into a vacuum. Neither heat nor work is transferred, so that $dU=0$ and $d\tau=0$. The final state is identical with the state that results from a reversible isothermal expansion with the gas in thermal equilibrium with a reservoir. The work $W_{\mathrm{rev}}$ done on the gas in the reversible expansion from volume $V_1$ to $V_2$ is, from (6.57),
+\[
+W_{\mathrm{rev}}=-N\tau\log(V_2/V_1).
+\tag{30}\]
+The work done on the gas is negative; the gas does positive work on the piston in an amount equal to the heat transfer into the system:
+\[
+Q_{\mathrm{rev}}=-W_{\mathrm{rev}}>0;\qquad W_{\mathrm{rev}}<0.
+\tag{31}\]
+The entropy change is equal to $Q_{\mathrm{rev}}/\tau$, or
+\[
+\sigma_2-\sigma_1=-W_{\mathrm{rev}}/\tau=N\log(V_2/V_1).
+\tag{32}\]
+In the irreversible process of expansion into the vacuum this entropy is newly created entropy because neither heat nor work flows into the system from the outside: $W_{\mathrm{irrev}}=Q_{\mathrm{irrev}}=0$. From (31) we obtain
+\[
+W_{\mathrm{irrev}}>W_{\mathrm{rev}},\qquad Q_{\mathrm{irrev}}<Q_{\mathrm{rev}},
+\tag{33}\]
+in agreement with (28) and (29).
+\end{example}
+
+% Source PDF 262
+\origpage{244}%
+In our discussion of irreversible work we assumed that the new entropy is created inside the system during the delivery of work to the system by other systems. This is not the only source of irreversibility in energy transfer. Pure heat transfer, not involving any work, is irreversible if it takes place between two systems having different temperatures. We worked out an example in Chapter~2. In this process heat is transferred from a system at $\tau_1$ to a system at the lower temperature $\tau_2$. We have
+\[
+dU_1=\dbar Q_1=\tau_1\,d\sigma_1;\qquad dU_2=\dbar Q_2=\tau_2\,d\sigma_2;\qquad\dbar Q_1+\dbar Q_2=0.
+\tag{34}\]
+The newly created entropy is
+\[
+\begin{aligned}
+d\sigma_{\mathrm{irr}}&=(d\sigma_1+d\sigma_2)=\dbar Q_1/\tau_1+\dbar Q_2/\tau_2\\
+&=(1/\tau_1-1/\tau_2)\dbar Q_1=\frac{\tau_2-\tau_1}{\tau_1\tau_2}\,\dbar Q_1.
+\end{aligned}
+\tag{35}\]
+The heat flow is from high to low temperature: $\dbar Q_1$ is negative; $\tau_2-\tau_1$ is negative, so that $d\sigma_{\mathrm{irr}}>0$.
+
+The energy transfer between two systems with different temperatures need not be irreversible if only work but no heat is transferred (Figure~8.9).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig8-09}
+  \caption{Systems between which only work but no heat is transferred need not be at the same temperature for the process to be reversible.}\label{fig:8.9}
+\end{figure}
+
+All actual energy transfer processes are invariably somewhat irreversible, but reversible processes remain the backbone of the theory of thermal physics. They constitute a natural limit, which is the equilibrium limit of vanishing entropy generation. We shall assume hereafter that the words heat and work, without a further qualifier, refer to reversible processes.
+
+% Source PDF 263
+\section{Heat and Work at Constant Temperature or Constant Pressure}
+\origpage{245}%
+
+\runin[Isothermal Work]{Isothermal work}
+We show that the total work performed on a system in a reversible isothermal process is equal to the increase in the Helmholtz free energy $F=U-\tau\sigma$ of the system. For a reversible process $\dbar Q=\tau d\sigma=d(\tau\sigma)$, because $d\tau=0$, so that
+\[
+\dbar W=dU-\dbar Q=dU-d(\tau\sigma)=dF.
+\tag{36}\]
+Thus in such processes the Helmholtz free energy is the natural energetic function, more appropriate than the energy $U$. When we treat an isothermal process in terms of the Helmholtz free energy, we automatically include the additional work that is required to make up for the heat transfer from the system to the reservoir. Often the heat transfer is the major part of the work: for the ideal gas the energy $U$ does not change in an isothermal process, and the work done is equal to the heat transfer.
+
+\runin[Isobaric Heat and Work]{Isobaric heat and work}
+Many energy transfer processes---isothermal or not---take place at constant pressure, particularly those processes that take place in systems open to the atmosphere. A process at constant pressure is said to be an \textbf{isobaric process}. A simple example is the boiling of a liquid as in Figure~8.10,
+% Source PDF 264
+\origpage{246}%
+where the pressure on the piston is the external atmospheric pressure. If the system changes its volume by $dV$, the work $-pdV=-d(pV)$ is part of the total work done on the system. If positive, this work is provided by the environment and is in this sense ``free.'' If negative, the work is delivered to the environment and is not extractable from the system for other purposes. For this reason it is often appropriate to subtract $-d(pV)$ from the total work. We thus obtain the \textbf{effective work} performed on the system, defined as
+\[
+\dbar W'\equiv\dbar W+d(pV)=dU+d(pV)-\dbar Q=dH-\dbar Q,
+\tag{37}\]
+where we have defined a new function
+\[
+H=U+pV,
+\tag{38}\]
+called the \textbf{enthalpy} which plays the role in processes at constant pressure that the energy $U$ plays in processes at constant volume. The term $pV$ in (38) is the work required to displace the surrounding atmosphere in order to vacate the space to be occupied by the system. Implicit in these definitions is the idea that there are other kinds of work besides that due to volume changes.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig8-10}
+  \caption{When a liquid boils under atmospheric pressure, the vapor displacing the atmosphere does work against the atmospheric pressure.}\label{fig:8.10}
+\end{figure}
+
+Two classes of the constant pressure processes are particularly important:
+
+(a) Processes in which no effective work is done. The heat transfer is $\dbar Q=dH$, from (37). The evaporation of a liquid (Chapter~10) from an open vessel is such a process, because no effective work is done. The heat of vaporization is the enthalpy difference between the vapor phase and the liquid phase.
+
+(b) Processes at constant temperature and constant pressure. Then $\dbar Q=\tau d\sigma=d(\tau\sigma)$, and the effective work performed on the system is, from (36) and (37),
+\[
+dW'=dF+d(pV)=dG,
+\tag{39}\]
+where we have defined another new function
+\[
+G=F+pV=U+pV-\tau\sigma,
+\tag{40}\]
+the \textbf{Gibbs free energy}. The effective work performed in a reversible process at constant temperature and pressure is equal to the change in the Gibbs free energy of the system. This is particularly useful in chemical reactions where the volume changes as the reaction proceeds at a constant pressure. The Gibbs free energy is used extensively in Chapter~9, and the enthalpy is used in Chapter~10.
+
+% Source PDF 265
+\origpage{247}%
+\begin{example}[Electrolysis and Fuel Cells]{Electrolysis and fuel cells}
+Electrolysis is a process that is both isothermal and isobaric. Consider an electrolyte of dilute sulfuric acid in which are immersed platinum electrodes that do not react with the acid (Figure~8.11). The sulfuric acid dissociates into $\mathrm{H^+}$ and $\mathrm{SO_4{}^{--}}$ ions:
+\[
+\mathrm{H_2SO_4\rightleftarrows2H^++SO_4{}^{--}}.
+\tag{41}\]
+When a current is passed through the cell the hydrogen ions move to the negative electrode where they take up electrons and form molecular hydrogen gas:
+\[
+\mathrm{2H^++2e^-\to H_2}.
+\tag{42}\]
+The sulfate ions move to the positive electrodes where they decompose water with the release of molecular oxygen gas and electrons:
+\[
+\mathrm{SO_4{}^{--}+H_2O\to H_2SO_4+\half O_2+2e^-}.
+\tag{43}\]
+The sum of the above three steps is the net reaction equation in the cell:
+\[
+\mathrm{H_2O\to H_2+\half O_2}.
+\tag{44}\]
+When carried out slowly in a vessel open to the atmosphere, the process is at constant pressure and constant temperature. A negligible part of the electrical input power goes into
+% Source PDF 266
+\origpage{248}%
+resistance heating of the electrolyte. The effective work required to decompose 1 mole of water is related to the molar Gibbs free energies of the reactants:
+\[
+W'=\Delta G=G(\mathrm{H_2O})-G(\mathrm{H_2})-\half G(\mathrm{O_2}).
+\tag{45}\]
+Chemical tables list the Gibbs free energy difference $\Delta G$ as $-237\unit{kJ}$ per mole at room temperature.
+
+In electrolysis this work is performed by a current $I$ that flows under an external voltage $V_0$. If $t$ is the time required to decompose one mole of water, $Q=I\times t$ is the total charge (not the heat!) flowing through the cell, and we have
+\[
+W'=QV_0.
+\tag{46}\]
+According to (43), there are two electrons involved in decomposing one water molecule, hence
+\[
+Q=-2N_Ae=-1.93\times10^5\text{ coulomb}.
+\tag{47}\]
+We equate (46) to (45) to obtain the condition for electrolysis to take place. This requires a minimum voltage
+\[
+V_0=-\Delta G/2N_Ae,
+\tag{48}\]
+or 1.229 volts. A voltage larger than $V_0$ must be applied to obtain a finite current flow, because $V_0$ alone merely reduces to zero the potential barrier between the systems on the two sides of the reaction equation (44). When $V>V_0$, the excess power $(V-V_0)\times I$ will be dissipated as heat in the electrolyte.
+
+If $V<V_0$, the reaction (44) will proceed from right to left provided gaseous hydrogen is available at the positive electrode and gaseous oxygen at the negative electrode. In the simple setup of Figure~8.11 the gases are permitted to escape, and for $V<V_0$ nothing will happen at all. It is possible, however, to construct the electrodes as porous sponges, with hydrogen and oxygen forced through under pressure (Figure~8.12). Such a device produces a voltage $V_0$ between the electrodes and, if the electrodes are connected, external current will flow. This arrangement is called a hydrogen-oxygen \textbf{fuel cell}. Fuel cells were used as power sources on board the Gemini and Apollo\fn{The Apollo fuel cells used Ni and NiO rather than Pt as electrodes, and KOH rather than $\mathrm{H_2SO_4}$ as electrolyte. For a detailed description, and more information on fuel cells, the reader is referred to J.~O.~M. Bockris and S. Srinivasan, \emph{Fuel cells: Their electrochemistry}, McGraw-Hill, New York, 1969.} spacecraft and incidentally produced drinking water for the astronauts.
+
+The principal technological limitation of fuel cells is their low current per unit electrode area. In the Apollo cell the current density was only a few hundred $\mathrm{mA/cm^2}$; hence large electrode areas are required to produce reasonable currents. The current-voltage characteristic of an electrochemical cell in its two operating ranges as fuel cell and as electrolytic cell are shown in Figure~8.13.
+\end{example}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig8-11}
+  \caption{An electrolysis cell. An electrical current passes through an electrolyte, such as dilute sulfuric acid. The overall result is the decomposition of water into gaseous hydrogen and oxygen. The process is an example of work being done at constant temperature and constant pressure.}\label{fig:8.11}
+\end{figure}
+
+% Source PDF 267
+\origpage{249}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig8-12}
+  \caption{A fuel cell is an electrolysis cell operated in reverse, with hydrogen and oxygen supplied as fuels. The fuels are forced under pressure through porous electrodes separated by an electrolyte. The hydrogen and oxygen react to form water; the excess Gibbs free energy is delivered outside as electrical energy. Water forms at the positive electrode and is removed there.}\label{fig:8.12}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig8-13}
+  \caption{The current-voltage characteristic of an electrolytic cell or fuel cell, indicating the two operating ranges.}\label{fig:8.13}
+\end{figure}
+
+% Source PDF 268
+\subsection{Chemical Work}
+\origpage{250}%
+
+Work performed by the transfer of particles to a system is called chemical work, because it is associated with the chemical potential.
+
+When particles are transferred, the number of particles in the system is one of the independent variables on which the energy $U$ depends. If $U=U(\sigma,V,N)$, then for a reversible process
+\[
+dU=\tau d\sigma-pdV+\mu dN,
+\tag{49}\]
+by the thermodynamic identity of Chapter~5. Here we have replaced the partial derivatives by their familiar equivalents (Table~5.1). By our definition of heat, the $\tau d\sigma$ term represents the transfer of heat and the $-pdV$ and $\mu dN$ terms represent the performance of work, all understood to be reversible:
+\[
+\dbar W=-pdV+\mu dN.
+\tag{50}\]
+The $-pdV$ term is mechanical work; the $\mu dN$ term is the \textbf{chemical work}:
+\[
+\dbar W_c=\mu dN.
+\tag{51}\]
+If there is no volume change, $dV=0$. All the work is chemical.
+
+In particle transfer there are usually two systems involved, both in contact with a heat reservoir, and the total chemical work is the sum of the contributions from both systems. In the arrangement of Figure~8.14 a pump transfers particles from system $\sys_1$ to system $\sys_2$. The chemical potentials are $\mu_1$ and $\mu_2$. If $dN=dN_2=-dN_1$ is the number of particles transferred, the total chemical work performed is
+\[
+\dbar W_c=\dbar W_{c1}+\dbar W_{c2}=\mu_1\,dN_1+\mu_2\,dN_2=(\mu_2-\mu_1)dN.
+\tag{52}\]
+The work that must be supplied to the pump is $\dbar W_c$ if there is no volume work ($dV_1=dV_2=0$), and if all processes are reversible.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig8-14}
+  \caption{Chemical work is the work performed when particles are moved reversibly from one system to another, with the two systems having different chemical potentials. If the two volumes do not change, the work is pure chemical work; the amount per particle is the difference in chemical potentials.}\label{fig:8.14}
+\end{figure}
+
+The result (52) gives an additional meaning of the chemical potential. We summarize the properties of the chemical potential:
+
+\begin{enumerate}[label=(\alph*)]
+\item The chemical potential of a system is the work required to transfer one particle into the system, from a reservoir at zero chemical potential.
+\item The difference in chemical potential between two systems is equal to the net work required to move a particle from one system to the other.
+% Source PDF 269
+\origpage{251}%
+\item If the two systems are in diffusive equilibrium they have the same chemical potential; no work is required to move a particle from one system to the other.
+\item The difference in internal chemical potential (Chapter~5) between two systems is equal but opposite to the potential barrier that maintains the systems in diffusive equilibrium.
+\end{enumerate}
+
+\begin{example}[Chemical Work for an Ideal Gas]{Chemical work for an ideal gas}
+We consider the work per particle required to move reversibly the atoms of a monatomic ideal gas from $\sys_1$ with concentration $n_1$, to $\sys_2$ with concentration $n_2>n_1$, both systems being at the same temperature (Figure~8.15). If $dV=0$, the work contains only a chemical work term, which can be calculated from the difference in chemical potential, no matter how the process is actually performed. The chemical potential difference between two ideal gas systems with different concentrations is
+\[
+\mu_2-\mu_1=\tau[\log(n_2/\nQ)-\log(n_1/\nQ)]=\tau\log(n_2/n_1).
+\tag{53}\]
+This result is equal to the mechanical work per particle required to compress the gas isothermally from the concentration $n_1$ to the concentration $n_2$. The work required to compress $N$ particles of an ideal gas from an initial volume $V_1$ to a final volume $V_2$ is
+\[
+W=-\int pdV=-N\tau\int dV/V=N\tau\log(V_1/V_2)=N\tau\log(n_2/n_1).
+\tag{54}\]
+Hence the mechanical work per particle is $\tau\log(n_2/n_1)$, identical to the result (53). The
+% Source PDF 270
+\origpage{252}%
+identity of the chemical work with the isothermal compression work illustrates the equivalence or convertibility of different kinds of work.
+\end{example}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig8-15}
+  \caption{Isothermal chemical work. The amount of chemical work per particle does not change if the process is performed isothermally with both systems in thermal equilibrium with a common large reservoir.}\label{fig:8.15}
+\end{figure}
+
+\subsection{Magnetic Work and Superconductors}
+
+An important form of work is magnetic work. The most important application of magnetic work is to superconductors, and this application is treated here.
+
+Below some critical temperature $T_c$ that is usually less than $20\unit{K}$, many electrical conductors undergo a transition from their normal state with a finite electrical conductivity to a superconducting state with an apparently infinite conductivity.
+
+Superconductors expel magnetic fields from their interior. If the superconductor is first cooled below the critical temperature and then inserted into a magnetic field, we might expect that the infinite conductivity would shield the interior from the penetration by a magnetic field. However, the expulsion occurs even if the superconductor is cooled below $T_c$ while in a magnetic field (Figure~8.16). This active expulsion, called the \textbf{Meissner effect}, shows that superconductivity is more than an infinite conductivity. The Meissner effect is caused by shielding currents that are spontaneously generated near the surface, in a layer about $10^{-5}\unit{cm}$ thick. The magnetic field expulsion is not always complete. Superconductors are said to be of type II if the expulsion is incomplete, but still nonzero, in a range of fields above some low field. We shall restrict ourselves
+% Source PDF 271
+\origpage{253}%
+here to the discussion of type I superconductors, for which the field expulsion is complete up to a definite field and zero thereafter.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig8-16}
+  \caption{Meissner effect in a superconducting sphere cooled in a constant applied magnetic field; on passing below the transition temperature the lines of induction $\vect B$ are ejected from the sphere.}\label{fig:8.16}
+\end{figure}
+
+A sufficiently strong magnetic field will destroy superconductivity. The critical field required to do this depends on the temperature and on the superconductor. For type I superconductors the fields are usually a few hundred gauss (Figure~8.17). In some niobium and vanadium compounds of type II, critical fields of several hundred kilogauss have been observed.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig8-17}
+  \caption{Threshold curves of the critical field versus temperature for several superconductors. A specimen is superconducting below the curve and normal above the curve.}\label{fig:8.17}
+\end{figure}
+
+The Meissner magnetic effect shows that the normal and the superconducting states are different thermodynamic phases of the same metal, just as ice and liquid water are different phases of $\mathrm{H_2O}$, except that in the superconducting
+% Source PDF 272
+\origpage{254}%
+% Source PDF 273
+\origpage{255}%
+transition it is the electronic system rather than the crystal structure of the metal that undergoes a phase transition.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig8-18}
+  \caption{(a) The heat capacity of gallium in the normal and superconducting states. The normal state is restored by a $200\unit{G}$ field. In (b) the electronic part $C_{es}$ of the heat capacity in the superconducting state is plotted on a log scale versus $T_c/T$: The exponential dependence on $1/T$ is evident. Here $\gamma=0.60\unit{mJ\,mol^{-1}\,K^{-2}}$. After N.~E. Phillips, Phys. Rev. \textbf{134}, 385 (1964).}\label{fig:8.18}
+\end{figure}
+
+The superconducting state is a distinct thermodynamic phase, as confirmed by differences in the heat capacity of the normal and the superconducting states. The heat capacity (Figure~8.18) exhibits a pronounced discontinuity at the onset of superconductivity at $\tau=\tau_c$; when superconductivity is destroyed by a magnetic field, the discontinuity disappears. The stable phase will be the phase with the lower free energy. Below $\tau=\tau_c$ in zero magnetic field the free energy of the superconducting phase is lower than that of the normal phase. The free energy of the superconducting phase increases in the magnetic field, as we show below. The free energy of the normal phase is approximately independent of the field. Eventually, as the field is increased, the free energy of the superconducting phase will exceed that of the normal phase. The normal phase is then the stable phase, and superconductivity is destroyed.
+
+The increase of the free energy of a superconductor in a magnetic field is calculated as the work required to reduce the magnetic field to zero in the interior of the superconductor; the zero value is required to account for the Meissner effect. Consider a superconductor in the form of a long rod of uniform cross-section inside a long solenoid that produces a uniform field $B$, as in Figure~8.19. The work required to reduce the field to zero inside the superconductor is equal to the work required to create within the superconductor a counteracting field $-B$ that exactly cancels the solenoid field. We know from electromagnetic theory that the work per unit volume required to create a field $B$ is given by
+\[
+\text{(SI)}\hspace{8em}W_{\mathrm{mag}}/V=B^2/2\mu_0;\hspace{10em}
+\tag{55a}\]
+or
+\[
+\text{(CGS)}\hspace{8em}W_{\mathrm{mag}}/V=B^2/8\pi.\hspace{10em}
+\tag{55b}\]
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig8-19}
+  \caption{A superconductor of length $L$ and area $A$ in a superconducting solenoid that produces a magnetic field $B$.}\label{fig:8.19}
+\end{figure}
+
+% Source PDF 274
+\origpage{256}%
+This is the amount by which the free energy density in the bulk superconductor is raised by application of an external magnetic field, in an experiment at constant temperature.
+
+There is no comparable free energy increase for the normal conductor, because there is no screening of the applied field. Thus
+\[
+\text{(SI)}\hspace{6em}[F_N(\tau)-F_S(\tau)]/V=B_c{}^2(\tau)/2\mu_0;\hspace{8em}
+\tag{56a}\]
+or
+\[
+\text{(CGS)}\hspace{6em}[F_N(\tau)-F_S(\tau)]/V=B_c{}^2(\tau)/8\pi.\hspace{8em}
+\tag{56b}\]
+In a plot of the free energy density of both phases versus the magnetic field (Figure~8.20), the free energy of the superconducting phase will ultimately rise above that of the normal phase, so that in high fields the specimen will be in the normal phase, and the superconducting phase is no longer the stable phase. This is the explanation of the destruction of superconductivity by a critical magnetic field $B_c$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig8-20}
+  \caption{The free energy density $F_N$ of a nonmagnetic normal metal is approximately independent of the intensity of the applied magnetic field $B_a$. At a temperature $\tau<\tau_c$ the metal is a superconductor in zero magnetic field, so that $F_S(\tau,0)$ is lower than $F_N(\tau,0)$. An applied magnetic field increases $F_S$ by $B_a{}^2/2\mu_0$, in SI units (and by $B_a{}^2/8\pi$ in CGS units), so that $F_S(\tau,B_a)=F_S(\tau,0)+B_a{}^2/2\mu_0$. If $B_a$ is larger than the critical field $B_{ac}$ the free energy density is lower in the normal state than in the superconducting state, and now the normal state is the stable state. The origin of the vertical scale in the drawing is at $F_S(\tau,0)$. The figure equally applies to $U_S$ and $U_N$ at $\tau=0$.}\label{fig:8.20}
+\end{figure}
+
+With increasing temperature the free energy difference between normal and superconducting phase decreases as $\tau\to\tau_c$, and the critical magnetic field decreases. Everything else being equal, a high stabilization energy in a type I superconductor will lead to both a high critical temperature and a high critical field. The highest critical fields are found amongst the superconductors with the highest critical temperatures, and vice versa.
+
+% Source PDF 275
+\section{Summary}
+\origpage{257}%
+
+\begin{summary}
+\item Heat is the transfer of energy by thermal contact with a reservoir. In a reversible process $\dbar Q=\tau d\sigma$.
+\item Work is the transfer of energy by a change in the external parameters that describe the system. The entropy transfer in a reversible process is zero when only work is performed and no heat is transferred.
+\item The Carnot energy conversion efficiency, $\eta_C=(\tau_h-\tau_l)/\tau_h$, is the upper limit to the ratio $W/Q_h$ of the work generated to the heat added.
+\item The Carnot coefficient of refrigerator performance, $\gamma_C=\tau_l/(\tau_h-\tau_l)$, is the upper limit to the ratio $Q_l/W$ of the heat extracted to the work consumed.
+\item The total work performed on a system at constant temperature in a reversible process is equal to the change in the Helmholtz free energy $F\equiv U-\tau\sigma$ of the system.
+\item The effective work performed on a system at constant temperature and pressure in a reversible process is equal to the change in the Gibbs free energy $G\equiv U-\tau\sigma+pV$.
+\item The chemical work performed on a system in the reversible transfer of $dN$ particles to the system is $\mu dN$.
+\item The change in the free energy density of a superconductor (of type I) caused by an external magnetic field $B$ is $B^2/2\mu_0$ in SI and $B^2/8\pi$ in CGS.
+\end{summary}
+
+\section{Problems}
+
+\problem[Heat Pump]{Heat pump}
+(a) Show that for a reversible heat pump the energy required per unit of heat delivered inside the building is given by the Carnot efficiency (6):
+\[
+\frac{W}{Q_h}=\eta_C=\frac{\tau_h-\tau_l}{\tau_h}.
+\]
+What happens if the heat pump is not reversible? (b) Assume that the electricity consumed by a reversible heat pump must itself be generated by a Carnot engine operating between the temperatures $\tau_{hh}$ and $\tau_l$. What is the ratio $Q_{hh}/Q_h$, of the heat consumed at $\tau_{hh}$, to the heat delivered at $\tau_h$? Give numerical values for $T_{hh}=600\unit{K}$; $T_h=300\unit{K}$; $T_l=270\unit{K}$. (c) Draw an energy-entropy flow diagram for the combination heat engine-heat pump, similar to Figures~8.1, 8.2 and 8.4, but involving no external work at all, only energy and entropy flows at three temperatures.
+
+% Source PDF 276
+\origpage{258}%
+\problem[Absorption Refrigerator]{Absorption refrigerator}
+In absorption refrigerators the energy driving the process is supplied not as work, but as heat from a gas flame at a temperature $\tau_{hh}>\tau_h$. Mobile home and cabin refrigerators may be of this type, with propane fuel. (a) Give an energy-entropy flow diagram similar to Figures~8.2 and~8.4 for such a refrigerator, involving no work at all, but with energy and entropy flows at the three temperatures $\tau_{hh}>\tau_h>\tau_l$. (b) Calculate the ratio $Q_l/Q_{hh}$, for the heat extracted at $\tau=\tau_l$, where $Q_{hh}$ is the heat input at $\tau=\tau_{hh}$. Assume reversible operation.
+
+\problem[Photon Carnot Engine]{Photon Carnot engine}
+Consider a Carnot engine that uses as the working substance a photon gas. (a) Given $\tau_h$ and $\tau_l$ as well as $V_1$ and $V_2$, determine $V_3$ and $V_4$. (b) What is the heat $Q_h$ taken up and the work done by the gas during the first isothermal expansion? Are they equal to each other, as for the ideal gas? (c) Do the two isentropic stages cancel each other, as for the ideal gas? (d) Calculate the total work done by the gas during one cycle. Compare it with the heat taken up at $\tau_h$ and show that the energy conversion efficiency is the Carnot efficiency.
+
+\problem[Heat Engine--Refrigerator Cascade]{Heat engine---refrigerator cascade}
+The efficiency of a heat engine is to be improved by lowering the temperature of its low-temperature reservoir to a value $\tau_r$, below the environmental temperature $\tau_l$, by means of a refrigerator. The refrigerator consumes part of the work produced by the heat engine. Assume that both the heat engine and the refrigerator operate reversibly. Calculate the ratio of the net (available) work to the heat $Q_h$ supplied to the heat engine at temperature $\tau_h$. Is it possible to obtain a higher net energy conversion efficiency in this way?
+
+\problem[Thermal Pollution]{Thermal pollution}
+A river with a water temperature $T_l=20\degC$ is to be used as the low temperature reservoir of a large power plant, with a steam temperature of $T_h=500\degC$. If ecological considerations limit the amount of heat that can be dumped into the river to $1500\unit{MW}$, what is the largest electrical output that the plant can deliver? If improvements in hot-steam technology would permit raising $T_h$ by $100\degC$, what effect would this have on the plant capacity?
+
+\problem[Room Air Conditioner]{Room air conditioner}
+A room air conditioner operates as a Carnot cycle refrigerator between an outside temperature $T_h$ and a room at a lower temperature $T_l$. The room gains heat from the outdoors at a rate $A(T_h-T_l)$; this heat is removed by the air conditioner. The power supplied to the cooling unit is $P$. (a) Show that the steady state temperature of the room is
+\[
+T_l=(T_h+P/2A)-[(T_h+P/2A)^2-T_h{}^2]^{1/2}.
+\]
+(b) If the outdoors is at $37\degC$ and the room is maintained at $17\degC$ by a cooling power of $2\unit{kW}$, find the heat loss coefficient $A$ of the room in $\mathrm{W\,K^{-1}}$. A good
+% Source PDF 277
+\origpage{259}%
+discussion of room air conditioners is given by H.~S. Leff and W.~D. Teeters, Amer. J. Physics \textbf{46}, 19 (1978). In a realistic unit the cooling coils may be at $282\unit{K}$ and the outdoor heat exchanger at $378\unit{K}$.
+
+\problem[Light Bulb in a Refrigerator]{Light bulb in a refrigerator}
+A $100\unit{W}$ light bulb is left burning inside a Carnot refrigerator that draws $100\unit{W}$. Can the refrigerator cool below room temperature?
+
+\problem[Geothermal Energy]{Geothermal energy}
+A very large mass $M$ of porous hot rock is to be utilized to generate electricity by injecting water and utilizing the resulting hot steam to drive a turbine. As a result of heat extraction, the temperature of the rock drops, according to $\dbar Q_h=-MC\,dT_h$, where $C$ is the specific heat of the rock, assumed to be temperature independent. If the plant operates at the Carnot limit, calculate the total amount $W$ of electrical energy extractable from the rock, if the temperature of the rock was initially $T_h=T_i$, and if the plant is to be shut down when the temperature has dropped to $T_h=T_f$. Assume that the lower reservoir temperature $T_l$ stays constant.
+
+At the end of the calculation, give a numerical value, in $\mathrm{kWh}$, for $M=10^{14}\unit{kg}$ (about $30\unit{km^3}$), $C=1\unit{J\,g^{-1}\,K^{-1}}$, $T_i=600\degC$, $T_f=110\degC$, $T_l=20\degC$. Watch the units and explain all steps! For comparison: The total electricity produced in the world in 1976 was between 1 and 2 times $10^{14}\unit{kWh}$.
+
+\problem[Cooling of Nonmetallic Solid to \texorpdfstring{$T=0$}{T = 0}]{Cooling of nonmetallic solid to $T=0$}
+We saw in Chapter~4 that the heat capacity of nonmetallic solids at sufficiently low temperatures is proportional to $T^3$, as $C=aT^3$. Assume it were possible to cool a piece of such a solid to $T=0$ by means of a reversible refrigerator that uses the solid specimen as its (varying!)\ low-temperature reservoir, and for which the high-temperature reservoir has a fixed temperature $T_h$ equal to the initial temperature $T_i$ of the solid. Find an expression for the electrical energy required.
+
+\problem[Irreversible Expansion of a Fermi Gas]{Irreversible expansion of a Fermi gas}
+Consider a gas of $N$ noninteracting, spin $\half$ fermions of mass $M$, initially in a volume $V_i$ at temperature $\tau_i=0$. Let the gas expand irreversibly into a vacuum, without doing work, to a final volume $V_f$. What is the temperature of the gas after expansion if $V_f$ is sufficiently large for the classical limit to apply? Estimate the factor by which the gas should be expanded for its temperature to settle to a constant final value. Give numerical values for the final temperature in kelvin for two cases: (a) a particle mass equal to the electron mass, and $N/V=10^{22}\unit{cm^{-3}}$, as in metals; (b) a particle mass equal to a nucleon, and $N/V=10^{30}$, as in white dwarf stars.

@@ -1,0 +1,8 @@
+\begin{tikzpicture}\begin{axis}[book,width=7.6cm,height=5.8cm,xmin=0,xmax=8,ymin=0,ymax=900,xtick={0,2,4,6,8},ytick={0,300,600,900},grid=major,xlabel={Temperature, in K},ylabel={$B_c(T)$ in gauss}]
+\addplot[curve,smooth] coordinates {(1.45,785)(2,757)(3,684)(4,588)(5,453)(6,268)(6.6,140)(7.19,0)};
+\addplot[curve,smooth] coordinates {(1.45,373)(2,332)(2.5,283)(3,222)(3.5,138)(4.15,0)};
+\addplot[curve,smooth] coordinates {(1.3,273)(2,212)(2.5,160)(3,98)(3.72,0)};
+\addplot[curve,smooth] coordinates {(1.3,238)(2,162)(2.6,85)(3.3,0)};
+\addplot[curve,smooth] coordinates {(1.25,120)(1.8,62)(2.3,0)};
+\node at (axis cs:3.3,735) {Pb}; \node at (axis cs:1.4,425) {Hg}; \node[fill=white,inner sep=1pt] at (axis cs:.9,300) {Sn}; \node at (axis cs:1.05,205) {In}; \node at (axis cs:.95,70) {Tl};
+\end{axis}\end{tikzpicture}

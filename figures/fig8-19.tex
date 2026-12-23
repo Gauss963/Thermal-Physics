@@ -1,0 +1,29 @@
+\begin{tikzpicture}[font=\small]
+\draw[draw=ForceRed!45,line width=1.4pt] (-0.10,-.75) to[out=100,in=270] (-0.23,0) to[out=90,in=180] (0.05,.8);
+\draw[draw=ForceRed!45,line width=1.4pt] (0.36,-.75) to[out=100,in=270] (0.23,0) to[out=90,in=180] (0.51,.8);
+\draw[draw=ForceRed!45,line width=1.4pt] (0.82,-.75) to[out=100,in=270] (0.69,0) to[out=90,in=180] (0.97,.8);
+\draw[draw=ForceRed!45,line width=1.4pt] (1.28,-.75) to[out=100,in=270] (1.15,0) to[out=90,in=180] (1.43,.8);
+\draw[draw=ForceRed!45,line width=1.4pt] (1.74,-.75) to[out=100,in=270] (1.61,0) to[out=90,in=180] (1.89,.8);
+\draw[draw=ForceRed!45,line width=1.4pt] (2.20,-.75) to[out=100,in=270] (2.07,0) to[out=90,in=180] (2.35,.8);
+\draw[draw=ForceRed!45,line width=1.4pt] (2.66,-.75) to[out=100,in=270] (2.53,0) to[out=90,in=180] (2.81,.8);
+\draw[draw=ForceRed!45,line width=1.4pt] (3.12,-.75) to[out=100,in=270] (2.99,0) to[out=90,in=180] (3.27,.8);
+\draw[draw=ForceRed!45,line width=1.4pt] (3.58,-.75) to[out=100,in=270] (3.45,0) to[out=90,in=180] (3.73,.8);
+\draw[draw=ForceRed!45,line width=1.4pt] (4.04,-.75) to[out=100,in=270] (3.91,0) to[out=90,in=180] (4.19,.8);
+\draw[draw=ForceRed!45,line width=1.4pt] (4.50,-.75) to[out=100,in=270] (4.37,0) to[out=90,in=180] (4.65,.8);
+\fill[BodyBlue!14] (0,-.45) rectangle (4.9,.45); \draw[profile] (0,.45)--(4.9,.45) (0,-.45)--(4.9,-.45) (0,.45) arc[start angle=90,end angle=270,x radius=.18,y radius=.45];
+\draw[profile,fill=BodyBlue!60] (4.9,0) ellipse (.18 and .45);
+\draw[second,line width=1.4pt] (0.05,.8) to[out=0,in=90] (0.33,0) to[out=270,in=0] (0.12,-.75) to[out=180,in=300] (0.00,-.45);
+\draw[second,line width=1.4pt] (0.51,.8) to[out=0,in=90] (0.79,0) to[out=270,in=0] (0.58,-.75) to[out=180,in=300] (0.46,-.45);
+\draw[second,line width=1.4pt] (0.97,.8) to[out=0,in=90] (1.25,0) to[out=270,in=0] (1.04,-.75) to[out=180,in=300] (0.92,-.45);
+\draw[second,line width=1.4pt] (1.43,.8) to[out=0,in=90] (1.71,0) to[out=270,in=0] (1.50,-.75) to[out=180,in=300] (1.38,-.45);
+\draw[second,line width=1.4pt] (1.89,.8) to[out=0,in=90] (2.17,0) to[out=270,in=0] (1.96,-.75) to[out=180,in=300] (1.84,-.45);
+\draw[second,line width=1.4pt] (2.35,.8) to[out=0,in=90] (2.63,0) to[out=270,in=0] (2.42,-.75) to[out=180,in=300] (2.30,-.45);
+\draw[second,line width=1.4pt] (2.81,.8) to[out=0,in=90] (3.09,0) to[out=270,in=0] (2.88,-.75) to[out=180,in=300] (2.76,-.45);
+\draw[second,line width=1.4pt] (3.27,.8) to[out=0,in=90] (3.55,0) to[out=270,in=0] (3.34,-.75) to[out=180,in=300] (3.22,-.45);
+\draw[second,line width=1.4pt] (3.73,.8) to[out=0,in=90] (4.01,0) to[out=270,in=0] (3.80,-.75) to[out=180,in=300] (3.68,-.45);
+\draw[second,line width=1.4pt] (4.19,.8) to[out=0,in=90] (4.47,0) to[out=270,in=0] (4.26,-.75) to[out=180,in=300] (4.14,-.45);
+\draw[second,line width=1.4pt] (4.65,.8) to[out=0,in=90] (4.93,0) to[out=270,in=0] (4.72,-.75) to[out=180,in=300] (4.60,-.45);
+\draw[construction] (0,.5)--(0,1.55) (4.9,.5)--(4.9,1.55); \draw[<->] (0,1.4)--(4.9,1.4) node[midway,fill=white] {$L$};
+\draw (4.98,.2)--(5.6,.65) node[right,inner sep=1pt] {Area $A$}; \draw[direction] (5.5,0)--(6.7,0) node[midway,below] {$B$};
+\draw[load arrow] (.1,-2)--(.1,-.77); \draw[load arrow] (4.6,-.75)--(4.6,-2);
+\end{tikzpicture}

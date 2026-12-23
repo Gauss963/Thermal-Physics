@@ -1,0 +1,19 @@
+\begin{tikzpicture}\begin{axis}[book,name=a,width=6.4cm,height=6.6cm,xmin=0,xmax=1.5,ymin=0,ymax=1.6,xtick={0,.5,1,1.5},xticklabels={0,0.5,1.0,1.5},ytick={0,.5,1,1.5},yticklabels={0,0.5,1.0,1.5},minor x tick num=4,minor y tick num=4,
+  xlabel={$T^2$, in $\mathrm{K^2}$},ylabel={$C/T$ in $\mathrm{mJ\,mol^{-1}\,K^{-2}}$}]
+\addplot[curve] coordinates {(0,.596)(1.16,.662)}; \addplot[curve,densely dashed] coordinates {(1.16,.662)(1.5,.681)};
+\addplot[only marks,mark=*,mark size=1.2pt,mark options={draw=BodyBlue,fill=white}] coordinates {(0.0175,0.849)(0.0205,0.777)(0.0234,0.754)(0.0263,0.724)(0.0322,0.694)(0.038,0.674)(0.0468,0.65)(0.0585,0.626)(0.0789,0.614)(0.108,0.605)(0.146,0.614)(0.161,0.614)(0.178,0.608)(0.211,0.605)(0.246,0.599)(0.266,0.608)(0.295,0.614)(0.319,0.608)(0.342,0.611)(0.365,0.614)(0.383,0.611)(0.409,0.617)(0.439,0.617)(0.491,0.623)(0.515,0.626)(0.596,0.629)(0.734,0.632)(0.751,0.638)(0.792,0.647)(0.886,0.641)(0.98,0.65)(1.06,0.65)};
+\addplot[only marks,mark=square*,mark size=1.2pt,ForceRed] coordinates {(0.0351,0.0119)(0.0439,0.0237)(0.0556,0.0386)(0.0643,0.0564)(0.0731,0.0742)(0.0819,0.095)(0.0936,0.131)(0.105,0.154)(0.129,0.22)(0.146,0.27)(0.161,0.294)(0.175,0.335)(0.196,0.389)(0.208,0.404)(0.234,0.469)(0.263,0.528)(0.284,0.567)(0.325,0.65)(0.33,0.638)(0.371,0.718)(0.392,0.739)(0.406,0.766)(0.442,0.819)(0.471,0.861)(0.526,0.929)(0.553,0.964)(0.632,1.04)(0.667,1.09)(0.787,1.2)(0.801,1.2)(0.939,1.32)(0.956,1.35)(1.02,1.4)(1.04,1.42)(1.13,1.5)(1.18,0.671)(1.38,0.674)(1.45,0.671)(1.49,0.671)};
+\draw[construction,->] (axis cs:1.16,.67)--(axis cs:1.16,1.4); \draw[construction] (axis cs:1.16,1.4)--(axis cs:1.16,1.52); \node[fill=white,inner sep=1pt] at (axis cs:1.16,1.27) {$T_c$};
+\node[right] at (axis cs:.16,1.5) {Gallium}; \node[right] at (axis cs:.2,1.41) {$B_a=200$ G}; \node[right] at (axis cs:.2,1.32) {$B_a=0$};
+\draw[BodyBlue,fill=white] (axis cs:.2,1.41) circle (1.2pt); \fill[ForceRed] ([xshift=-1.2pt,yshift=-1.2pt]axis cs:.2,1.32) rectangle ++(2.4pt,2.4pt);
+\node[rotate=48,font=\footnotesize] at (axis cs:.55,1.13) {Superconducting}; \node[font=\footnotesize] at (axis cs:.79,.72) {Normal};
+\draw[<-] (axis cs:.65,.62)--(axis cs:.6,.5) node[below right,xshift=-12pt,font=\footnotesize] {$C/T=0.596+0.0568\,T^2$};
+\end{axis}
+\begin{axis}[book,name=b,at={(a.outer east)},anchor=outer west,width=5.2cm,height=6.6cm,ymode=log,xmin=1,xmax=6,ymin=.002,ymax=2.5,xtick={1,...,6},ytick={1,.1,.01,.001},yticklabels={1.0,0.1,0.01,0.001},
+  xlabel={$T_c/T$},ylabel={$C_{es}/\gamma T_c$}]
+\addplot[curve] coordinates {(1,1.52)(5.79,0.002)};
+\addplot[only marks,mark=*,mark size=1.2pt,mark options={draw=ForceRed,fill=white}] coordinates {(1.05,1.73)(1.09,1.56)(1.19,1.27)(1.3,1.08)(1.34,1)(1.43,0.858)(1.55,0.718)(1.61,0.648)(1.67,0.6)(1.75,0.528)(1.88,0.436)(1.89,0.477)(2.02,0.36)(2.08,0.325)(2.21,0.269)(2.42,0.203)(2.56,0.168)(2.7,0.138)(2.76,0.125)(2.98,0.0956)(2.99,0.092)(3.36,0.0574)(3.53,0.0445)(3.66,0.0363)(3.83,0.0288)(3.86,0.0277)(4.01,0.0226)(4.07,0.0204)(4.13,0.0194)(4.39,0.0134)(4.59,0.0104)(4.74,0.00815)(4.86,0.00691)(4.9,0.00682)(5.01,0.00578)(5.11,0.00502)(5.16,0.00409)(5.24,0.00351)(5.38,0.00334)(5.48,0.00265)(5.66,0.00347)};
+\node at (axis cs:3.7,1.3) {Gallium}; \draw[<-] (axis cs:4.45,.0145)--(axis cs:3.6,.0052) node[below,font=\footnotesize,inner sep=1pt] {$C_{es}/\gamma T_c=7.46\exp(-1.39T_c/T)$};
+\end{axis}
+\node[below=2pt] at (a.outer south) {(a)}; \node[below=2pt] at (b.outer south) {(b)};
+\end{tikzpicture}

@@ -1,0 +1,21 @@
+\begin{tikzpicture}[font=\small]
+% stirrer
+\fill[FieldTeal!16] (2.9,.2) rectangle (4.9,1.55); \draw[Guide,line width=3.4pt] (3.3,2.0)--(2.85,2.0)--(2.85,.15)--(4.95,.15)--(4.95,2.0)--(4.05,2.0); \draw[Guide,line width=3.4pt] (3.3,2.0)--(3.75,2.0) (4.05,2.0)--(4.3,2.0);
+\draw[FieldTeal,decorate,decoration={snake,amplitude=.5pt,segment length=5pt}] (2.92,1.55)--(4.88,1.55);
+\draw[profile] (3.86,2.9)--(3.86,.95) (3.94,2.9)--(3.94,.95); \draw[box body] (3.5,2.75) rectangle (4.3,2.9);
+\draw[box body] (3.9,.9) ellipse (.0 and .0); \draw[profile,fill=BodyBlue!10] (3.9,.9) to[out=160,in=180] (3.4,.8) to[out=0,in=200] (3.9,.9) to[out=20,in=0] (4.4,1.0) to[out=180,in=20] (3.9,.9);
+\draw[->] (4.25,2.6) arc[start angle=20,end angle=-200,x radius=.38,y radius=.13];
+\draw[profile] (1.2,2.35) circle (.48); \fill (1.2,2.35) circle (1.3pt);
+\draw[thick] (3.5,2.83)--(1.2,2.83) (.72,2.35)--(.72,.95);
+\draw[construction] (.55,1.4) rectangle (.89,.95); \draw[box body] (.55,.95) rectangle (.89,.1); \draw[->] (1.1,.95)--(1.1,.35);
+\node at (.75,-.5) {$\sys_1$}; \node at (3.9,-.35) {$\sys_2$};
+% resistor
+\begin{scope}[xshift=6.3cm]
+\fill[FieldTeal!16] (.1,.2) rectangle (2.1,1.55); \draw[Guide,line width=3.4pt] (.45,2.0)--(.05,2.0)--(.05,.15)--(2.15,.15)--(2.15,2.0)--(1.75,2.0) (.75,2.0)--(1.45,2.0);
+\draw[FieldTeal,decorate,decoration={snake,amplitude=.5pt,segment length=5pt}] (.12,1.55)--(2.08,1.55);
+\draw[profile] (.6,2.95)--(.6,.95)--(.75,.95)--(.8,1.1)--(.9,.8)--(1.0,1.1)--(1.1,.8)--(1.2,1.1)--(1.3,.8)--(1.4,1.1)--(1.45,.95)--(1.6,.95)--(1.6,2.95)--(1.5,2.95);
+\draw[profile] (.6,2.95)--(.8,2.95) (.8,2.78)--(.8,3.12) (.9,2.78)--(.9,3.12) (.9,2.95)--(1.15,2.95)--(1.45,3.15); \fill (1.15,2.95) circle (1pt) (1.5,2.95) circle (1pt);
+\node[above] at (.85,3.1) {$C$}; \node at (.65,3.12) {\footnotesize$-$}; \node at (1.07,3.12) {\footnotesize$+$};
+\draw[->] (1.85,2.9)--(1.85,2.35) node[midway,right] {$I$}; \node at (1.1,.55) {$R$}; \node at (1.1,-.35) {$\sys_2$};
+\end{scope}
+\end{tikzpicture}

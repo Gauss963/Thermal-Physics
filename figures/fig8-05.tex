@@ -1,0 +1,11 @@
+\begin{tikzpicture}[font=\small]
+\draw[->] (0,0)--(6.4,0) node[below] {$\tau$}; \draw[->] (0,0)--(0,4.7) node[left] {$\sigma$};
+\draw[construction,ForceRed,line width=.8pt] (0,1.17) rectangle (4.56,3.63);
+\draw[profile,line width=1.2pt] (1.3,1.25) rectangle (4.5,3.55);
+\begin{scope}[BodyBlue,line width=1.2pt]
+\draw[->] (4.5,1.25)--(4.5,2.6); \draw[->] (4.5,3.55)--(2.7,3.55); \draw[->] (1.3,3.55)--(1.3,2.2); \draw[->] (1.3,1.25)--(3.1,1.25);
+\end{scope}
+\foreach \x/\y/\n/\p in {4.5/1.25/1/below,4.5/3.55/2/above,1.3/3.55/3/above,1.3/1.25/4/below} \node[\p=2pt] at (\x,\y) {\n};
+\draw (1.3,.08)--(1.3,-.08) node[below] {$\tau_l$} (4.5,.08)--(4.5,-.08) node[below] {$\tau_h$};
+\node[left] at (0,1.2) {$\sigma_L$}; \node[left] at (0,3.6) {$\sigma_H$};
+\end{tikzpicture}
