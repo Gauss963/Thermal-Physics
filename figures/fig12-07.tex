@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=0.0165cm,y=-0.0165cm,font=\small]
+\begin{scope}[shift={(-210,-375)}]
+\draw (210,95)--(210,375) (142,375)--(464,375) (538,95)--(538,375)--(826,375); \draw[construction] (291,95)--(291,375) (619,95)--(619,375); \draw[construction] (210,288)--(464,288);
+\draw[profile] (210,296)--(290,296) to[out=0,in=180] (365,291)--(464,291); \draw[second] (210,366)--(300,366) to[out=0,in=180] (365,372)--(464,372);
+\draw[profile] (538,156)--(619,156)--(619,322) (619,322) to[out=0,in=180] (698,302)--(757,302); \draw[->,profile] (619,200)--(619,244); \draw[second] (619,156) to[out=0,in=110] (650,195)--(675,268) to[out=290,in=180] (700,302); \draw[->,second] (656,213)--(663,234); \draw[->,profile] (640,321)--(668,313);
+\node[right] at (218,270) {Total}; \node[right] at (222,314) {Spin}; \node[right] at (213,351) {Lattice}; \draw[->] (428,355)--(460,355); \node[left] at (428,355) {Time}; \node[rotate=90] at (186,244) {Entropy}; \node[rotate=90] at (516,240) {Temperature}; \node[right] at (656,188) {Lattice}; \node[right] at (668,326) {Spin}; \draw[->] (742,358)--(775,358); \node[left] at (742,358) {Time};
+\foreach \x in {290,618} { \node[left] at (\x-6,392) {Before}; \node[right] at (\x+34,392) {New equilibrium}; \draw[->] (\x,406)--(\x,378); \node[below,align=center] at (\x,408) {Time at which\\ magnetic field\\ is removed}; }
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,305 @@
+% Source PDF 351
+\chapter{Cryogenics}
+\origpage{333}%
+\chaptertoc
+
+% Source PDF 352
+\origpage{334}%
+\chapterstart
+Cryogenics is the physics and technology of the production of low temperatures. We discuss the physical principles of the most important cooling methods, down to the lowest temperatures.
+
+The dominant principle of low temperature generation down to $10\unit{mK}$ is the cooling of a gas by letting it do work against a force during an expansion. The gas employed may be a conventional gas; the free electron gas in a semiconductor; or the virtual gas of \He3 atoms dissolved in liquid \He4. The force against which work is done may be external or internal to the gas. Below $10\unit{mK}$ the dominant cooling principle is the isentropic demagnetization of a paramagnetic substance.
+
+We discuss the cooling methods in the order in which they occur in a laboratory cooling chain that starts by liquefying helium and proceeds from there to the lowest laboratory temperatures, usually $10\unit{mK}$, sometimes $1\unit{\mu K}$. Household cooling appliances and automobile air conditioners utilize the same evaporation cooling method that is used in the laboratory for cooling liquid helium below its boiling temperature, to about $1\unit{K}$.
+
+\section{Cooling by External Work in an Expansion Engine}
+
+In the isentropic expansion of a monatomic ideal gas from pressure $p_1$ to a lower pressure $p_2$, the temperature drops according to
+\[
+T_2=T_1(p_2/p_1)^{2/5},
+\tag{1}\]
+by (6.64). Suppose $p_1=32\unit{atm}$; $p_2=1\unit{atm}$; and $T_1=300\unit{K}$; then the temperature will drop to $T_2=75\unit{K}$. We are chiefly interested in helium as the working gas, and for helium (1) is an excellent approximation if the cooling process is reversible.
+
+The problems in implementing expansion cooling arise from the partial irreversibility of actual expansion processes. The problems are compounded by the nonexistence of good low temperature lubricants. Actual expansion cooling cycles follow Figure~12.1. The compression and expansion parts of
+% Source PDF 353
+\origpage{335}%
+% Source PDF 354
+\origpage{336}%
+the cycle are separated. The compression is performed at or above room temperature. The hot compressed gas is cooled to near room temperature by ejecting heat into the environment. The gas is further precooled in a \textbf{counterflow heat exchanger} by contact with the cold return gas stream at the low temperature of the cooling load. The gas is then cooled to its lowest temperature in the expansion engine, usually a low friction turbine. The cold gas extracts heat from the cooling load and then returns to the compressor via the heat exchanger. The heat exchanger greatly reduces the cooling requirements imposed on the expansion engine. The design of the heat exchanger is as important as the design of the expansion engine.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig12-01}
+  \caption{Simple expansion refrigerator. A working gas is compressed; the heat of compression is ejected into the environment. The compressed room temperature gas is precooled further in the counterflow heat exchanger. It then does work in an expansion engine, where it cools to a temperature below that of the working volume. After extracting heat from the working volume, the gas returns to the compressor via the heat exchanger.}\label{fig:12.1}
+\end{figure}
+
+The work extracted by the expansion engine is the enthalpy difference between the input and output gas: The total energy flowing into the expansion engine is the internal energy $U_1$ of the gas plus the displacement work $p_1V_1$ done by the compressor, where both $U_1$ and $V_1$ refer to a given mass of gas. The total energy leaving the engine with the gas is the energy $U_2$ of the gas plus the work $p_2V_2$ required to move the gas against the pressure $p_2$. The work extracted by the engine is the difference
+\[
+W=(U_1+p_1V_1)-(U_2+p_2V_2)=H_1-H_2.
+\tag{2}\]
+For a monatomic ideal gas $U=\tfrac32N\tau$ and $pV=N\tau$, hence $H=\tfrac52N\tau$. The work performed on the engine by the gas is
+\[
+W=\tfrac52N(\tau_1-\tau_2).
+\tag{3}\]
+
+The counterflow heat exchanger is an enthalpy exchange device: it is an expansion engine which extracts no external work.
+
+Most gas liquefiers use expansion engines to precool the gas close to its liquefaction temperature. It is impractical to carry the expansion cooling to the point of liquefaction: the formation of a liquid phase inside expansion engines causes mechanical operating difficulties. The final liquefaction stage is usually a Joule-Thomson stage, discussed below. Helium and hydrogen liquefiers usually contain two or more expansion engines at successive temperatures, with multiple heat exchangers.
+
+The principle of cooling by isentropic expansion of an ideal gas is applicable to the electron gas in semiconductors. When electrons flow from a semiconductor with high electron concentration into a semiconductor with a lower electron concentration, the electron gas expands and does work against the potential barrier between the two substances that equalizes the two chemical potentials. The resulting electronic cooling, called the \textbf{Peltier effect}, is used
+% Source PDF 355
+\origpage{337}%
+down to about $195\unit{K}$ quite routinely; in multistage units temperatures down to $135\unit{K}$ have been achieved.
+
+\subsection{Gas Liquefaction by the Joule-Thomson Effect}
+
+Intermolecular attractive interactions cause the condensation of all gases. At temperatures slightly above the condensation temperature the interactions are strong enough that work against them during expansion causes significant cooling of the gas. If the cooling is sufficient, part of the gas will condense. This process is Joule-Thomson liquefaction.
+
+The practical implementation is simple. Gas at pressure $p_1$ is forced through a constriction called an expansion valve into space with a lower pressure $p_2$, as in Figure~12.2. The work is the difference between the displacement work $-p_1\,dV_1$ done on the gas in pushing it through the expansion valve and the displacement work $+p_2\,dV_2$ recovered from the gas on the downstream side. Here $dV_1$ is negative and $dV_2$ is positive.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig12-02}
+  \caption{The Joule-Thomson effect. A gas is pushed through an expansion valve. If the gas is nonideal, there will be a temperature change during the expansion because of work done against the intermolecular forces. If the temperature is initially below a certain inversion temperature, $\tau_{\mathrm{inv}}$, the gas will cool on Joule-Thomson expansion.}\label{fig:12.2}
+\end{figure}
+
+The overall process is at constant enthalpy. To see this, notice that the expansion valve acts as an expansion engine that extracts zero work. With $W=0$ in (2), we have $H_1=H_2$ in the Joule-Thomson effect. For an ideal gas $H=\tfrac52N\tau$, so that $\tau_1=\tau_2$ in the expansion. There is zero cooling effect for an ideal gas.
+
+In real gases a small temperature change occurs because of the internal work done by the molecules during expansion. The sign of the temperature
+% Source PDF 356
+\origpage{338}%
+change during a Joule-Thomson expansion depends on the initial temperature. All gases have an inversion temperature $\tau_{\mathrm{inv}}$ below which such an expansion cools, above which it heats the gas. Inversion temperatures for common gases are listed in Table~12.1.
+
+\begin{table}[htbp]
+  \caption{Liquefaction data for low boiling gases}\label{tab:12.1}
+  \centering\small
+  \begin{tabular}{lr@{}lr@{}lcr@{}lcr@{}l}
+  \toprule
+  & \multicolumn{2}{c}{$T_b$,} & \multicolumn{2}{c}{$T_c$,} & $T_{\mathrm{inv}}$, & \multicolumn{2}{c}{$\Delta H$,} & $V_l$, & \multicolumn{2}{c}{$\Delta H/V_l$}\\
+  Gas & \multicolumn{2}{c}{K} & \multicolumn{2}{c}{K} & K & \multicolumn{2}{c}{kJ/mol} & cm$^3$/mol & \multicolumn{2}{c}{watt hr/liter}\\
+  \midrule
+  $\mathrm{CO_2}$ & 195& & 304& & (2050) & 25&.2 & 22.3 & 314&\\
+  $\mathrm{CH_4}$ & 112& & 191& & (1290) & 8&.18 & 34.4 & 66&\\
+  $\mathrm{O_2}$ & 90&.2 & 155& & 893 & 6&.82 & 28.1 & 67&\\
+  $\mathrm{N_2}$ & 77&.3 & 126& & 621 & 5&.57 & 34.6 & 45&\\
+  $\mathrm{H_2}$ & 20&.4 & 33&.3 & 205 & 0&.90 & 28.6 & 8&.7\\
+  \He4 & 4&.18 & 5&.25 & 51 & 0&.082 & 32.0 & 0&.71\\
+  \He3 & 3&.20 & 3&.35 & (23) & 0&.025 & 50.8 & 0&.14\\
+  \bottomrule
+  \end{tabular}
+
+  \medskip
+  \begin{minipage}{.92\linewidth}\footnotesize\setlength{\parindent}{1em}%
+  \noindent\textsc{note}: $T_b$ = atmospheric-pressure boiling temperature; $T_c$ = critical temperature; $T_{\mathrm{inv}}$ = Joule-Thomson inversion temperature; $\Delta H$ = molar latent heat of vaporization; $V_l$ = molar volume of the liquid. The last column, $\Delta H/V_l$ indicates the heat in watts that can be taken up for a refrigerant consumption of 1 liter per hour; $T_{\mathrm{inv}}$ values in parentheses are van der Waals values calculated from $T_c$ and not measured value.
+
+  Carbon dioxide solidifies when cooled at atmospheric pressure, because its triple point occurs above atmospheric pressure. Solid $\mathrm{CO_2}$ is known as dry ice. Methane, $\mathrm{CH_4}$, is the principal constituent of natural gas, which is liquefied in huge quantities for shipping as LNG fuel. Liquid oxygen and nitrogen are separated in the liquefaction of air. For helium, we give data both for the common isotope \He4 and for \He3.
+  \end{minipage}
+\end{table}
+
+\begin{example}[Joule-Thomson Effect for van der Waals Gas]{Joule-Thomson effect for van der Waals gas}
+We found in (10.75) that
+\[
+H=\tfrac52N\tau+(N^2/V)(b\tau-2a)
+\tag{4}\]
+for a van der Waals gas, where $a$ and $b$ are positive constants. The last two terms are the corrections caused by the short range repulsion and the long range attraction. The corrections have opposite signs. The total correction changes sign at the temperature
+\[
+\tau_{\mathrm{inv}}=2a/b=\tfrac{27}4\tau_c,
+\tag{5}\]
+where $\tau_c$ is the critical temperature, defined by (10.46).
+
+The temperature $\tau_{\mathrm{inv}}$ is the inversion temperature. For $\tau<\tau_{\mathrm{inv}}$ the enthalpy at fixed temperature increases as the volume increases; here in expansion the work done against the attractive interactions between molecules is dominant. In a process at constant enthalpy this increase is compensated by a decrease of the $\tfrac52N\tau$ term, that is, by cooling the gas. For
+% Source PDF 357
+\origpage{339}%
+$\tau>\tau_{\mathrm{inv}}$ the enthalpy at a fixed temperature decreases because now the work done by the strong short range repulsive interactions is dominant: at the higher temperature the molecules penetrate farther into the repulsive region.
+\end{example}
+
+\runin[Linde Cycle]{Linde cycle}
+In gas liquefiers the Joule-Thomson expansion is combined with a counterflow heat exchanger, as shown in Figure~12.3. The combination is called a Linde cycle, after Carl von Linde who used such a cycle in 1895 to liquefy air starting from room temperature. In our discussion we assume that the expanded gas returning from the heat exchanger is at the same temperature as the compressed gas entering it. We neglect any pressure difference between the output of the heat exchanger and the pressure above the liquid.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig12-03}
+  \caption{The Linde cycle. Gas is liquefied by combining Joule-Thomson expansion with a counterflow heat exchanger.}\label{fig:12.3}
+\end{figure}
+
+% Source PDF 358
+\origpage{340}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig12-04}
+  \caption{Performance of helium liquefiers operating by the Linde cycle, as a function of the input pressure, for an output pressure of 1 atm and for various values of the input temperature. The solid curves give the liquefaction coefficient. The broken curves give $Q_{\mathrm{int}}=H_{\mathrm{out}}-H_{\mathrm{in}}$, the internal refrigeration load available at $4.2\unit{K}$ if the load is placed inside the liquefier and the still cold helium gas boiled off by the load is returned through the heat exchanger rather than boiled off into the atmosphere. See Problem~3. After A.~J. Croft in \emph{Advanced cryogenics} (C.~A. Bailey, ed.), Plenum, 1971, p.~187.}\label{fig:12.4}
+\end{figure}
+
+% Source PDF 359
+\origpage{341}%
+The combination heat exchanger--expansion valve is a constant enthalpy arrangement. Let one mole of gas enter the combination; suppose that the fraction $\lambda$ is liquefied. Constant enthalpy requires that
+\[
+H_{\mathrm{in}}=\lambda H_{\mathrm{liq}}+(1-\lambda)H_{\mathrm{out}}.
+\tag{6}\]
+Here $H_{\mathrm{in}}=H(T_{\mathrm{in}},p_{\mathrm{in}})$ and $H_{\mathrm{out}}=H(T_{\mathrm{in}},p_{\mathrm{out}})$ are the enthalpies per mole of gas at the input and output pressures, both at the common upper temperature of the heat exchanger. $H_{\mathrm{liq}}$ is the enthalpy per mole of liquid at its boiling temperature under the pressure $p_{\mathrm{out}}$. From (6) we obtain the fraction
+\[
+\lambda=\frac{H_{\mathrm{out}}-H_{\mathrm{in}}}{H_{\mathrm{out}}-H_{\mathrm{liq}}},
+\tag{7}\]
+called the liquefaction coefficient.
+
+Liquefaction takes place when $H_{\mathrm{out}}>H_{\mathrm{in}}$; that is, when
+\[
+H(T_{\mathrm{in}},p_{\mathrm{out}})>H(T_{\mathrm{in}},p_{\mathrm{in}}).
+\tag{8}\]
+Only the enthalpies at the input temperature of the heat exchanger matter. If the Joule-Thomson expansion at this temperature cools the gas, liquefaction will take place.
+
+The three enthalpies in (7) are known experimentally. Figure~12.4 shows the liquefaction coefficient calculated from them for helium. The liquefaction coefficient drops rapidly with increasing $T_{\mathrm{in}}$, because of the decrease of the numerator in (7) and the increase of the denominator. To obtain useful liquefaction, say $\lambda>0.1$, input temperatures below one-third of the inversion temperature are usually required. For many gases this requires precooling of the gas by an expansion engine. The combination of an expansion engine and a Linde cycle is called a \textbf{Claude cycle}. The expansion engine is invariably preceded by another heat exchanger, as in Figure~12.1.
+
+\subsection{Evaporation Cooling: Pumped Helium, to 0.3 K}
+
+Starting from liquid helium, the simplest route to lower temperatures is by evaporation cooling of the liquid helium, by pumping away helium vapor. The latent heat of vaporization of the liquid helium is extracted along with the vapor. The heat extraction causes the further cooling: work is done against the interatomic forces that caused the helium to liquefy in the first place. In Joule-Thomson cooling the initial state is a gas, while in evaporation cooling the initial state is a liquid.
+
+% Source PDF 360
+\origpage{342}%
+The lowest temperature accessible by evaporation cooling of liquid helium is a problem in vacuum technology (Chapter~14). As the temperature drops, the equilibrium vapor pressure drops (Table~12.2) and so does the rate at which helium gas and its heat of vaporization can be extracted from the liquid helium bath.
+
+\begin{table}[htbp]
+  \caption{Temperatures, in kelvin, at which the vapor pressures of \He4 and \He3 reach specified values}\label{tab:12.2}
+  \centering\small
+  \begin{tabular}{lccccccc}
+  \toprule
+  $p$ (torr) & $10^{-4}$ & $10^{-3}$ & $10^{-2}$ & $10^{-1}$ & 1 & 10 & 100\\
+  \midrule
+  \He4 & 0.56 & 0.66 & 0.79 & 0.98 & 1.27 & 1.74 & 2.64\\
+  \He3 & 0.23 & 0.28 & 0.36 & 0.47 & 0.66 & 1.03 & 1.79\\
+  \bottomrule
+  \end{tabular}
+\end{table}
+
+Evaporation cooling is the dominant cooling principle in everyday cooling devices such as household refrigerators and freezers and in air conditioners. The only difference is in the working substance.
+
+\subsection{Helium Dilution Refrigerator: Millidegrees}
+
+Once the equilibrium vapor pressure of liquid \He3 has dropped to $10^{-3}$ torr, classical refrigeration principles lose their utility. The temperature range from $0.6\unit{K}$ to $0.01\unit{K}$ is dominated by the helium dilution refrigerator, which is an evaporation refrigerator in a very clever quantum disguise.\fn{For good reviews, see D.~S. Betts, Contemporary Physics \textbf9, 97 (1968), J.~C. Wheatley, Am. J. Phys. \textbf{36}, 181 (1968); for a general review of cooling techniques below $1\unit{K}$ see W.~J. Huiskamp and O.~V. Lounasmaa, Repts. Prog. Phys. \textbf{36}, 423 (1973); O.~V. Lounasmaa, \emph{Experimental principles and methods below 1 K}, Academic Press, New York, 1974. A very elementary account is O.~V. Lounasmaa, Scientific American \textbf{221}, 26 (1969).}
+
+We saw in Chapter~7 that \He4 atoms are bosons, while \He3 atoms are fermions. This distinction is not important at temperatures appreciably higher than the superfluid transition temperature of \He4, $2.17\unit{K}$. However, the two isotopes behave as altogether different substances at lower temperatures. Below $0.87\unit{K}$ liquid \He3 and \He4 are immiscible over a wide composition range, like oil and water. This was discussed in Chapter~11 and is shown in the phase diagram of \He3--\He4 mixtures in Figure~11.7. A mixture with composition in the range labeled unstable will decompose into two separate phases whose compositions are given by the two branches of the curve enclosing that area. The concentrated \He3 phase floats on top of the dilute \He3 phase.
+
+As $T\to0$, the \He3 concentration of the phase dilute in \He3 drops to about 6 pct, and the phase rich in \He3 becomes essentially pure \He3. Consider a liquid
+% Source PDF 361
+\origpage{343}%
+\He3--\He4 mixture with more than 6 pct \He3 at a temperature in the millidegree range, near the bottom of Figure~11.7. At these temperatures almost all the \He4 atoms have condensed into the ground state orbital. Their entropy is negligible compared to that of the remaining \He3 atoms, which then behave as if they were present alone, as a gas occupying the volume of the mixture. If the \He3 concentration exceeds 6 pct, the excess condenses into concentrated liquid \He3 and latent heat is liberated. If concentrated liquid \He3 is evaporated into the \He4 rich phase, the latent heat is consumed. The principle of evaporation cooling can again be applied: this is the basis of the helium dilution refrigerator.
+
+To see how the solution of \He3 can be employed to obtain refrigeration, consider the equilibrium between the concentrated \He3 liquid phase and the dilute \He3 gas-like phase (Figure~12.5). Suppose that the \He3$\,$:$\,$\He4 ratio of the dilute phase is decreased, as by dilution with pure \He4. In order to restore the equilibrium concentration, \He3 atoms will evaporate from the concentrated \He3 liquid. Cooling will result.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig12-05}
+  \caption{Cooling principle of the helium dilution refrigerator. Liquid \He3 is in equilibrium with a \He3-\He4 mixture. When \He4 is added to the mixture, \He3 evaporates from the pure \He3 fluid and absorbs heat in the process.}\label{fig:12.5}
+\end{figure}
+
+To obtain a cyclic process the \He3--\He4 mixture must be separated again. The most common method is by distillation, using the different equilibrium vapor pressures of \He3 and \He4 (Table~12.2). Figure~12.6 shows a schematic diagram of a refrigerator built on these principles. The diagram is highly oversimplified. In particular, in actual refrigerators the heat exchanger between the mixing chamber and the still has an elaborate multistage design. An alternate method\textsuperscript{*} to separate the \He3--\He4 mixture utilizes the superfluidity of \He4 below $2.17\unit{K}$. For a variety of practical reasons it is less commonly used, although its performance is excellent.
+
+% Source PDF 362
+\origpage{344}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig12-06}
+  \caption{Helium dilution refrigerator. Precooled liquid \He3 enters a mixing chamber at the lower end of the assembly, where cooling takes place by the quasi-evaporation of the \He3 atoms into the denser \He3-\He4 mixed phase underneath. The quasi-gas of \He3 atoms dissolved in liquid \He4 then diffuses through a counterflow heat exchanger into a still. There the \He3 is distilled from the \He3-\He4 mixture selectively, and is pumped off. To obtain a useful \He3 evaporation and circulation rate, heat must be added to the still, to raise its temperature to about $0.7\unit{K}$, at which temperature the \He4 vapor pressure is still much smaller. Thus, the \He4 does not circulate to any appreciable extent; the \He3 moves through a nearly stationary background of \He4. The pumped-off \He3 is returned to the system and is condensed in a condenser that is cooled to about $1\unit{K}$ by contact with a pumped \He4 bath. The constriction below the condenser takes up the excess pressure generated by the circulation pump over the pressure in the still. The liquified \He3 is cooled further, first in the still, then in the counterflow heat exchanger, before re-entering the mixing chamber.}\label{fig:12.6}
+\end{figure}
+
+% Source PDF 363
+\origpage{345}%
+The helium dilution refrigerator has a low temperature limit. In the conventional evaporation refrigerator this limit arose because of the disappearance of the gas phase, but the quasi-gas phase of \He3 persists down to $\tau=0$. However, the heat of quasi-vaporization of \He3 vanishes proportionally to $\tau^2$, and as a result, the heat removal rate from the mixing chamber vanishes as $\tau^2$. The practical low temperature limit is about $10\unit{mK}$. In one representative device\fn{N.~H. Pennings, R. de Bruyn Ouboter, K.~W. Taconis, Physica B \textbf{81}, 101 (1976), and Physica B \textbf{84}, 102 (1976).} a temperature of $8.3\unit{mK}$ has been achieved; the same device was capable of removing $40\unit{\mu W}$ at $80\unit{mK}$.
+
+Temperatures below $8\unit{mK}$ can be achieved by single shot operation. If, in the design of Figure~12.6, we shut off the \He3 supply after some time of operation, there is no need to cool the incoming \He3 itself, and the temperature of the mixing chamber drops below its steady state value, until all \He3 has been removed from the chamber.
+
+The dilution refrigerator is not the only cooling method in the millikelvin range that utilizes the peculiar properties of \He3. An alternate method, known as Pomeranchuk cooling, utilizes the phase diagram of \He3, as shown in Figure~7.15, with its negative slope of the phase boundary between liquid and solid \He3. The interested reader is referred to the reviews by Huiskamp and Lounasmaa, and by Lounasmaa, cited earlier.
+
+% Source PDF 364
+\section{Isentropic Demagnetization: Quest for Absolute Zero}
+\origpage{346}%
+
+Below $0.01\unit{K}$ the dominant cooling process is the isentropic (adiabatic) demagnetization of a paramagnetic substance. By this process, temperatures of $1\unit{mK}$ have been attained with electronic paramagnetic systems and $1\unit{\mu K}$ with nuclear paramagnetic systems. The method depends on the fact that at a fixed temperature the entropy of a system of magnetic moments is lowered by application of a magnetic field---essentially because fewer states are accessible to the system when the level splitting is large than when the level splitting is small. Examples of the dependence of the entropy on the magnetic field were given in Chapters~2 and~3.
+
+We first apply a magnetic field $B_1$ at constant temperature $\tau_1$. The spin excess will attain a value appropriate to the value of $B_1/\tau_1$. If the magnetic field is then reduced to $B_2$ without changing the entropy of the spin system, the spin excess will remain unchanged, which means that $B_2/\tau_2$ will equal $B_1/\tau_1$. If $B_2\ll B_1$, then $\tau_2\ll\tau_1$. When the specimen is demagnetized isentropically, entropy can flow into the spin system only from the system of lattice vibrations, as in Figure~12.7. At the temperatures of interest the entropy of the lattice vibrations is usually negligible; thus the entropy of the spin system will be essentially constant during isentropic demagnetization of the specimen.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig12-07}
+  \caption{During isentropic demagnetization the total entropy of the specimen is constant. The initial entropy of the lattice should be small in comparison with the entropy of the spin system in order to obtain significant cooling of the lattice.}\label{fig:12.7}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig12-08}
+  \caption{Entropy for a spin $\half$ system as a function of temperature, assuming an internal random magnetic field $B_\Delta$ of 100 gauss. The specimen is magnetized isothermally along $ab$, and is then insulated thermally. The external magnetic field is turned off along $bc$. In order to keep the figure on a reasonable scale the initial temperature $T_1$ and the external magnetic field are lower than would be used in practice.}\label{fig:12.8}
+\end{figure}
+
+% Source PDF 365
+\origpage{347}%
+The steps carried out in the cooling process are shown in Figure~12.8. The field is applied at temperature $\tau_1$ with the specimen in good thermal contact with the surroundings, giving the isothermal path $ab$. The specimen is then insulated ($\Delta\sigma=0$) and the field removed; the specimen follows the constant entropy path $bc$, ending up at temperature $\tau_2$. The thermal contact at $\tau_1$ is provided by helium gas, and the thermal contact is broken by removing the gas with a pump.
+
+The population of a magnetic sublevel is a function only of $mB/\tau$, where $m$ is the magnetic moment of a spin. The spin-system entropy is a function only of the population distribution; hence the spin entropy is a function only of $mB/\tau$. If $B_\Delta$ is the effective field that corresponds to the diverse local interactions among the spins or of the spins with the lattice, the final temperature $\tau_2$ reached in an isentropic demagnetization experiment is
+\[
+\tau_2=\tau_1(B_\Delta/B),
+\tag{9}\]
+where $B$ is the initial field and $\tau_1$ the initial temperature. Results are shown in Figure~12.9 for the paramagnetic salt known as CMN, which denotes cerous magnesium nitrate.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig12-09}
+  \caption{Final magnetic field $B_f$ versus final temperature $T_f$ for magnetic cooling of cerous magnesium nitrate. In these experiments the magnetic field was not removed entirely, but only to the indicated values. The initial fields and temperatures were identical in all runs. After unpublished results of J.~S. Hill and J.~H. Milner, as cited by N. Kurti, Nuovo Cimento (Supplemento) \textbf6, 1109 (1957).}\label{fig:12.9}
+\end{figure}
+
+% Source PDF 366
+\origpage{348}%
+The process described so far is a single shot process. It is easily converted into a cyclic process by thermally disconnecting, in one way or another, the demagnetized working substance from the load, reconnecting it to the reservoir at $\tau_1$, and repeating the process.\fn{C.~V. Heer, C.~B. Barnes, and J.~G. Daunt, Rev. Sci. Inst. \textbf{25}, 1088 (1954), W.~P. Pratt, S.~S. Rosenblum, W.~A. Steyert, and J.~A. Barclay, Cryogenics \textbf{17}, 381 (1977).}
+
+\subsection{Nuclear Demagnetization}
+
+Because nuclear magnetic moments are weak, nuclear magnetic interactions are much weaker than similar electronic interactions. We expect to reach a temperature 100 times lower with a nuclear paramagnet than with an electron paramagnet. The initial temperature of the nuclear stage in a nuclear
+% Source PDF 367
+\origpage{349}%
+spin-cooling experiment must be lower than in an electron spin-cooling experiment. If we start at $B=50\unit{kG}$ and $T_1=0.01\unit{K}$, then $mB/\kB T_1\approx0.5$, and the entropy decrease on magnetization is over 10 percent of the maximum spin entropy. This is sufficient to overwhelm the lattice and from (9) we estimate a final temperature $T_2\approx10^{-7}\unit{K}$. The first nuclear cooling experiment was carried out by Kurti and coworkers on Cu nuclei in the metal, starting from a first stage at about $0.02\unit{K}$ as attained by electron demagnetization cooling. The lowest temperature reached in this experiment was $1.2\times10^{-6}\unit{K}$. The results in Figure~12.10 fit a line of the form of (9): $T_2=T_1(3.1/B)$ with $B$ in gauss, so that $B_\Delta=3.1$ gauss. This is the effective interaction field of the magnetic moments of the Cu nuclei. The motivation for using nuclei in a metal rather than in an insulator is that conduction electrons help ensure rapid thermal contact of lattice and nuclei at the temperature of the first stage.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig12-10}
+  \caption{Nuclear demagnetizations of copper nuclei in the metal, starting from $0.012\unit{K}$ and various fields. After M.~V. Hobden and N. Kurti, Phil. Mag. \textbf4, 1902 (1959).}\label{fig:12.10}
+\end{figure}
+
+Temperatures below $1\unit{\mu K}$ have been achieved in experiments in which the cooling load was the system of nuclear spins itself, particularly in experiments
+% Source PDF 368
+\origpage{350}%
+that were combinations of cooling experiments and nuclear magnetic resonance experiments.\fn{See, for example, M. Chapellier, M. Goldman, V.~H. Chau and A. Abragam, Appl. Phys. \textbf{41}, 849 (1970).}
+
+\section{Summary}
+
+\begin{summary}
+\item The two dominant principles of the production of low temperatures are the cooling of a gas by letting it do work against a force during an expansion and the isentropic demagnetization of a paramagnetic substance.
+\item Joule-Thomson cooling is an irreversible process in which work is done against interatomic attractive forces in a gas. It is used as the last cooling stage in liquefying low-boiling gases.
+\item In evaporation cooling the work is also done against the interatomic forces, but starting from the liquid phase rather than the gas phase. Using different working substances, evaporation cooling forms the basis of household cooling devices, automobile air conditioners, and laboratory cooling devices (in the range $4\unit{K}$ down to $10\unit{mK}$).
+\item The helium dilution refrigerator is an evaporation cooling device in which the gas is the virtual gas of \He3 atoms dissolved in \He4.
+\item Isentropic demagnetization utilizes the lowering of the temperature of a system of magnetic moments, when an external magnetic field is reduced in strength. The magnetic moments may be electronic or nuclear moments. By using nuclear moments, temperatures in the microkelvin range may be achieved.
+\end{summary}
+
+\section{Problems}
+
+\problem[Helium as a van der Waals Gas]{Helium as a van der Waals gas}
+(a) Estimate the liquefaction coefficient $\lambda$ for helium by treating it as a van der Waals gas. Select the van der Waals coefficients $a$ and $b$ in such a way that for one mole $2Nb$ is the actual molar volume of liquid helium and that $2a/b$ is the actual inversion temperature. Use the data in Table~12.1. Approximate the denominator in (7) by setting
+\[
+H_{\mathrm{out}}-H_{\mathrm{liq}}\simeq\Delta H+\tfrac52(\tau_{\mathrm{in}}-\tau_{\mathrm{liq}}),
+\tag{10}\]
+% Source PDF 369
+\origpage{351}%
+where $\Delta H$ is the latent heat of vaporization of liquid helium. (Explain how this approximation arises if one treats the expanded gas as an ideal gas). The resulting expression gives $\lambda$ as a function of the molar volumes $V_{\mathrm{in}}$ and $V_{\mathrm{out}}$. Convert to pressures by approximating the $V$'s via the ideal gas law. (b) Insert numerical values for $T=15\unit{K}$ and compare with Figure~12.4.
+
+\problem[Ideal Carnot Liquefier]{Ideal Carnot liquefier}
+(a) Calculate the work $W_L$ that would be required to liquefy one mole of a monatomic ideal gas if the liquefier operated reversibly. Assume that the gas is supplied at room temperature $T_0$, and under the same pressure $p_0$ at which the liquefied gas is removed, typically 1 atmosphere. Let $T_b$ be the boiling temperature of the gas at this pressure, and $\Delta H$ the latent heat of vaporization. Show that under these conditions
+\[
+W_L=\tfrac52RT_0\times\left(\log\frac{T_0}{T_b}-\frac{T_0-T_b}{T_0}\right)+\frac{T_0-T_b}{T_b}\times\Delta H.
+\tag{11}\]
+To derive (11) assume that the gas is first cooled at fixed pressure $p_0$ from $T_0$ to $T_b$, by means of a reversible refrigerator that operates between the fixed upper temperature $T_h=T_0$ and a variable lower temperature equal to the gas temperature. Initially $T_l=T_0$, and at the end $T_l=T_b$. After reaching $T_b$ the refrigerator extracts the latent heat of vaporization at the fixed lower temperature $T_b$. (b) Insert $T_0=300\unit{K}$ and values for $T_b$ and $\Delta H$ characteristic of helium. Re-express the result as kilowatt-hours per liter of liquid helium. Actual helium liquefiers consume 5 to $10\unit{kWh/liter}$.
+
+\problem[Claude Cycle Helium Liquefier]{Claude cycle helium liquefier}
+Consider a helium liquefier in which $1\unit{mol\,s^{-1}}$ of gas enters the Linde stage at $T_{\mathrm{in}}=15\unit{K}$ and at a pressure $p_{\mathrm{in}}=30\unit{atm}$. (a) Calculate the rate of liquefaction, in liter $\mathrm{hr}^{-1}$. Suppose that all the liquefied helium is withdrawn to cool an external experimental apparatus, releasing the boiled-off helium vapor into the atmosphere. Calculate the cooling load in watts sufficient to evaporate the helium at the rate it is liquefied. Compare this with the cooling load obtainable if the liquefier is operated as a closed-cycle refrigerator by placing the apparatus into the liquid collection vessel of the liquefier, so that the still cold boiled-off helium gas is returned through the heat exchangers. (b) Assume that the heat exchanger between compressor and expansion engine (Figure~12.1) is sufficiently ideal that the expanded return gas that leaves it with pressure $p_{\mathrm{out}}$ is at essentially the same temperature $T_c$ as the compressed gas entering it with pressure $p_c$. Show that under ordinary liquefier operation the expansion engine must extract the work
+\[
+\begin{aligned}
+W_e={}&H(T_c,p_c)-H(T_{\mathrm{in}},p_{\mathrm{in}})\\
+&-(1-\lambda)[H(T_c,p_{\mathrm{out}})-H(T_{\mathrm{in}},p_{\mathrm{out}})]\simeq\tfrac52\lambda R(T_c-T_{\mathrm{in}}),
+\end{aligned}
+\tag{12}\]
+% Source PDF 370
+\origpage{352}%
+per mole of compressed gas. Here $T_{\mathrm{in}}$, $p_{\mathrm{in}}$, $p_{\mathrm{out}}$, and $\lambda$ have the same meaning as in the Linde cycle section of this chapter. Assume the expansion engine operates isentropically between the pressure-temperature pairs $(p_c,T_c)$ and $(p_{\mathrm{in}},T_{\mathrm{in}})$. From (12) and the given values of $(p_{\mathrm{in}},T_{\mathrm{in}})$, calculate $(p_c,T_c)$. (c) Estimate the minimum compressor power required to operate the liquefier, by assuming that the compression is isothermal from $p_{\mathrm{out}}$ to $p_c$ at temperature $T_c=50\degC$. Combine the result with the cooling loads calculated under (a) into a coefficient of refrigerator performance, for both modes of operation. Compare with the Carnot limit.
+
+\problem[Evaporation Cooling Limit]{Evaporation cooling limit}
+Estimate the lowest temperature $T_{\min}$ that can be achieved by evaporation cooling of liquid \He4 if the cooling load is $0.1\unit{W}$ and the vacuum pump has a pump speed $S=10^2\unit{liter\,s^{-1}}$. Assume that the helium vapor pressure above the boiling helium is equal to the equilibrium vapor pressure corresponding to $T_{\min}$, and assume that the helium gas warms up to room temperature and expands accordingly before it enters the pump. \emph{Note}: The molar volume of an ideal gas at room temperature and atmospheric pressure (760 torr) is about 24 liters. Repeat the calculation for a much smaller heat load ($10^{-3}\unit{W}$) and a faster pump ($10^3\unit{liter\,s^{-1}}$). Pump speed is defined in Chapter~14.
+
+\problem[Initial Temperature for Demagnetization Cooling]{Initial temperature for demagnetization cooling}
+Consider a paramagnetic salt with a Debye temperature (Chapter~4) of $100\unit{K}$. A magnetic field of $100\unit{kG}$ or 10 tesla is available in the laboratory. Estimate the temperature to which the salt must be precooled by other means in order that significant magnetic cooling may subsequently be obtained by the isentropic demagnetization process. Take the magnetic moment of a paramagnetic ion to be 1 Bohr magneton. By significant cooling we may understand cooling to 0.1 of the initial temperature.
