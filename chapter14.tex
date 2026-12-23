@@ -1,0 +1,944 @@
+% Source PDF 407
+\chapter{Kinetic Theory}
+\origpage{389}%
+\chaptertoc
+
+% Source PDF 408
+\origpage{390}%
+\begin{epigraphs}
+I am conscious of being only an individual struggling weakly against the stream of time. But it still remains in my power to contribute in such a way that, when the theory of gases is again revived, not too much will have to be rediscovered.
+\epiby{L. Boltzmann}
+\end{epigraphs}
+
+% Source PDF 409
+\origpage{391}%
+\chapterstart
+In this chapter we give a kinetic derivation of the ideal gas law, the distribution of velocities of gas molecules, and transport processes in gases: diffusion, thermal conductivity, and viscosity. The Boltzmann transport equation is discussed. We also treat gases at very low pressures, with reference to vacuum pumps. The chapter is essentially classical physics because the quantum theory of transport is difficult.
+
+\section{Kinetic Theory of the Ideal Gas Law}
+
+We apply the kinetic method to obtain an elementary derivation of the ideal gas law, $pV=N\tau$. Consider molecules that strike a unit area of the wall of a container. Let $v_z$ denote the velocity component normal to the plane of the wall, as in Figure~14.1. If a molecule of mass $M$ is reflected specularly (mirror-like) from the wall, the change of momentum of the molecule is
+\[
+-2M|v_z|.
+\tag{1}\]
+This gives an impulse $2M|v_z|$ to the wall, by Newton's second law of motion. The pressure on the wall is
+\[
+p=\begin{pmatrix}\text{momentum change}\\\text{per molecule}\end{pmatrix}\begin{pmatrix}\text{number of molecules striking}\\\text{unit area per unit time}\end{pmatrix}.
+\tag{2}\]
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig14-01}
+  \caption{The change of momentum of a molecule of velocity $v$ which is reflected from the wall of the container is $-2M|v_z|$.}\label{fig:14.1}
+\end{figure}
+
+Let $a(v_z)dv_z$ be the number of molecules per unit volume with the $z$ component of the velocity between $v_z$ and $v_z+dv_z$. Here $\int a(v_z)dv_z=N/V=n$. The number in this velocity range that strike a unit area of the wall in unit time is $a(v_z)v_z\,dv_z$. The momentum change of these molecules is $-2Mv_za(v_z)v_z\,dv_z$, so that the total pressure is
+\[
+p=\int_0^\infty2Mv_z{}^2a(v_z)dv_z=M\int_{-\infty}^\infty v_z{}^2a(v_z)dv_z.
+\tag{3}\]
+The integral on the right is the thermal average of $v_z{}^2$ times the concentration, so that $p=Mn\av{v_z{}^2}$. The average value of $\half Mv_z{}^2$ is $\half\tau$, by equipartition of
+% Source PDF 410
+\origpage{392}%
+energy (Chapter~3). Thus the pressure is
+\[
+p=nM\av{v_z{}^2}=n\tau=(N/V)\tau;\qquad pV=N\tau.
+\tag{4}\]
+This is the ideal gas law.
+
+The assumption of specular reflection is convenient, but it is immaterial to the result. What comes into the surface must go back, with the same distribution, if thermal equilibrium is to be maintained.
+
+\subsection{Maxwell Distribution of Velocities}
+
+We now transform the energy distribution function of an ideal gas into a classical velocity distribution function. Often when we mean ``speed'' we shall say ``velocity'', as this is the tradition in physics when no confusion is caused. In Chapter~6 we found the distribution function of an ideal gas to be
+\[
+f(\eps_n)=\lambda\exp(-\eps_n/\tau),
+\tag{5}\]
+where $f(\eps_n)$ is the probability of occupancy of an orbital of energy
+\[
+\eps_n=\frac{\hbar^2}{2M}\left(\frac{\pi n}{L}\right)^2
+\tag{6}\]
+in a cube of volume $V=L^3$. The average number of atoms with quantum number between $n$ and $n+dn$ is (the number of orbitals in this range) $\times$ (the probability such an orbital is occupied). The number of orbitals in the positive
+% Source PDF 411
+\origpage{393}%
+octant of a spherical shell of thickness $dn$ is $\tfrac18(4\pi n^2)dn$, whence the desired product is
+\[
+(\half\pi n^2\,dn)f(\eps_n)=\half\pi\lambda n^2\exp(-\eps_n/\tau)dn.
+\tag{7}\]
+We take the spin of the atom as zero.
+
+To obtain the probability distribution of the classical velocity, we must find a connection between the quantum number $\vect n$ and the classical velocity of a particle in the orbital $\eps_n$. The classical kinetic energy $\half Mv^2$ is related to the quantum energy (6) by
+\[
+\half Mv^2=\frac{\hbar^2}{2M}\left(\frac{\pi n}{L}\right)^2;\qquad v=\frac{\hbar\pi}{ML}n;\qquad n=\frac{ML}{\hbar\pi}v.
+\tag{8}\]
+We consider a system of $N$ particles in volume $V$. Let $NP(v)dv$ be the number of atoms with velocity magnitude, or speed, in the range $dv$ at $v$. This is evaluated from (7) and (8) by setting $dn=(dn/dv)dv=(ML/\hbar\pi)dv$. We have
+\[
+\begin{aligned}
+NP(v)dv&=\half\pi\lambda n^2\exp(-\eps_n/\tau)\frac{dn}{dv}\,dv\\
+&=\half\pi\lambda\left(\frac{ML}{\hbar\pi}\right)^3v^2\exp(-Mv^2/2\tau)dv.
+\end{aligned}
+\tag{9}\]
+From Chapter~6 we know that $\lambda=n/\nQ=(N/L^3)(2\pi\hbar^2/M\tau)^{3/2}$, so that the factor standing to the left of $v^2$ becomes
+\[
+\frac{\pi N(2\pi)^{3/2}\hbar^3M^3L^3}{2L^3M^{3/2}\tau^{3/2}\hbar^3\pi^3}=4\pi N\left(\frac{M}{2\pi\tau}\right)^{3/2}.
+\tag{10}\]
+Thus
+\[
+\boxed{P(v)=4\pi(M/2\pi\tau)^{3/2}v^2\exp(-Mv^2/2\tau).}
+\tag{11}\]
+This is the \textbf{Maxwell velocity distribution} (Figure~14.2). The quantity $P(v)dv$ is the probability that a particle has its speed in $dv$ at $v$. Numerical values of the root mean square thermal velocity and the mean speed are given in Table~14.1, using the results $v_{\mathrm{rms}}=(3\tau/M)^{1/2}$ and $\bar c=(8\tau/\pi M)^{1/2}$ from Problem~1.
+
+% Source PDF 412
+\origpage{394}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig14-02}
+  \caption{Maxwell velocity distribution as a function of the speed in units of the most probable speed $v_{\mathrm{mp}}=(2\tau/M)^{1/2}$. Also shown are the mean speed $\bar c$ and the root mean square velocity $v_{\mathrm{rms}}$.}\label{fig:14.2}
+\end{figure}
+
+\begin{table}[htbp]
+  \caption{Molecular velocities at $273\unit{K}$, in $10^4\unit{cm\,s^{-1}}$}\label{tab:14.1}
+  \centering\small
+  \begin{tabular}{lcc@{\hspace{3em}}lll}
+  \toprule
+  Gas & $v_{\mathrm{rms}}$ & $\bar c$ & Gas & $v_{\mathrm{rms}}$ & $\bar c$\\
+  \midrule
+  $\mathrm{H_2}$ & 18.4 & 16.9 & $\mathrm{O_2}$ & \phantom{000}4.6 & \phantom{000}4.2\\
+  He & 13.1 & 12.1 & Ar & \phantom{000}4.3 & \phantom{000}4.0\\
+  $\mathrm{H_2O}$ & \phantom{0}6.2 & \phantom{0}5.7 & Kr & \phantom{000}2.86 & \phantom{000}2.63\\
+  Ne & \phantom{0}5.8 & \phantom{0}5.3 & Xe & \phantom{000}2.27 & \phantom{000}2.09\\
+  $\mathrm{N_2}$ & \phantom{0}4.9 & \phantom{0}4.5 & Free electron & 1100. & 1013.\\
+  \bottomrule
+  \end{tabular}
+\end{table}
+
+\runin[Experimental Verification]{Experimental verification}
+The velocity distribution of atoms of potassium which exit from the slit of an oven has been studied by Marcus and McFee.\fn{P.~M. Marcus and J.~H. McFee, \emph{Recent research in molecular beams}, ed. I. Esterman, Academic Press, 1959.} The curve in Figure~14.3 compares the experimental results with the prediction of (12) below; the agreement is excellent. We need an expression for the velocity distribution of atoms that exit from a small hole\fn{In such experiments a round hole is said to be small if the diameter is less than a mean free path of an atom in the oven. If the hole is not small in this sense, the flow of gas from it will be governed by the laws of hydrodynamic flow and not by gas kinetics.} in an oven. This distribution is different from the velocity distribution within the oven, because the flux through the hole involves an extra factor, the velocity component normal to the wall. The exit beam is weighted in favor of atoms of high velocity at the expense of those at low velocity. In proportion to their concentration in the oven, fast atoms
+% Source PDF 413
+\origpage{395}%
+strike the walls more often than slow atoms strike the walls. The weight factor is the velocity component $v\cos\theta$ normal to the plane of the hole. The average of $\cos\theta$ over the forward hemisphere is just a numerical factor, namely $\half$. The probability that an atom which leaves the hole will have a velocity between $v$ and $v+dv$ defines the quantity $P_{\mathrm{beam}}(v)dv$, where
+\[
+P_{\mathrm{beam}}(v)\propto vP_{\mathrm{Maxwell}}\propto v^3\exp(-Mv^2/2\tau),
+\tag{12}\]
+with $P_{\mathrm{Maxwell}}$ given by (11). The distribution (12) of the transmission through a hole is called the Maxwell transmission distribution.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig14-03}
+  \caption{Measured transmission points and calculated Maxwell transmission curve for potassium atoms that exit from an oven at a temperature $157\degC$. The horizontal axis is the transit time of the atoms transmitted. The intensity is in arbitrary units; the curve and the points are normalized to the same maximum value. After Marcus and McFee.}\label{fig:14.3}
+\end{figure}
+
+\subsection{Collision Cross Sections and Mean Free Paths}
+
+We can estimate the collision rates of gas atoms viewed as rigid spheres. Two atoms of diameter $d$ will collide if their centers pass within the distance $d$ of each other. From Figure~14.4 we see that one collision will occur when an atom has traversed an average distance
+\[
+\boxed{l=1/n\pi d^2,}
+\tag{13}\]
+% Source PDF 414
+\origpage{396}%
+where $n$ is the number of atoms per unit volume. The length $l$ is called the \textbf{mean free path}: it is the average distance traveled by an atom between collisions. Our result neglects the velocity of the target atoms.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig14-04}
+  \caption{(a) Two rigid spheres will collide if their centers pass within a distance $d$ of each other. (b) An atom of diameter $d$ which travels a long distance $L$ will sweep out a volume $\pi d^2L$, in the sense that it will collide with any atom whose center lies within the volume. If $n$ is the concentration of atoms, the average number of atoms in this volume is $n\pi d^2L$. This is the number of collisions. The average distance between collisions is $l=\dfrac{L}{n\pi d^2L}=\dfrac{1}{n\pi d^2}$.}\label{fig:14.4}
+\end{figure}
+
+We estimate the order of magnitude of the mean free path. If the atomic diameter $d$ is 2.2~\AA{} as for helium, then the collision cross section $\sigma_c$ is
+\[
+\sigma_c=\pi d^2=(3.14)(2.2\times10^{-8}\unit{cm})^2=15.2\times10^{-16}\unit{cm^2}.
+\tag{14}\]
+The concentration of molecules of an ideal gas at $0\degC$ and $1\unit{atm}$ is given by the \textbf{Loschmidt number}
+\[
+n_0=2.69\times10^{19}\unit{atoms\,cm^{-3}},
+\tag{15}\]
+defined as the Avogadro number divided by the molar volume at $0\degC$ and $1\unit{atm}$. The Avogadro number is the number of molecules in one mole; the molar volume is the volume occupied by one mole. We combine (14) and (15) to obtain
+% Source PDF 415
+\origpage{397}%
+the mean free path under standard conditions:
+\[
+l=\frac{1}{\pi d^2n_0}=\frac{1}{(15.2\times10^{-16}\unit{cm^2})(2.69\times10^{19}\unit{cm^{-3}})}=2.44\times10^{-5}\unit{cm}.
+\tag{16a}\]
+This length is about 1000 times larger than the diameter of an atom. The associated collision rate is
+\[
+\frac{v_{\mathrm{rms}}}{l}\approx\frac{10^5\unit{cm\,s^{-1}}}{10^{-5}\unit{cm}}\approx10^{10}\unit{s^{-1}}.
+\tag{16b}\]
+
+At a pressure of $10^{-6}\unit{atm}$ or $1\unit{dyne\,cm^{-2}}$, the concentration of atoms is reduced by $10^{-6}$ and the mean free path is increased to $25\unit{cm}$. At $10^{-6}\unit{atm}$ the mean free path may not be small in comparison with the dimensions of any particular experimental apparatus. Then we are in what is called the \textbf{high vacuum region}, also called the \textbf{Knudsen region}. We assume below that the mean free path is small in comparison with the relevant dimension of the apparatus, except in the section on laws of rarefied gases.
+
+\section{Transport Processes}
+
+Consider a system not in thermal equilibrium, but in a nonequilibrium steady state with a constant flow from one end of the system to the other. For example, we may create a steady state nonequilibrium condition in a system by placing opposite ends in thermal contact with large reservoirs at two different temperatures. If reservoir 1 is at the higher temperature, energy will flow through the system from reservoir 1 to reservoir 2. Energy flow in this direction will increase the total entropy of reservoir 1 + reservoir 2 + system. The temperature gradient in the system is the driving force; the physical quantity that is transported through the specimen in this process is energy.
+
+There is a linear region in most transport processes in which the flux is directly proportional to the driving force:
+\[
+\text{flux}=(\text{coefficient})\times(\text{driving force}),
+\tag{17}\]
+provided the force is not too large. Such a relation is called a linear phenomenological law, such as Ohm's law for the conduction of electricity. The definition of the flux density of a quantity $A$ is:
+\[
+\begin{aligned}
+\vect J_A=\text{flux density of $A$}={}&\text{net quantity of $A$ transported across}\\
+&\text{unit area in unit time.}
+\end{aligned}
+\tag{18}\]
+
+% Source PDF 416
+\origpage{398}%
+\begin{table}[htbp]
+  \caption{Summary of phenomenological transport laws}\label{tab:14.2}
+  \centering\footnotesize\renewcommand{\arraystretch}{2.1}\setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}lllllll@{}}
+  \toprule
+  & \shortstack[l]{Flux of\\ particle} & & & & & \shortstack[l]{Approximate\\ expression}\\[-1.4ex]
+  Effect & property & Gradient & Coefficient & Law & Name of law & for coefficient\\
+  \midrule
+  Diffusion & Number & $\dfrac{dn}{dz}$ & Diffusivity $D$ & $\vect J_n=-D\operatorname{grad}n$ & Fick's law & $D=\tfrac13\bar cl$\\
+  Viscosity & \shortstack[l]{Transverse\\ \quad momentum} & $M\dfrac{dv_x}{dz}$ & Viscosity $\eta$ & $\dfrac{F_x}{A}=J_{\vect p}{}^x=-\eta\dfrac{dv_x}{dz}$ & \shortstack[l]{Newtonian\\ \quad viscosity} & $\eta=\tfrac13\rho\bar cl$\\
+  \shortstack[l]{Thermal\\ \quad conductivity} & Energy & $\dfrac{d\rho_u}{dz}=\hat C_V\dfrac{dT}{dz}$ & \shortstack[l]{Thermal\\ \quad conductivity $K$} & $\vect J_u=-K\operatorname{grad}\tau$ & Fourier's law & $K=\tfrac13\hat C_V\bar cl$\\
+  \shortstack[l]{Electrical\\ \quad conductivity} & Charge & $-\dfrac{d\varphi}{dz}=E_z$ & Conductivity $\sigma$ & $\vect J_q=\sigma\vect E$ & Ohm's law & $\sigma=\dfrac{nq^2l}{M\bar c}$\\
+  \bottomrule
+  \end{tabular}
+
+  \medskip\renewcommand{\arraystretch}{1}
+  \begin{tabular}{@{}r@{ = }l@{\hspace{3em}}r@{ = }l@{}}
+  \textsc{Symbols}: $n$ & number of particles per unit volume & $\varphi$ & electrostatic potential\\
+  $\bar c$ & mean thermal speed $=\langle|v|\rangle$ & $\vect E$ & electric field intensity\\
+  $l$ & mean free path & $q$ & electric charge\\
+  $\hat C_V$ & heat capacity per unit volume & $M$ & mass of particle\\
+  $\rho_u$ & thermal energy per unit volume & $\rho$ & mass per unit volume\\
+  $F_x/A$ & shear force per unit area & $\vect p$ & momentum
+  \end{tabular}
+\end{table}
+
+% Source PDF 417
+\origpage{399}%
+The net transport is the transport in one direction minus the transport in the opposite direction. Various transport laws are summarized in Table~14.2.
+
+\subsection{Particle Diffusion}
+
+In Figure~14.5 we consider a system with one end in diffusive contact with a reservoir at chemical potential $\mu_1$; the other end is in diffusive contact with a reservoir at chemical potential $\mu_2$. The temperature is constant. If reservoir 1 is at the higher chemical potential, then particles will flow through the system from reservoir 1 to reservoir 2. Particle flow in this direction will increase the total entropy of reservoir 1 + reservoir 2 + system.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig14-05}
+  \caption{Opposite ends of the system are in diffusive contact with reservoirs at chemical potentials $\mu_1$ and $\mu_2$. The temperature is constant everywhere.}\label{fig:14.5}
+\end{figure}
+
+Consider particle diffusion, first when the difference of chemical potential is caused by a difference in particle concentration. The flux density $\vect J_n$ is the number of particles passing through a unit area in unit time. The driving force of isothermal diffusion is usually taken as the gradient of the particle concentration along the system:
+\[
+\vect J_n=-D\operatorname{grad}n.
+\tag{19}\]
+The relation is called \textbf{Fick's law}; here $D$ is the particle diffusion constant or \textbf{diffusivity}.
+
+Particles travel freely over distances of the order of the mean free path $l$ before they collide. We assume that in a collision at position $z$ the particles come into a local equilibrium condition at the local chemical potential $\mu(z)$ and local concentration $n(z)$. Let $l_z$ be the $z$ component of the mean free path. Across the plane at $z$ there is a particle flux density in the positive $z$ direction equal to $\half n(z-l_z)\bar c_z$ and a flux density in the negative $z$ direction equal to $-\half n(z+l_z)\bar c_z$. Here $n(z-l_z)$ means the particle concentration at $z-l_z$. The net particle
+% Source PDF 418
+\origpage{400}%
+flux density is the average over all directions on a hemisphere of
+\[
+J_n{}^z=\half[n(z-l_z)-n(z+l_z)]\bar c_z=-\frac{dn}{dz}\bar c_zl_z.
+\tag{20}\]
+
+We want to express the average value of $\bar c_zl_z$ in terms of $\bar cl$. Here $l_z=l\cos\theta$ is the projection of the mean free path, and $\bar c_z=\bar c\cos\theta$ is the projection of the speed on the $z$ axis. The average is taken over the surface of a hemisphere, because all forward directions are equally likely. The element of surface area is $2\pi\sin\theta\,d\theta$. Thus
+\[
+\av{\bar c_zl_z}=\bar cl\,\frac{2\pi\displaystyle\int_0^{\frac12\pi}\cos^2\theta\sin\theta\,d\theta}{2\pi}=\tfrac13\bar cl,
+\tag{21}\]
+so that
+\[
+J_n{}^z=-\tfrac13\bar cl\frac{dn}{dz}.
+\tag{22}\]
+On comparison with (19) we see that the diffusivity is given by
+\[
+\boxed{D=\tfrac13\bar cl.}
+\tag{23}\]
+
+The particle diffusion problem is the model for other transport problems. In particle diffusion we are concerned with the transport of particles; in thermal conductivity with the transport of energy by particles; in viscosity with the transport of momentum by particles; and in electrical conductivity with the transport of charge by particles. The linear transport coefficients that describe the processes are proportional to the particle diffusivity $D$.
+
+Let $\rho_A$ denote the concentration of the physical quantity $A$. If $A$ is a quantity like charge or mass that has the same value for all the molecules, then the flux density of $A$ in the $z$ direction is
+\[
+J_A{}^z=\rho_A\av{v_z},
+\tag{24}\]
+where $\av{v_z}$ is the mean drift velocity of the particles in the $z$ direction. The drift velocity is zero in thermal equilibrium.
+
+If $A$ is a quantity like energy or momentum that depends on the velocity of a molecule, then we always find a similar expression:
+\[
+J_A{}^z=f_A\rho_A\av{v_z},
+\tag{25}\]
+% Source PDF 419
+\origpage{401}%
+where $f_A$ is a factor with magnitude of the order of unity. The exact value of $f_A$ depends on the velocity dependence of $A$ and may be calculated by the method of the Boltzmann transport equation treated at the end of this chapter. For simplicity we set $f_A=1$ in this discussion. By analogy with (19) for particle diffusion, the phenomenological law for the transport of $A$ is
+\[
+\vect J_A=-D\operatorname{grad}\rho_A,
+\tag{26}\]
+with the particle diffusivity $D$ given by (22).
+
+\subsection{Thermal Conductivity}
+
+Fourier's law
+\[
+\vect J_u=-K\operatorname{grad}\tau
+\tag{27}\]
+describes the energy flux density $\vect J_u$ in terms of the \textbf{thermal conductivity} $K$ and the temperature gradient (Figure~14.6). This form assumes that there is a net transport of energy, but not of particles. Another term must be added if additional energy is transported by means of particle flow, as when electrons flow under the influence of an electric field.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig14-06}
+  \caption{Opposite ends of the system are in thermal contact with reservoirs at temperatures $\tau_1$ and $\tau_2$.}\label{fig:14.6}
+\end{figure}
+
+The energy flux density in the $z$ direction is
+\[
+J_u{}^z\simeq\rho_u\av{v_z},
+\tag{28}\]
+where $\av{v_z}$ is the mean drift velocity; $\rho_u$ is the energy density. This result is valid within a factor of the order of unity, as discussed. By analogy with the diffusion equation, the right-hand side is equal to
+\[
+-D\,d\rho_u/dx=-D(\partial\rho_u/\partial\tau)(d\tau/dx).
+\tag{29}\]
+% Source PDF 420
+\origpage{402}%
+This describes the diffusion of energy. Now $\partial\rho_u/\partial\tau$ is just the heat capacity per unit volume, denoted by $\hat C_V$. Thus
+\[
+\vect J_u=-D\hat C_V\operatorname{grad}\tau;
+\tag{30}\]
+on comparison with (27) the thermal conductivity is
+\[
+\boxed{K=D\hat C_V=\tfrac13\hat C_V\bar cl.}
+\tag{31}\]
+The thermal conductivity of a gas is independent of pressure until at very low pressures the mean free path becomes limited by the dimensions of the apparatus, rather than by intermolecular collisions. Until very low pressures are attained there is no advantage to evacuating a Dewar vessel, because the heat losses are independent of pressure as long as (31) applies.
+
+\subsection{Viscosity}
+
+Viscosity is a measure of the diffusion of momentum parallel to the flow velocity and transverse to the gradient of the flow velocity. Consider a gas with flow velocity in the $x$ direction, with the flow velocity gradient in the $z$ direction. The \textbf{viscosity coefficient} $\eta$ is defined by
+\[
+X_z=-\eta\frac{dv_x}{dz}=J_z(p_x).
+\tag{32}\]
+Here $v_x$ is the $x$ component of the flow velocity of the gas; $p_x$ denotes the $x$ component of momentum; and $X_z$ is the $x$ component of the shear force exerted by the gas on a unit area of the $xy$ plane normal to the $z$ direction. By Newton's second law of motion a shear stress $X_z$ acts on the $xy$ plane if the plane receives a net flux density of $x$ momentum $J_z(p_x)$, because this flux density measures the rate of change of the momentum of the plane, per unit area.
+
+In diffusion the particle flux density in the $z$ direction is given by the number density $n$ times the mean drift velocity $\av{v_z}$ in the $z$ direction, so that $J_n{}^z=n\av{v_z}=-D\,dn/dz$. In the viscosity equation the transverse momentum density is $nMv_x$; its flux density in the $z$ direction is $(nMv_x)\av{v_z}$. By analogy with (26) this flux density equals $-D\,d(nMv_x)/dz$, within a factor of the order of unity. With $\rho=nM$ as the mass density,
+\[
+J_z(p_x)=\rho v_x\av{v_z}=-D\rho\,dv_x/dz=-\eta\,dv_x/dz.
+\tag{33}\]
+% Source PDF 421
+\origpage{403}%
+Thus, with $D$ given by (23),
+\[
+\boxed{\eta=D\rho=\tfrac13\rho\bar cl}
+\tag{34}\]
+gives the coefficient of viscosity. The CGS unit of viscosity is called the \textbf{poise}.
+
+The mean free path is $l=1/\pi d^2n$ from (13), where $d$ is the molecular diameter and $n$ is the concentration. Thus the viscosity may be expressed as
+\[
+\eta=M\bar c/3\pi d^2,
+\tag{35}\]
+which is independent of the gas pressure. The independence fails at very high pressures when the molecules are nearly always in contact or at very low pressures when the mean free path is longer than the dimensions of the apparatus.
+
+Robert Boyle in 1660 reported an early observation on the pressure independence of the damping of a pendulum in air:
+
+\begin{quote}\itshape
+Experiment 26\ldots. We observ'd also that when the Receiver was full of Air, the included Pendulum continu'd its Recursions about fifteen minutes (or a quarter of an hour) before it left off swinging; and that after the exsuction of the Air, the Vibration of the same Pendulum (being fresh put into motion) appear'd not (by a minutes Watch) to last sensibly longer. So that the event of this experiment being other than we expected, scarce afforded us any other satisfaction, than that of our not having omitted to try it.
+\end{quote}
+
+\noindent Although at first glance implausible, this result is readily understood. With decreasing pressure the rate of momentum-transfer collisions decreases, but each colliding particle comes from farther away. The larger the distance, the larger the momentum difference; the increasing momentum transfer per collision cancels the decreasing collision rate.
+
+It is easier to measure the viscosity than the diffusivity. If $D=\eta/\rho$ as predicted by (34), then $K$ is related to $\eta$ by
+\[
+K=\eta\hat C_V/\rho.
+\tag{36}\]
+The observed values of the ratio $K\rho/\eta\hat C_V$ given in Table~14.3 are somewhat higher than the value unity predicted by our approximate calculations. Improved calculations of the kinetic coefficients $K$, $D$, $\eta$ take account of minor,
+% Source PDF 422
+\origpage{404}%
+but difficult, effects we have neglected; see the works cited in the general references.
+
+\begin{table}[htbp]
+  \caption{Experimental values of $K$, $D$, $\eta$, and $K\rho/\eta\hat C_V$ at $0\degC$ and $1\unit{atm}$}\label{tab:14.3}
+  \centering\small
+  \begin{tabular}{lcccc}
+  \toprule
+  Gas & $K$, in $\mathrm{mW\,cm^{-1}\,K^{-1}}$ & $D$, in $\mathrm{cm^2\,s^{-1}}$ & $\eta$, in $\mu$poise & $K\rho/\eta\hat C_V$\\
+  \midrule
+  He & 1.50 & --- & 186. & 2.40\\
+  Ar & 0.18 & 0.158 & 210. & 2.49\\
+  $\mathrm{H_2}$ & 1.82 & 1.28\phantom{0} & \phantom{0}84. & 1.91\\
+  $\mathrm{N_2}$ & 0.26 & --- & 167. & 1.91\\
+  $\mathrm{O_2}$ & 0.27 & --- & 189. & 1.90\\
+  \bottomrule
+  \end{tabular}
+
+  \smallskip\textsc{Note}: Values of the thermal conductivity are at $300\unit{K}$.
+\end{table}
+
+\begin{comment}
+The diffusivity of gas atoms is directly proportional to their viscosity. The diffusivity of a particle suspended in a liquid or gas is a different problem: the viscosity of the solvent opposes the diffusion of the suspended particle. We find $D\propto1/\eta$, where $D$ refers to the particles and $\eta$ refers to the liquid. The \textbf{Stokes-Einstein relation} for suspended particles is $D=\tau/6\pi\eta R$, where $R$ is the radius of the sphere in suspension.
+\end{comment}
+
+\begin{comment}
+The quantity $\nu=\eta/\rho$ is called the \textbf{kinematic viscosity}; if (34) holds, $\nu$ should be equal to the diffusivity $D$. The ratio $\eta/\rho$ enters into hydrodynamic theory and into the Reynold's number criterion for laminar flow.
+\end{comment}
+
+\subsection{Generalized Forces}
+
+The transfer of entropy from one part of a system to another is a consequence of any transport process. We can relate the rate of change of entropy to the flux density of particles and of energy. By analogy with the thermodynamic identity at constant volume,
+\[
+d\sigma=\frac1\tau dU-\frac\mu\tau dN,
+\tag{37}\]
+we write the entropy current density $\vect J_\sigma$ as
+\[
+\vect J_\sigma=\frac1\tau\vect J_u-\frac\mu\tau\vect J_n.
+\tag{38}\]
+% Source PDF 423
+\origpage{405}%
+Let $\hat\sigma$ denote the entropy density; let $\partial\hat\sigma/\partial t$ denote the net rate of change of entropy density at a fixed position $\vect r$. Then, by the equation of continuity,
+\[
+\partial\hat\sigma/\partial t=g_\sigma-\operatorname{div}\vect J_\sigma.
+\tag{39}\]
+In a unit volume element the net rate of appearance of entropy is equal to the rate of production $g_\sigma$ minus the loss $-\operatorname{div}\vect J_\sigma$ attributed to the transport current.
+
+In a transfer process $U$ and $N$ are conserved. The equation of continuity for the energy density $u$ is
+\[
+\pd ut=-\operatorname{div}\vect J_u;
+\tag{40}\]
+the equation of continuity for the particle concentration $n$ is
+\[
+\pd nt=-\operatorname{div}\vect J_n.
+\tag{41}\]
+Let us take the divergence of $\vect J_\sigma$ in (38):
+\[
+\begin{aligned}
+\operatorname{div}\vect J_\sigma={}&\frac1\tau\operatorname{div}\vect J_u+\vect J_u\cdot\operatorname{grad}(1/\tau)\\
+&-(\mu/\tau)\operatorname{div}\vect J_n-\vect J_n\cdot\operatorname{grad}(\mu/\tau).
+\end{aligned}
+\tag{42}\]
+Let (37) refer to unit volume; we take a partial derivative with respect to time to obtain the net rate of entropy change:
+\[
+\pd{\hat\sigma}t=\frac1\tau\pd ut-\frac\mu\tau\pd nt.
+\tag{43}\]
+We use (40)--(43) to rearrange (39) in a form suggestive of the ohmic power dissipation:
+\[
+g_\sigma=\vect J_u\cdot\operatorname{grad}(1/\tau)+\vect J_n\cdot\operatorname{grad}(-\mu/\tau),
+\tag{44}\]
+or
+\[
+g_\sigma=\vect J_u\cdot\vect F_u+\vect J_n\cdot\vect F_n.
+\tag{45}\]
+Here $\vect F_u$ and $\vect F_n$ are \textbf{generalized forces} defined by
+\[
+\vect F_u\equiv\operatorname{grad}(1/\tau);\qquad\vect F_n\equiv\operatorname{grad}(-\mu/\tau).
+\tag{46}\]
+
+% Source PDF 424
+\subsection[Einstein Relation]{Einstein relation}
+\origpage{406}%
+
+In an isothermal process $\vect F_n$ in (46) may be written as $\vect F_n=(-1/\tau)\operatorname{grad}\mu$ or, in terms of the internal and external parts of the chemical potential, as
+\[
+\vect F_n=-(1/\tau)[\operatorname{grad}\mu_{\mathrm{int}}+\operatorname{grad}\mu_{\mathrm{ext}}]
+\tag{47}\]
+For an ideal gas $\mu_{\mathrm{int}}=\tau\log(n/\nQ)$, so that $\operatorname{grad}\mu_{\mathrm{int}}=(\tau/n)\operatorname{grad}n$; for an electrostatic potential $\operatorname{grad}\mu_{\mathrm{ext}}=q\operatorname{grad}\varphi=-q\vect E$. Thus
+\[
+\vect F_n=-(1/\tau)[\tau n^{-1}\operatorname{grad}n-q\vect E]
+\tag{48}\]
+Now the particle flux density also has two terms, written as
+\[
+\vect J_n=-D_n\operatorname{grad}n+n\tilde\mu\vect E,
+\tag{49}\]
+where $D_n$ is the diffusivity and $\tilde\mu$ is the mobility, which is the drift velocity per unit electric field. The ratio of the coefficients of $\operatorname{grad}n$ to $\vect E$ is $D_n/n\tilde\mu$ in (49) and $\tau/nq$ in (48). These ratios must be equal, so that
+\[
+\boxed{D_n=\tau\tilde\mu/q,}
+\tag{50}\]
+which is called the Einstein relation between the diffusivity and the mobility for a classical gas.
+
+\begin{comment}
+We gain an advantage, for reasons related to the thermodynamics of irreversible processes, if we use $\vect F_u$ and $\vect F_n$ in (46) as the driving forces for the linear transport processes. We write
+\[
+\vect J_u=L_{11}\vect F_u+L_{12}\vect F_n;\qquad\vect J_n=L_{21}\vect F_u+L_{22}\vect F_n,
+\tag{51}\]
+The \textbf{Onsager relation} of irreversible thermodynamics is that
+\[
+L_{ij}(\vect B)=L_{ji}(-\vect B)
+\tag{52}\]
+where $\vect B$ is the magnetic field intensity. If $\vect B=0$, then $L_{ij}=L_{ji}$ always. For (52) to hold, the driving forces $\vect F$ must be defined as in (46). Other definitions of the forces are perfectly valid, such as the pair $\operatorname{grad}\tau$ and $\operatorname{grad}n$, but do not necessarily lead to coefficients $L$ that satisfy the Onsager relation. For a derivation see the book by Landau and Lifshitz cited in the general references.
+\end{comment}
+
+% Source PDF 425
+\section{Kinetics of Detailed Balance}
+\origpage{407}%
+
+Consider a system with two states, one at energy $\Delta$ and one at energy $-\Delta$. In an ensemble of $N$ such systems, $N^+$ are at $\Delta$ and $N^-$ are at $-\Delta$, with $N=N^++N^-$. To establish thermal equilibrium there must exist some mechanism whereby systems can pass between the two states. Consider the rate equation for transitions into and out of the upper state:
+\[
+dN^+/dt=\alpha N^--\beta N^+,
+\tag{53}\]
+where $\alpha$, $\beta$ may be functions of the temperature. The transition rate from $-$ to $+$ is directly proportional to the number of systems in the $-$ state. The transition rate from $+$ to $-$ is directly proportional to the number of systems in the $+$ state.
+
+In thermal equilibrium $\av{dN^+/dt}=0$, which can be satisfied only if
+\[
+\alpha/\beta=\av{N^+}/\av{N^-}=\exp(-2\Delta/\tau),
+\tag{54}\]
+the Boltzmann factor. This result expresses a relation between $\alpha(\tau)$ and $\beta(\tau)$ that must be satisfied by any and every mechanism that assists in the transitions. As an example, suppose that the transition $+\to-$ proceeds with the excitation of a harmonic oscillator from a state of energy $s\eps$ to a state of energy $(s+1)\eps$; in the inverse process $-\to+$ the oscillator goes from $s\eps$ to $(s-1)\eps$. In the quantum mechanical theory of the oscillator it is shown that
+\[
+\frac\beta\alpha=\frac{\mathrm{Prob}(s\to s+1)}{\mathrm{Prob}(s\to s-1)}=\frac{s+1}{s},
+\]
+for the excitation and de-excitation of the oscillator, a result derived in most texts on quantum theory. The value of $\av s$ is found from the Planck distribution:
+\[
+\av s=\frac{1}{\exp(\eps/\tau)-1};\qquad\av s+1=\frac{\exp(\eps/\tau)}{\exp(\eps/\tau)-1},
+\]
+so that, with $\eps=2\Delta$ to conserve energy,
+\[
+\alpha/\beta=\av s/\av{s+1}=\exp(-2\Delta/\tau).
+\tag{55}\]
+This satisfies the condition (54).
+
+The principle of detailed balance emerges as a generalization of this argument: in thermal equilibrium the rate of any process that leads to a given state must
+% Source PDF 426
+\origpage{408}%
+equal exactly the rate of the inverse process that leads from the state. One common application of the principle is to the Kirchhoff law for the absorption and emission of radiation by a solid, already discussed in Chapter~4: radiation of a wavelength that is absorbed strongly by a solid will also be emitted strongly---otherwise the specimen would heat up because it could not come into thermal equilibrium with the radiation.
+
+\section{Advanced Treatment: Boltzmann Transport Equation}
+
+The classical theory of transport processes is based on the Boltzmann transport equation. We work in the six-dimensional space of Cartesian coordinates $\vect r$ and velocity $\vect v$. The classical distribution function $f(\vect r,\vect v)$ is defined by the relation
+\[
+f(\vect r,\vect v)d\vect r\,d\vect v=\text{number of particles in $d\vect r\,d\vect v$.}
+\tag{56}\]
+
+The Boltzmann equation is derived by the following argument. We consider the effect of a time displacement $dt$ on the distribution function. The Liouville theorem of classical mechanics tells us that if we follow a volume element along a flowline the distribution is conserved:
+\[
+f(t+dt,\vect r+d\vect r,\vect v+d\vect v)=f(t,\vect r,\vect v),
+\tag{57}\]
+in the absence of collisions. With collisions
+\[
+f(t+dt,\vect r+d\vect r,\vect v+d\vect v)-f(t,\vect r,\vect v)=dt(\partial f/\partial t)_{\mathrm{collisions}}.
+\tag{58}\]
+Thus
+\[
+dt(\partial f/\partial t)+d\vect r\cdot\operatorname{grad}_{\vect r}f+d\vect v\cdot\operatorname{grad}_{\vect v}f=dt(\partial f/\partial t)_{\mathrm{coll}}.
+\tag{59}\]
+Let $\boldsymbol\alpha$ denote the acceleration $d\vect v/dt$; then
+\[
+\boxed{\partial f/\partial t+\vect v\cdot\operatorname{grad}_{\vect r}f+\boldsymbol\alpha\cdot\operatorname{grad}_{\vect v}f=(\partial f/\partial t)_{\mathrm{coll}}.}
+\tag{60}\]
+This is the \textbf{Boltzmann transport equation}.
+
+In many problems the collision term $(\partial f/\partial t)_{\mathrm{coll}}$ may be treated by the introduction of a relaxation time $\tau_c(\vect r,\vect v)$, defined by the equation
+\[
+(\partial f/\partial t)_{\mathrm{coll}}=-(f-f_0)/\tau_c.
+\tag{61}\]
+% Source PDF 427
+\origpage{409}%
+Here $f_0$ is the distribution function in thermal equilibrium. Do not confuse $\tau_c$ for relaxation time with $\tau$ for temperature. Suppose that a nonequilibrium distribution of velocities is set up by external forces which are suddenly removed. The decay of the distribution towards equilibrium is then obtained from (61) as
+\[
+\frac{\partial(f-f_0)}{\partial t}=-\frac{f-f_0}{\tau_c},
+\tag{62}\]
+if we note that $\partial f_0/\partial t=0$ by definition of the equilibrium distribution. This equation has the solution
+\[
+(f-f_0)_t=(f-f_0)_{t=0}\exp(-t/\tau_c).
+\tag{63}\]
+It is not excluded that $\tau_c$ may be a function of $\vect r$ and $\vect v$.
+
+We combine (56), (60), and (61) to obtain the Boltzmann transport equation in the relaxation time approximation:
+\[
+\boxed{\pd ft+\boldsymbol\alpha\cdot\operatorname{grad}_{\vect v}f+\vect v\cdot\operatorname{grad}_{\vect r}f=-\frac{f-f_0}{\tau_c}.}
+\tag{64}\]
+In the steady state $\partial f/\partial t=0$ by definition.
+
+\subsection{Particle Diffusion}
+
+Consider an isothermal system with a gradient of the particle concentration. The steady-state Boltzmann transport equation in the relaxation time approximation becomes
+\[
+v_x\,df/dx=-(f-f_0)/\tau_c,
+\tag{65}\]
+where the nonequilibrium distribution function $f$ varies along the $x$ direction. We may write (65) to first order as
+\[
+f_1\simeq f_0-v_x\tau_c\,df_0/dx,
+\tag{66}\]
+where we have replaced $\partial f/\partial x$ by $df_0/dx$. We can iterate to obtain higher order solutions when desired. Thus the second order solution is
+\[
+f_2=f_0-v_x\tau_c\,df_1/dx=f_0-v_x\tau_c\,df_0/dx+v_x{}^2\tau_c{}^2\,d^2f_0/dx^2.
+\tag{67}\]
+The iteration is necessary for the treatment of nonlinear effects.
+
+% Source PDF 428
+\subsection{Classical Distribution}
+\origpage{410}%
+
+Let $f_0$ be the distribution function in the classical limit:
+\[
+f_0=\exp[(\mu-\eps)/\tau],
+\tag{68}\]
+as in Chapter~6. We are at liberty to take whatever normalization for the distribution function is most convenient because the transport equation is linear in $f$ and $f_0$. We can take the normalization as in (68) rather than as in (56). Then
+\[
+df_0/dx=(df_0/d\mu)(d\mu/dx)=(f_0/\tau)(d\mu/dx),
+\tag{69}\]
+and the first order solution (66) for the nonequilibrium distribution becomes
+\[
+f=f_0-(v_x\tau_cf_0/\tau)(d\mu/dx).
+\tag{70}\]
+The particle flux density in the $x$ direction is
+\[
+J_n{}^x=\int v_xf\dos(\eps)d\eps,
+\tag{71}\]
+where $\dos(\eps)$ is the density of orbitals per unit volume per unit energy range:
+\[
+\dos(\eps)=\frac{1}{4\pi^2}\left(\frac{2M}{\hbar^2}\right)^{3/2}\eps^{1/2},
+\tag{72}\]
+as in (7.65) for a particle of spin zero. Thus
+\[
+J_n{}^x=\int v_xf_0\dos(\eps)d\eps-(d\mu/dx)\int(v_x{}^2\tau_cf_0/\tau)\dos(\eps)d\eps.
+\tag{73}\]
+The first integral vanishes because $v_x$ is an odd function and $f_0$ is an even function of $v_x$. This confirms that the net particle flux vanishes for the equilibrium distribution $f_0$. The second integral will not vanish.
+
+Before evaluating the second integral, we have an opportunity to make use of what we may know about the velocity dependence of the relaxation time $\tau_c$. Only for the sake of example we assume that $\tau_c$ is constant, independent of velocity; $\tau_c$ may then be taken out of the integral:
+\[
+J_n{}^x=-(d\mu/dx)(\tau_c/\tau)\int v_x{}^2f_0\dos(\eps)d\eps.
+\tag{74}\]
+% Source PDF 429
+\origpage{411}%
+The integral may be written as
+\[
+\tfrac13\int v^2f_0\dos(\eps)d\eps=\frac{2}{3M}\int(\half Mv^2)f_0\dos(\eps)d\eps=n\tau/M,
+\tag{75}\]
+because the integral is just the kinetic energy density $\tfrac32n\tau$ of the particles. Here $\int f_0\dos(\eps)d\eps=n$ is the concentration. The particle flux density is
+\[
+J_n{}^x=-(n\tau_c/M)(d\mu/dx)=-(\tau_c\tau/M)(dn/dx),
+\tag{76}\]
+because $\mu=\tau\log n+\text{constant}$. The result (76) is of the form of the diffusion equation with the diffusivity
+\[
+D=\tau_c\tau/M=\tfrac13\av{v^2}\tau_c.
+\tag{77}\]
+
+Another possible assumption about the relaxation time is that it is inversely proportional to the velocity, as in $\tau_c=l/v$, where the mean free path $l$ is constant. Instead of (74) we have
+\[
+J_n{}^x=-(d\mu/dx)(l/\tau)\int(v_x{}^2/v)f_0\dos(\eps)d\eps,
+\tag{78}\]
+and now the integral may be written as
+\[
+\tfrac13\int vf_0\dos(\eps)d\eps=\tfrac13n\bar c,
+\tag{79}\]
+where $\bar c$ is the average speed. Thus
+\[
+J_n{}^x=-\tfrac13(l\bar cn/\tau)(d\mu/dx)=-\tfrac13l\bar c(dn/dx),
+\tag{80}\]
+and the diffusivity is
+\[
+D=\tfrac13l\bar c.
+\tag{81}\]
+
+\subsection{Fermi-Dirac Distribution}
+
+The distribution function is
+\[
+f_0=\frac{1}{\exp[(\eps-\mu)/\tau]+1}.
+\tag{82}\]
+% Source PDF 430
+\origpage{412}%
+To form $df_0/dx$ as in (69) we need the derivative $df_0/d\mu$. We argue below that
+\[
+df_0/d\mu\simeq\delta(\eps-\mu),
+\tag{83}\]
+at low temperatures $\tau\ll\mu$. Here $\delta$ is the Dirac delta function, which has the property for a general function $F(\eps)$ that
+\[
+\int_{-\infty}^\infty F(\eps)\delta(\eps-\mu)d\eps=F(\mu).
+\tag{84}\]
+Now consider the integral $\int_0^\infty F(\eps)(df_0/d\mu)d\eps$. At low temperatures $df_0/d\mu$ is very large for $\eps\simeq\mu$ and is small elsewhere. Unless the function $F(\eps)$ is very rapidly varying near $\mu$ we may take $F(\eps)$ outside the integral, with the value $F(\mu)$:
+\[
+\begin{aligned}
+\int_0^\infty F(\eps)(df_0/d\mu)d\eps&\simeq F(\mu)\int_0^\infty(df_0/d\mu)d\eps=-F(\mu)\int_0^\infty(df_0/d\eps)d\eps\\
+&=-F(\mu)[f_0(\eps)]_0^\infty=F(\mu)f_0(0),
+\end{aligned}
+\tag{85}\]
+where we have used $df_0/d\mu=-df_0/d\eps$. We have also used $f_0=0$ for $\eps=\infty$. At low temperatures $f(0)\simeq1$; thus the right-hand side of (85) is just $F(\mu)$, consistent with the delta function approximation. Thus
+\[
+df_0/dx=\delta(\eps-\mu)d\mu/dx.
+\tag{86}\]
+
+The particle flux density is, from (71),
+\[
+J_n{}^x=-(d\mu/dx)\tau_c\int v_x{}^2\delta(\eps-\mu)\dos(\eps)d\eps,
+\tag{87}\]
+where $\tau_c$ is the relaxation time at the surface $\eps=\mu$ of the Fermi sphere. The integral has the value
+\[
+\tfrac13v_F{}^2(3n/2\eps_F)=n/m,
+\tag{88}\]
+by use of $\dos(\mu)=3n/2\eps_F$ at absolute zero, from (7.17), where $\eps_F\equiv\half mv_F{}^2$ defines the velocity $v_F$ on the Fermi surface. Thus
+\[
+J_n{}^x=-(n\tau_c/m)d\mu/dx.
+\tag{89}\]
+At absolute zero $\mu(0)=(\hbar^2/2m)(3\pi^2n)^{2/3}$, whence
+\[
+\begin{aligned}
+d\mu/dx&=\{\tfrac23(\hbar^2/2m)(3\pi^2)^{2/3}/n^{1/3}\}dn/dx\\
+&=\tfrac23(\eps_F/n)dn/dx,
+\end{aligned}
+\tag{90}\]
+% Source PDF 431
+\origpage{413}%
+so that (87) becomes
+\[
+J_n{}^x=-(2\tau_c/3m)\eps_F\,dn/dx=-\tfrac13v_F{}^2\tau_c\,dn/dx.
+\tag{91}\]
+The diffusivity is the coefficient of $dn/dx$:
+\[
+D=\tfrac13v_F{}^2\tau_c,
+\tag{92}\]
+closely similar in form to the result (77) for the classical distribution of velocities. In (92) the relaxation time is to be taken at the Fermi energy.
+
+We see we can solve transport problems where the Fermi-Dirac distribution applies, as in metals, as easily as where the classical approximation applies.
+
+\subsection{Electrical Conductivity}
+
+The isothermal electrical conductivity $\sigma$ follows from the result for the particle diffusivity when we multiply the particle flux density by the particle charge $q$ and replace the gradient $d\mu/dx$ of the chemical potential by the gradient $qd\varphi/dx=-qE_x$ of the external potential, where $E_x$ is the $x$ component of the electric field intensity. The electric current density follows from (76):
+\[
+\vect J_q=(nq^2\tau_c/m)\vect E;\qquad\sigma=nq^2\tau_c/m,
+\tag{93}\]
+for a classical gas with relaxation time $\tau_c$. For the Fermi-Dirac distribution, from (89),
+\[
+\vect J_q=(nq^2\tau_c/m)\vect E;\qquad\sigma=nq^2\tau_c/m.
+\tag{94}\]
+
+\section{Laws of Rarefied Gases}
+
+Thus far in this chapter the discussion of transport has assumed that the molecular mean free path is short in comparison with the dimensions of the apparatus. At a gas pressure of $10^{-6}\unit{atm}$ at room temperature, the mean free path of a molecule is of the order of $25\unit{cm}$. The diameter of a laboratory vacuum system connection may be of the order of $25\unit{cm}$, thus of the order of the mean free path. We may usefully draw a line here and denote pressures lower than $1\times10^{-6}\unit{atm}$ as high vacuum. This pressure is approximately $0.1\unit{N\,m^{-2}}$ or $1\times10^{-6}\unit{kg\,cm^{-2}}$ or $7.6\times10^{-4}\unit{mm\,Hg}$ or $7.6\times10^{-4}\unit{torr}$. The Knudsen region of pressures is understood to be the region in which the mean free path is much greater than the dimensions of the apparatus. A knowledge of the
+% Source PDF 432
+\origpage{414}%
+behavior of gases in this pressure region is important in the use of high vacuum pumps and allied equipment.
+
+The terminology recommended by the American Vacuum Society is expressed in terms of torr, where $1\unit{torr}\equiv1\unit{mm\,Hg}=1.333\times10^{-3}\unit{bar}=133.3\unit{N\,m^{-2}}=1333\unit{dyne\,cm^{-2}}$; here $1\unit{bar}\equiv10^6\unit{dyne\,cm^{-2}}=0.987$ standard atmospheres. Then:
+\begin{center}
+\begin{tabular}{l@{\hspace{3em}}l}
+high vacuum & $10^{-3}$--$10^{-6}$ torr\\[.6ex]
+very high vacuum & $10^{-6}$--$10^{-9}$ torr\\[.6ex]
+ultra high vacuum & below $10^{-9}$ torr.
+\end{tabular}
+\end{center}
+
+\subsection{Flow of Molecules Through a Hole}
+
+In the Knudsen regime we do not need to solve a hydrodynamic flow problem in order to get the rate of efflux of gas molecules through a hole, because the molecules do not see each other. We have merely to calculate the rate $J_n$ at which molecules strike unit area of surface per unit time. We find for the flux density
+\[
+\boxed{J_n=\tfrac14n\bar c,}
+\tag{95}\]
+where $n$ is the concentration and $\bar c$ is the mean speed of a gas molecule. To prove (95), consider a unit cube containing $n$ molecules. Each molecule strikes the $+z$ face of the cube $\half\bar c_z$ times per unit time, so that in unit time $\half n\bar c_z$ molecules strike unit area.
+
+We solve for $\bar c_z$ in terms of $\bar c$. Because $c_z=c\cos\theta$, we require the average of $\cos\theta$ over a hemisphere:
+\[
+\av{\cos\theta}=\frac{2\pi\displaystyle\int_0^{\pi/2}\cos\theta\sin\theta\,d\theta}{2\pi\displaystyle\int_0^{\pi/2}\sin\theta\,d\theta}=\frac12.
+\tag{96}\]
+Therefore $\bar c_z=\half\bar c$, and (95) is obtained. The expression (95) for the flux forms the basis for many calculations of gas flow in vacuum physics in the Knudsen regime.
+
+If $A$ is the area of the hole, the total particle flux, which is the number of molecules per unit time, is
+\[
+\Phi=\tfrac14An\bar c=nS,
+\tag{97}\]
+% Source PDF 433
+\origpage{415}%
+where
+\[
+S=\tfrac14A\bar c.
+\tag{98}\]
+The \textbf{conductance} $S$ of the hole is defined as the volume of gas per unit time flowing through the hole, with the volume taken at the actual pressure $p$ of the gas. The conductance is usually expressed in liters per second. For the average air molecule at $T=300\unit{K}$ we have $\bar c\approx4.7\times10^4\unit{cm\,s^{-1}}$; for a circular hole of $10\unit{cm}$ diameter, (98) leads to a conductance of 917 liter/sec, roughly 1000 liter/sec.
+
+For a hole with a given conductance the total particle flux is proportional to the concentration $n$ or, because $p=n\tau$, to the pressure $p$:
+\[
+\Phi=\frac p\tau S=\frac1\tau Q.
+\tag{99}\]
+Here we have defined the quantity
+\[
+Q=pS,
+\tag{100}\]
+sometimes called the \textbf{throughput}, which is widely used by vacuum physicists as a convenient measure of the flow. The quantity $Q$ is numerically (not dimensionally) equal to the gas volume flowing per unit time, but referred to the volume at unit pressure, in whatever units are used to express pressure. Vacuum physicists like to express pressure in torr, hence they usually express flux in torr-liters per second. From the ideal gas law one finds that 1 torr-liter at $300\unit{K}$ is equivalent to $5.35\times10^{-5}$ mole or $3.22\times10^{19}$ molecules.
+
+Our calculations have expressed the flow of gas through a hole into a perfect vacuum. With gas on both sides, the net flux from side 1 to side 2 will be
+\[
+\Delta\Phi=\tfrac14A(n_1\bar c_1-n_2\bar c_2)=\tfrac14A\left(\frac{p_1\bar c_1}{\tau_1}-\frac{p_2\bar c_2}{\tau_2}\right).
+\tag{101}\]
+The condition for zero net flux is
+\[
+\frac{p_1}{p_2}=\frac{\tau_1}{\tau_2}\frac{\bar c_2}{\bar c_1}=\left(\frac{\tau_1}{\tau_2}\right)^{1/2},
+\tag{102}\]
+using the proportionality of $\bar c$ to $\tau^{1/2}$. In the Knudsen regime equal pressures do not imply zero net flux if the temperatures on the two sides are different. At equal pressures gas will flow from the cold side to the hot side; zero gas flow requires a higher pressure on the hot side.
+
+% Source PDF 434
+\origpage{416}%
+If $\tau_1=\tau_2$, Eq.~(101) can be written
+\[
+\Delta\Phi=(n_1-n_2)S=\frac1\tau(p_1-p_2)S=\frac1\tau\Delta Q,
+\tag{103}\]
+where
+\[
+\Delta Q=p_1S-p_2S=Q_1-Q_2.
+\tag{104}\]
+
+\begin{example}[Flow Through a Long Tube]{Flow through a long tube}
+We assume that the molecules which strike the inner wall of the tube are re-emitted in all directions; that is, the reflection at the surface is assumed to be diffuse. Thus when there is a net flow there is a net momentum transfer to the tube, and we must provide a pressure head to supply the momentum transfer. Let $u$ be the velocity component of the gas molecules parallel to the wall before striking the wall. We estimate the momentum transfer to the wall on the assumption that every collision with the wall transfers momentum $M\av u$. The rate of flow down the tube is $nA\av u$, where $A$ is the area of the opening. The rate at which molecules strike the wall is, from (95)
+\[
+\tfrac14\pi Ld\,n\bar c,
+\tag{105}\]
+where $d$ is the diameter and $L$ the length of the tube. The momentum transfer to the tube must equal the force due to the pressure differential $\Delta p$:
+\[
+\tfrac14\pi Ld\,n\bar cM\av u=A\,\Delta p.
+\tag{106}\]
+We solve for the flow velocity $\av u$ to obtain
+\[
+\av u=\frac{\Delta p}{n}\frac{1}{M\bar c}\frac{4A}{\pi Ld}=\frac{\Delta p}{n}\frac{1}{M\bar c}\frac dL.
+\tag{107}\]
+The net flux is
+\[
+\Delta\Phi=n\av uA=\Delta p\frac{Ad}{M\bar cL}=\frac{\Delta p}{\tau}S,
+\tag{108}\]
+where
+\[
+S=\tau\,\Delta\Phi/\Delta p=\frac{\tau}{M\bar c}\frac{Ad}{L}
+\tag{109}\]
+is the conductance of the tube, defined analogously to the conductance of a hole, Eq.~(97).
+
+% Source PDF 435
+\origpage{417}%
+A more detailed calculation, with averages over the velocity distribution taken more carefully, leads to a conductance differing from (109) by a factor $8/3\pi$:
+\[
+S=\frac{8}{3\pi}\frac{\tau Ad}{M\bar cL}=\frac{2\tau d^3}{3M\bar cL}.
+\tag{110}\]
+
+The conductance of a tube cannot be larger than that of a hole with the same area. From (98), (110), and (121) below,
+\[
+S_{\mathrm{tube}}/S_{\mathrm{hole}}=\frac{32}{3\pi}\frac{\tau d}{M\bar c^2L}=\frac{4d}{3L}.
+\tag{111}\]
+This ratio will be larger than unity for $3L<4d$. In writing (106) we assumed implicitly that every molecule hits the tube wall. This will not be true for a short tube. For our result to be valid we must suppose that the tube is long enough to make the ratio (111) be small compared to unity, which means
+\[
+L\gg\tfrac43d.
+\tag{112}\]
+Using our earlier example for the conductance of a hole, we find that the conductance of a tube 1 meter long and $10\unit{cm}$ in diameter is about 122 liter/sec, for air at $300\unit{K}$.
+\end{example}
+
+\subsection{Speed of a Pump}
+
+The \textbf{speed} of a pump is defined similarly to the conductance of a hole or of a tube; it is defined as the volume pumped per unit time, with the volume taken at the intake pressure of the pump. The same symbol $S$ is used as for conductance; sometimes the conductance of an aperture or a tube is referred to as its speed. The product $Q=pS$ for a pump is often called the throughput of the pump.
+
+If a pump of speed $S_p$ evacuates a vacuum system through a tube of conductance $S_t$, the effective pumping speed $S_{\mathrm{eff}}$ of the combination is given by
+\[
+\frac{1}{S_{\mathrm{eff}}}=\frac{1}{S_p}+\frac{1}{S_t},
+\tag{113}\]
+just as for the conductance of two electrical conductors in series.
+
+\noindent\textbf{\textit{Proof:}}\quad Let $p_1$ denote the pressure at the input end of the tube, and let $p_2$ denote the pump intake pressure at the output end of the tube. Continuity of flux requires that
+\[
+p_1S_{\mathrm{eff}}=(p_1-p_2)S_t=p_2S_p,
+\tag{114}\]
+% Source PDF 436
+\origpage{418}%
+so that
+\[
+\frac{p_1}{p_2}=\frac{S_p}{S_{\mathrm{eff}}}=\frac{S_t+S_p}{S_t}=S_p\left(\frac{1}{S_p}+\frac{1}{S_t}\right),
+\tag{115}\]
+equivalent to (113).
+
+The relation (113) for $S_{\mathrm{eff}}$ explains why in high vacuum systems the connections between the pump and the vessel to be evacuated must be as short and of as large a diameter as possible. A long and narrow connecting tube makes poor use of a high speed pump. Further, the speed of the pump itself cannot be larger than the conductance of its own aperture.
+
+How rapidly does a pump with effective speed $S$ evacuate a volume $V$? From the ideal gas law $pV=N\tau$, and from the definition of pump speed analogous to Eq.~(99) we find
+\[
+\frac{dp}{dt}=\frac\tau V\frac{dN}{dt}=\frac QV=\frac{pS}{V}.
+\tag{116}\]
+If the pump speed is independent of pressure, this differential equation has the solution
+\[
+p(t)=p(0)\exp(-t/t_0);\qquad t_0=V/S.
+\tag{117}\]
+For a volume of 100 liters connected to a pump with a speed of 100 liter/sec, the pressure should decrease by $1/e$ per second.
+
+Any user of vacuum technology soon discovers that the pumpdown of a vacuum system proceeds much more slowly in the high and ultrahigh vacuum regions than expected on the basis of pumping speed and system volume. The desorption of surface gas predominates---often by many orders of magnitude---over volume gas. The surface emits adsorbed molecules as fast as the pump evacuates molecules from the volume.
+
+\section{Summary}
+
+\begin{summary}
+\item The probability that an atom has velocity in $dv$ at $v$ is
+\[
+P(v)dv=4\pi(M/2\pi\tau)^{3/2}v^2\exp(-Mv^2/2\tau)dv,
+\]
+the Maxwell velocity distribution.
+% Source PDF 437
+\origpage{419}%
+\item Diffusion is described by
+\[
+\vect J_n=-D\operatorname{grad}n;\qquad D=\tfrac13\bar cl,
+\]
+where $\bar c$ is the mean speed and $l$ is the mean free path.
+\item Thermal conductivity is described by
+\[
+\vect J_u=-K\operatorname{grad}\tau;\qquad K=\tfrac13\hat C_V\bar cl,
+\]
+where $\hat C_V$ refers to unit volume.
+\item The coefficient of viscosity is given by
+\[
+\eta=\tfrac13\rho\bar cl,
+\]
+where $\rho$ is the mass density.
+\item According to the principle of detailed balance, in thermal equilibrium the rate of any process that leads to a given state must equal exactly the rate of the inverse process that leads from the state.
+\item The Boltzmann transport equation in the relaxation time approximation is
+\[
+\pd ft+\boldsymbol\alpha\cdot\operatorname{grad}_{\vect v}f+\vect v\cdot\operatorname{grad}_{\vect r}f=-\frac{f-f_0}{\tau_c}.
+\]
+\item The electrical conductivity of a Fermi gas is
+\[
+\sigma=nq^2\tau_c/m,
+\]
+where $\tau_c$ is the relaxation time.
+\end{summary}
+
+\section{Problems}
+
+\problem[Mean Speeds in a Maxwellian Distribution]{Mean speeds in a Maxwellian distribution}
+(a) Show that the root mean square velocity $v_{\mathrm{rms}}$ is
+\[
+v_{\mathrm{rms}}=\av{v^2}^{1/2}=(3\tau/M)^{1/2}.
+\tag{118}\]
+Because $\av{v^2}=\av{v_x{}^2}+\av{v_y{}^2}+\av{v_z{}^2}$ and $\av{v_x{}^2}=\av{v_y{}^2}=\av{v_z{}^2}$, it follows that
+\[
+\av{v_x{}^2}^{1/2}=(\tau/M)^{1/2}=v_{\mathrm{rms}}/3^{1/2}.
+\tag{119}\]
+% Source PDF 438
+\origpage{420}%
+The results can also be obtained directly from the expression in Chapter~3 for the average kinetic energy of an ideal gas. (b) Show that the most probable value of the speed $v_{\mathrm{mp}}$ is
+\[
+v_{\mathrm{mp}}=(2\tau/M)^{1/2}.
+\tag{120}\]
+By most probable value of the speed we mean the maximum of the Maxwell distribution as a function of $v$. Notice that $v_{\mathrm{mp}}<v_{\mathrm{rms}}$. (c) Show that the mean speed $\bar c$ is
+\[
+\bar c=\int_0^\infty dv\,vP(v)=(8\tau/\pi M)^{1/2}.
+\tag{121}\]
+The mean speed may also be written as $\av{|v|}$. The ratio
+\[
+v_{\mathrm{rms}}/\bar c=1.086.
+\tag{122}\]
+(d) Show that $\bar c_z$, the mean of the absolute value of the $z$ component of the velocity of an atom, is
+\[
+\bar c_z\equiv\av{|v_z|}=\half\bar c=(2\tau/\pi M)^{1/2}.
+\tag{123}\]
+
+\problem[Mean Kinetic Energy in a Beam]{Mean kinetic energy in a beam}
+(a) Find the mean kinetic energy in a beam of molecules that exits from a small hole in an oven at temperature $\tau$. (b) Assume now that the molecules are collimated by a second hole farther down the beam, so that the molecules that pass through the second hole have only a small velocity component normal to the axis of emission. What is the mean kinetic energy? \emph{Comment}: The molecules in the beam do not collide and are not in real thermal equilibrium after they have exited from the oven. The gas left in the oven is depleted with respect to fast molecules, and the residual gas will cool down if it is not reheated by heat flowing in through the walls of the oven.
+
+\problem[Ratio of Thermal to Electrical Conductivity]{Ratio of thermal to electrical conductivity}
+Show for a classical gas of particles of charge $q$ that
+\[
+K/\tau\sigma=3/2q^2,\qquad\text{or}\qquad K/T\sigma=3\kB{}^2/2q^2
+\tag{124}\]
+in conventional units for $K$ and $T$. This is known as the \textbf{Wiedemann-Franz ratio}.
+
+\problem[Thermal Conductivity of Metals]{Thermal conductivity of metals}
+The thermal conductivity of copper at room temperature is largely carried by the conduction electrons, one per atom. The mean free path of the electrons at $300\unit{K}$ is of the order of $400\times10^{-8}\unit{cm}$.
+% Source PDF 439
+\origpage{421}%
+The conduction electron concentration is $8\times10^{22}$ per $\mathrm{cm^3}$. Estimate (a) the electron contribution to the heat capacity; (b) the electronic contribution to the thermal conductivity; (c) the electrical conductivity. Specify units.
+
+\problem[Boltzmann Equation and Thermal Conductivity]{Boltzmann equation and thermal conductivity}
+Consider a medium with temperature gradient $d\tau/dx$. The particle concentration is constant. (a) Employ the Boltzmann transport equation in the relaxation time approximation to find the first order nonequilibrium classical distribution:
+\[
+f\simeq f_0-v_x\tau_c\left(-\frac{3}{2\tau}+\frac{\eps}{\tau^2}\right)f_0\frac{d\tau}{dx}.
+\tag{125}\]
+(b) Show that the energy flux in the $x$ direction is
+\[
+J_u=-\left(\frac{d\tau}{dx}\right)\tau_c\int v_x{}^2\left(-\frac{3\eps}{2\tau}+\frac{\eps^2}{\tau^2}\right)f_0\dos(\eps)d\eps,
+\tag{126}\]
+where $v_x{}^2=2\eps/3m$. (c) Evaluate the integral to obtain for the thermal conductivity $K=5n\tau\tau_c/m$.
+
+\problem[Flow Through a Tube]{Flow through a tube}
+Show that when a liquid flows through a narrow tube under a pressure difference $p$ between the ends, the total volume flowing through the tube in unit time is
+\[
+\dot V=(\pi a^4/8\eta L)p,
+\tag{127}\]
+where $\eta$ is the viscosity; $L$ is the length; $a$ is the radius. Assume that the flow is laminar and that the flow velocity at the walls of the tube is zero.
+
+\problem[Speed of a Tube]{Speed of a tube}
+Show that for air at $20\degC$ the speed of a tube in liters per second is given by, approximately,
+\[
+S_T\simeq\frac{12d^3}{L+\tfrac43d},
+\tag{128}\]
+where the length $L$ and diameter $d$ are in centimeters; we have tried to correct for end effects on a tube of finite length by treating the ends as two halves of a hole in series with the tube.

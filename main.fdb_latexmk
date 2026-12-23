@@ -1,0 +1,24 @@
+# Fdb version 4
+["pdflatex"] 1798038082.31487 "/Users/b09501028/Documents/University/TextBook/Thermal Physics/main.tex" "main.pdf" "main" 1798038082.51338 2
+  "/Users/b09501028/Documents/University/TextBook/Thermal Physics/main.tex" 1798038081.71592 10270 2ac1de125772ed612023e83bc1149a74 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecrm1095.tfm" 1136768653 3584 929cdff2b7a8c11bd4d49fd68cb0ae70 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr10.tfm" 1136768653 1296 45809c5a464d5f32c8f98ba97c1bb47f ""
+  "/usr/local/texlive/2026/texmf-dist/tex/latex/base/bk11.clo" 1748806692 8303 2071da3acba2d0a95d86972f99c305b1 ""
+  "/usr/local/texlive/2026/texmf-dist/tex/latex/base/book.cls" 1748806692 23268 0045640547c14751e547e94fe4a0e0a8 ""
+  "/usr/local/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty" 1761946296 5275 6f9d359641b36842524cdb97716ab75f ""
+  "/usr/local/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec.sty" 1759176595 3804 debc05110ffb506cef68ea4e72c7bcee ""
+  "/usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def" 1761248321 30662 bfd6e864f4ffc5018b0e2b6260c3181c ""
+  "/usr/local/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty" 1769028462 6558 45786cbbf5684a09ee65aa45a7b367e0 ""
+  "/usr/local/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty" 1761248321 10176 c2fc1c663b3f3899ddac6e6ed3fb1d7e ""
+  "/usr/local/texlive/2026/texmf-dist/tex/latex/lm/lmodern.sty" 1616454256 1608 b00724785a9e9c599e5181bb8729160b ""
+  "/usr/local/texlive/2026/texmf-dist/web2c/texmf.cnf" 1770478701 43630 e9fa012910491fe5ae08a72c3c2997a7 ""
+  "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1775713922 3636769 b074be7d26e327ef590f588ff5b4e29f ""
+  "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
+  "main.aux" 1798038074.31421 32 3985256e7290058c681f74d7a3565a19 "pdflatex"
+  "main.tex" 1798038081.71592 10270 2ac1de125772ed612023e83bc1149a74 ""
+  (generated)
+  "main.aux"
+  "main.log"
+  "main.pdf"
+  (rewritten before read)
